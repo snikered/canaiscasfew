@@ -6,9 +6,14 @@ on:
     workflows: ["Atualizar EPG"]
     types: [completed]
 
+concurrency:
+  group: sync-playlists
+  cancel-in-progress: false
+
 jobs:
   sincronizar:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     if: ${{ github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success' }}
     env:
       PYTHONUNBUFFERED: "1"
