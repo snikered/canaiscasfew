@@ -2,8 +2,6 @@ name: Sincronizar Listas M3U (Pós-EPG)
 
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "0 7 * * *" # Roda todo dia às 04:00 BRT (após o EPG da madrugada)
   workflow_run:
     workflows: ["Atualizar EPG"]
     types: [completed]
