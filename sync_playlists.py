@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""Sincronizador Ultra-Rápido de Canais Ao Vivo + Mapa JSON para Servidor Xtream Proxy:
-- NÃO baixa mais o arquivo .m3u bruto de 70MB+ nem catálogos pesados de Filmes/Séries (que vêm direto pelo Worker).
-- Consulta apenas a API leve de Canais ao Vivo (get_live_categories + get_live_streams) em ~2 segundos!
-- Gera 'xtream_map_X.json' com '__upstream_host__' e os TVG-IDs de alta precisão para o Cloudflare Worker.
-- Gera 'canais_X.m3u' e 'lista_X.m3u' (ambas enxutas, apenas com os canais ao vivo calibrados, < 1 MB).
-- Blindado para Smart TVs (Samsung Tizen / LG webOS): bloqueia '&', '!' ou '+' em tvg-id (A&E -> ae.br, E! -> eentertainment.br, BM&C -> bmcnews.br).
+"""Sincronizador Ultra-Rápido de Canais Ao Vivo + Mapa JSON para Servidor Xtream Proxy
+(e suporte automático a links diretos de arquivos .M3U hospedados):
+- Se a URL tiver username= e password=, consulta apenas a API leve de Canais ao Vivo (get_live_categories + get_live_streams).
+- Se a URL for um link direto de .M3U (sem username/password), baixa a lista, recalibra todos os tvg-id com o epg.xml.gz e preserva catchup/tv_archive.
+- Gera 'xtream_map_X.json', 'canais_X.m3u' e 'lista_X.m3u' e publica no Gist Secreto.
+- Blindado para Smart TVs (Samsung Tizen / LG webOS): bloqueia '&', '!' ou '+' em tvg-id.
 - Alinhado 100% com o merge_epg.py: respeita travas de país (PT/US/ARG/CO/MX), UFs estaduais e numeração de canais.
 """
 from __future__ import annotations
@@ -66,14 +66,14 @@ ADULT_FILTER_RE = re.compile(
     re.IGNORECASE,
 )
 
-# Canais informativos/24h/eventos sem guia fixo que NUNCA devem receber tvg-id para não puxarem guia errado
 _RE_NO_EPG_CHANNEL = re.compile(
     r"(^24H|\b24\s*H(?:S|ORAS)?\b|\b24/7\b|JOGOS\s+DO\s+DIA|ATUALIZA[CÇ][AÃ]O\s+DE\s+CONTE[UÚ]DO|"
     r"GUIA\s+DE\s+CANAIS|^PROGRAMA\s*-\s*|^ESPECIAL\s*-\s*|^CINE\s+(?!CANAL|BRASIL)|^LIVE\s+)",
     re.IGNORECASE,
 )
 
-# Sinônimos diretos alinhados com os IDs reais gerados no epg.xml.gz
+_RE_M3U_ATTR = re.compile(r'([a-zA-Z0-9_-]+)="([^"]*)"')
+
 CHANNEL_SYNONYMS: dict[str, list[str]] = {
     "E": ["eentertainment.br", "e.br", "E Entertainment", "E! Entertainment", "E!"],
     "E!": ["eentertainment.br", "e.br", "E Entertainment", "E! Entertainment", "E!"],
@@ -85,6 +85,10 @@ CHANNEL_SYNONYMS: dict[str, list[str]] = {
     "FILM ARTS": ["FilmAndArts.br", "FilmAndArts.mx", "FILM AND ARTS", "FILM&ARTS"],
     "FILM AND ARTS": ["FilmAndArts.br", "FilmAndArts.mx", "FILM AND ARTS", "FILM&ARTS"],
     "FAST FUNBOX": ["FastAndFunBox.br", "FAST AND FUNBOX", "FAST & FUNBOX"],
+    "MUSIC BOX BRASIL": ["MusicBoxBrazil.br", "musicboxbrazil.br", "auto.musicboxbrazil", "Music Box Brazil"],
+    "TRAVEL BOX BRAZIL": ["TravelBoxBrazil.br", "auto.travelbox", "Travel Box Brazil"],
+    "DISCOVERY CHANNEL": ["Discovery.br", "discovery.br", "auto.discovery", "Discovery"],
+    "DISCOVERY ID": ["InvestigacaoDiscovery.br", "investigacaodiscovery.br", "auto.investigacaodiscovery", "Investigação Discovery"],
     "TVE": ["tve.br", "tvescola.br", "TVE", "TVE RS"],
     "TVE RS": ["tve.br", "tvescola.br", "TVE RS", "TVE"],
     "TVE BAHIA": ["tvebahia.br", "TVE BAHIA", "TVE Bahia"],
@@ -105,6 +109,7 @@ CHANNEL_SYNONYMS: dict[str, list[str]] = {
     "HBO POP": ["HBOPop.br", "hbo.pop.br", "HBO Pop"],
     "HBO XTREME": ["HBOXtreme.br", "hbo.xtreme.br", "HBO Xtreme"],
     "DISCOVERY H H": ["DiscoveryHomeHealth.br", "discovery.home.and.health.br", "Discovery Home and Health", "Discovery Home & Health"],
+    "DISCOVERY HEH": ["DiscoveryHomeHealth.br", "discovery.home.and.health.br", "Discovery Home and Health", "Discovery Home & Health"],
     "DISCOVERY HOME HEALTH": ["DiscoveryHomeHealth.br", "discovery.home.and.health.br", "Discovery Home and Health", "Discovery Home & Health"],
     "HOME HEALTH": ["DiscoveryHomeHealth.br", "discovery.home.and.health.br", "Discovery Home and Health", "Discovery Home & Health"],
     "UNIVERSAL STUDIO": ["Studiouniversal.br", "studiouniversal.br", "Studio Universal", "Universal Studio"],
@@ -346,10 +351,6 @@ def find_epg_gz_path() -> Path:
 
 
 def load_epg_id_index(epg_path: Path) -> tuple[dict[str, str], dict[str, str]]:
-    """
-    Carrega o índice EPG em 2 fases e também retorna um mapa {channel_id: canonical_display_name}
-    para validar estado (UF) e numeração sem falsos bloqueios.
-    """
     primary_index: dict[str, str] = {}
     secondary_index: dict[str, str] = {}
     id_to_canonical_name: dict[str, str] = {}
@@ -412,7 +413,6 @@ def load_epg_id_index(epg_path: Path) -> tuple[dict[str, str], dict[str, str]]:
 
 
 def is_orig_tvg_id_poisoned(channel_name: str, clean_ch_name: str, orig_id: str) -> bool:
-    """Detecta tvg-ids falsos, caracteres incompatíveis com Smart TV (&), conflito de UF/país ou colisão de número."""
     oid = orig_id.lower().strip()
     if not oid or not is_smart_tv_safe_id(orig_id):
         return True
@@ -450,7 +450,6 @@ def resolve_best_tvg_id(
     if _RE_NO_EPG_CHANNEL.search(channel_name):
         return ""
 
-    # Se o canal for estrangeiro (ex: PT ..., US ..., ARG ..., CO ..., MX ...), não vincula em EPG brasileiro
     if extract_foreign_country_code(channel_name):
         return ""
 
@@ -513,8 +512,6 @@ SMOKE_TEST = os.environ.get("SMOKE_TEST", "1").strip().lower() in {"1", "true", 
 
 
 def smoke_test_stream(host: str, q_user: str, q_pwd: str, sid: str) -> str:
-    """Lê 1 KB do stream. O formato gerado (/live/user/pass/<id numérico>.ts) difere do M3U original do provedor
-    (UUID + .m3u). Falha aqui PODE ser só bloqueio do IP do GitHub; se tocar no player, ignore."""
     url = f"{host}/live/{q_user}/{q_pwd}/{sid}.ts"
     try:
         with requests.get(url, stream=True, timeout=(8, 12), allow_redirects=True,
@@ -523,6 +520,128 @@ def smoke_test_stream(host: str, q_user: str, q_pwd: str, sid: str) -> str:
             return f"stream {sid}: HTTP {r.status_code} | {r.headers.get('Content-Type', '?')} | {len(first)} bytes"
     except Exception as exc:  # noqa: BLE001
         return f"stream {sid}: falhou ({type(exc).__name__})"
+
+
+def build_direct_m3u_playlist(
+    url: str,
+    epg_index: dict[str, str],
+    id_to_canonical_name: dict[str, str],
+    epg_public_url: str,
+    full_out_path: Path,
+    live_only_out_path: Path,
+    xtream_map_out_path: Path,
+) -> tuple[int, int]:
+    """Baixa uma lista .M3U direta (sem username/password), recalibra os tvg-id e preserva atributos extras."""
+    parsed = urllib.parse.urlparse(url)
+    source_host = f"{parsed.scheme}://{parsed.netloc}"
+    print(f"  -> Baixando lista M3U direta de {source_host}...")
+
+    resp = request_with_bypass(url, timeout=45)
+    resp.encoding = resp.encoding or "utf-8"
+    lines = resp.text.splitlines()
+
+    if not any(l.strip().startswith("#EXTINF") for l in lines):
+        raise RuntimeError("O link direto não retornou um arquivo M3U válido (#EXTINF ausente).")
+
+    header = f'#EXTM3U url-tvg="{epg_public_url}" x-tvg-url="{epg_public_url}"\n' if epg_public_url else "#EXTM3U\n"
+    xtream_tvgid_map: dict[str, str] = {"__upstream_host__": source_host}
+    live_count = 0
+    matched_epg = 0
+    motivos: Counter = Counter()
+    sem_correspondencia: list[str] = []
+
+    pending_extinf: str | None = None
+    extra_directives: list[str] = []
+
+    with live_only_out_path.open("w", encoding="utf-8") as live_out:
+        live_out.write(header)
+
+        for raw_line in lines:
+            line = raw_line.strip()
+            if not line or line.startswith("#EXTM3U"):
+                continue
+
+            if line.startswith("#EXTINF"):
+                pending_extinf = line
+                extra_directives = []
+                continue
+
+            if line.startswith("#"):
+                if pending_extinf is not None:
+                    extra_directives.append(line)
+                continue
+
+            if pending_extinf is None:
+                continue
+
+            stream_url = line
+            extinf_line = pending_extinf
+            pending_extinf = None
+
+            comma_idx = extinf_line.rfind(",")
+            if comma_idx == -1:
+                continue
+
+            meta_part = extinf_line[:comma_idx]
+            ch_name = html.unescape(extinf_line[comma_idx + 1 :].strip())
+            if not ch_name:
+                continue
+
+            attrs = dict(_RE_M3U_ATTR.findall(meta_part))
+            grp = html.unescape(attrs.get("group-title", "").strip())
+            if not grp or "COMPLETO" in grp.upper():
+                grp = infer_fallback_channel_group(ch_name, grp)
+
+            if REMOVE_ADULT and (ADULT_FILTER_RE.search(grp) or ADULT_FILTER_RE.search(ch_name)):
+                continue
+
+            orig_id = attrs.get("tvg-id", "").strip()
+            logo = attrs.get("tvg-logo", "").strip()
+
+            best_tvg_id = resolve_best_tvg_id(ch_name, orig_id, epg_index, id_to_canonical_name)
+            if best_tvg_id:
+                matched_epg += 1
+                motivos["com tvg-id (EPG)"] += 1
+            elif _RE_NO_EPG_CHANNEL.search(ch_name):
+                motivos["sem guia por natureza (24H/loop/Cine/Live)"] += 1
+            elif extract_foreign_country_code(ch_name):
+                motivos["estrangeiro (EPG é brasileiro)"] += 1
+            else:
+                motivos["sem correspondência no EPG"] += 1
+                if len(sem_correspondencia) < 25:
+                    sem_correspondencia.append(ch_name)
+
+            xtream_tvgid_map[norm_lookup_key(ch_name)] = best_tvg_id
+
+            safe_id = best_tvg_id.replace('"', "'")
+            safe_name = ch_name.replace('"', "'")
+            safe_logo = logo.replace('"', "'")
+            safe_grp = grp.replace('"', "'")
+
+            # Preserva atributos extras (como tv_archive, catchup, catchup-days, etc.)
+            extra_attrs = []
+            for k, v in attrs.items():
+                if k.lower() not in {"tvg-id", "tvg-name", "tvg-logo", "group-title"}:
+                    extra_attrs.append(f'{k}="{v.replace(chr(34), chr(39))}"')
+            extra_str = (" " + " ".join(extra_attrs)) if extra_attrs else ""
+
+            live_out.write(
+                f'#EXTINF:-1 tvg-id="{safe_id}" tvg-name="{safe_name}" tvg-logo="{safe_logo}" group-title="{safe_grp}"{extra_str},{ch_name}\n'
+            )
+            for directive in extra_directives:
+                live_out.write(f"{directive}\n")
+            live_out.write(f"{stream_url}\n")
+            live_count += 1
+
+    shutil.copy2(live_only_out_path, full_out_path)
+    xtream_map_out_path.write_text(json.dumps(xtream_tvgid_map, ensure_ascii=False), encoding="utf-8")
+
+    print("  -> Cobertura de tvg-id por motivo (M3U Direto):")
+    for motivo, n in motivos.most_common():
+        print(f"       {n:5d}  {motivo} ({100 * n / max(1, live_count):.0f}%)")
+    if sem_correspondencia:
+        print(f"     sem correspondência (candidatos a alias/dicionário): {', '.join(sem_correspondencia[:15])}")
+    return live_count, matched_epg
 
 
 def build_live_playlists_and_xtream_map(
@@ -534,11 +653,14 @@ def build_live_playlists_and_xtream_map(
     live_only_out_path: Path,
     xtream_map_out_path: Path,
 ) -> tuple[int, int]:
-    """Consulta apenas a API de Canais Ao Vivo (sem baixar VODs nem o .m3u bruto de 70MB)."""
+    """Detecta automaticamente se a URL é Xtream Codes (username/password) ou M3U direto."""
     parsed = urllib.parse.urlparse(url)
     query = urllib.parse.parse_qs(parsed.query)
     if "username" not in query or "password" not in query:
-        raise ValueError("A URL configurada no Secret precisa conter username=... e password=...")
+        return build_direct_m3u_playlist(
+            url, epg_index, id_to_canonical_name, epg_public_url,
+            full_out_path, live_only_out_path, xtream_map_out_path,
+        )
 
     user = query["username"][0]
     pwd = query["password"][0]
