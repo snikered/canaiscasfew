@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Sincronizador Ultra-Rápido de Canais Ao Vivo + Mapa JSON para Servidor Xtream Proxy
 (e suporte automático a links diretos de arquivos .M3U hospedados):
-- Se a URL tiver username= e password=, consulta apenas a API leve de Canais ao Vivo (get_live_categories + get_live_streams).
+- Se a URL tiver username= e password=, consulta a API leve de Canais ao Vivo (get_live_categories + get_live_streams).
+- Se player_api.php não retornar JSON válido (bloqueio ou servidor só m3u_plus), cai automaticamente para download direto de M3U.
 - Se a URL for um link direto de .M3U (sem username/password), baixa a lista, recalibra todos os tvg-id com o epg.xml.gz e preserva catchup/tv_archive.
 - Gera 'xtream_map_X.json', 'canais_X.m3u' e 'lista_X.m3u' e publica no Gist Secreto.
 - Blindado para Smart TVs (Samsung Tizen / LG webOS): bloqueia '&', '!' ou '+' em tvg-id.
@@ -73,6 +74,7 @@ _RE_NO_EPG_CHANNEL = re.compile(
 )
 
 _RE_M3U_ATTR = re.compile(r'([a-zA-Z0-9_-]+)="([^"]*)"')
+_RE_VOD_URL = re.compile(r"/(?:movie|series)/", re.IGNORECASE)
 
 CHANNEL_SYNONYMS: dict[str, list[str]] = {
     "E": ["eentertainment.br", "e.br", "E Entertainment", "E! Entertainment", "E!"],
@@ -531,22 +533,24 @@ def build_direct_m3u_playlist(
     live_only_out_path: Path,
     xtream_map_out_path: Path,
 ) -> tuple[int, int]:
-    """Baixa uma lista .M3U direta (sem username/password), recalibra os tvg-id e preserva atributos extras."""
+    """Baixa uma lista .M3U direta (ou fallback de m3u_plus), ignora VODs (/movie/, /series/), recalibra tvg-id e preserva catchup."""
     parsed = urllib.parse.urlparse(url)
     source_host = f"{parsed.scheme}://{parsed.netloc}"
     print(f"  -> Baixando lista M3U direta de {source_host}...")
 
-    resp = request_with_bypass(url, timeout=45)
+    resp = request_with_bypass(url, timeout=60)
     resp.encoding = resp.encoding or "utf-8"
     lines = resp.text.splitlines()
 
     if not any(l.strip().startswith("#EXTINF") for l in lines):
-        raise RuntimeError("O link direto não retornou um arquivo M3U válido (#EXTINF ausente).")
+        preview = (resp.text or "").strip()[:120].replace("\n", " ")
+        raise RuntimeError(f"O link direto não retornou um arquivo M3U válido (#EXTINF ausente; início: {preview!r}).")
 
     header = f'#EXTM3U url-tvg="{epg_public_url}" x-tvg-url="{epg_public_url}"\n' if epg_public_url else "#EXTM3U\n"
     xtream_tvgid_map: dict[str, str] = {"__upstream_host__": source_host}
     live_count = 0
     matched_epg = 0
+    vod_skipped = 0
     motivos: Counter = Counter()
     sem_correspondencia: list[str] = []
 
@@ -577,6 +581,10 @@ def build_direct_m3u_playlist(
             stream_url = line
             extinf_line = pending_extinf
             pending_extinf = None
+
+            if _RE_VOD_URL.search(stream_url):
+                vod_skipped += 1
+                continue
 
             comma_idx = extinf_line.rfind(",")
             if comma_idx == -1:
@@ -618,7 +626,6 @@ def build_direct_m3u_playlist(
             safe_logo = logo.replace('"', "'")
             safe_grp = grp.replace('"', "'")
 
-            # Preserva atributos extras (como tv_archive, catchup, catchup-days, etc.)
             extra_attrs = []
             for k, v in attrs.items():
                 if k.lower() not in {"tvg-id", "tvg-name", "tvg-logo", "group-title"}:
@@ -636,6 +643,8 @@ def build_direct_m3u_playlist(
     shutil.copy2(live_only_out_path, full_out_path)
     xtream_map_out_path.write_text(json.dumps(xtream_tvgid_map, ensure_ascii=False), encoding="utf-8")
 
+    if vod_skipped:
+        print(f"  -> {vod_skipped} itens VOD/Séries ignorados para manter a lista leve.")
     print("  -> Cobertura de tvg-id por motivo (M3U Direto):")
     for motivo, n in motivos.most_common():
         print(f"       {n:5d}  {motivo} ({100 * n / max(1, live_count):.0f}%)")
@@ -653,7 +662,7 @@ def build_live_playlists_and_xtream_map(
     live_only_out_path: Path,
     xtream_map_out_path: Path,
 ) -> tuple[int, int]:
-    """Detecta automaticamente se a URL é Xtream Codes (username/password) ou M3U direto."""
+    """Detecta automaticamente se a URL é Xtream Codes (username/password) ou M3U direto, com fallback para M3U direto."""
     parsed = urllib.parse.urlparse(url)
     query = urllib.parse.parse_qs(parsed.query)
     if "username" not in query or "password" not in query:
@@ -681,16 +690,34 @@ def build_live_playlists_and_xtream_map(
             source_host = f"{real_parsed.scheme}://{real_parsed.netloc}"
             xtream_tvgid_map["__upstream_host__"] = source_host
 
-    c_live = c_resp.json()
+    try:
+        c_live = c_resp.json()
+    except ValueError:
+        preview = (c_resp.text or "").strip()[:120].replace("\n", " ")
+        print(f"  -> ⚠ player_api.php não retornou JSON (início: {preview!r}). Tentando download direto como M3U...")
+        return build_direct_m3u_playlist(
+            url, epg_index, id_to_canonical_name, epg_public_url,
+            full_out_path, live_only_out_path, xtream_map_out_path,
+        )
+
     live_cats = {
         str(c.get("category_id", "")): html.unescape(str(c.get("category_name", "")).strip())
         for c in (c_live if isinstance(c_live, list) else [])
         if isinstance(c, dict) and c.get("category_name")
     }
 
-    s_live = request_with_bypass(
+    s_resp = request_with_bypass(
         f"{source_host}/player_api.php?username={q_user}&password={q_pwd}&action=get_live_streams", timeout=45
-    ).json()
+    )
+    try:
+        s_live = s_resp.json()
+    except ValueError:
+        preview = (s_resp.text or "").strip()[:120].replace("\n", " ")
+        print(f"  -> ⚠ get_live_streams não retornou JSON (início: {preview!r}). Tentando download direto como M3U...")
+        return build_direct_m3u_playlist(
+            url, epg_index, id_to_canonical_name, epg_public_url,
+            full_out_path, live_only_out_path, xtream_map_out_path,
+        )
 
     if not isinstance(s_live, list):
         raise RuntimeError("Resposta inválida de get_live_streams.")
