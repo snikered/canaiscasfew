@@ -1,0 +1,760 @@
+# Validação e Consenso de Grade
+
+- **HBO** (MiTV): Agora **Covil de Ladrões 2** - Confiança **83%**
+- **PREMIERE CLUBES** (Claro Git): Agora **Mirassol x Athletico-PR** - Confiança **71%**
+- **HBO POP** (WebFinal): Agora **King Richard - Criando Campeãs** - Confiança **76%**
+- **PREMIERE 2** (Claro Git): Agora **Dia 06/12: Grêmio x Palmeiras** - Confiança **57%**
+- **PREMIERE 3** (Claro Git): Agora **Com o PREMIERE dá jogo!** - Confiança **65%**
+- **HBO MUNDI** (MiTV): Agora **Madame Durocher** - Confiança **77%**
+- **HBO XTREME** (MiTV): Agora **Círculo de Fogo** - Confiança **76%**
+- **PREMIERE 4** (Claro Git): Agora **Com o PREMIERE dá jogo!** - Confiança **65%**
+- **Animal Planet** (MiTV): Agora **Bichos Malcriados** - Confiança **85%**
+- **HBO SIGNATURE** (MiTV): Agora **The Last of Us** - Confiança **86%**
+- **SporTV 1** (Claro Git): Agora **Eintracht Frankfurt x Werder Bremen - ao vivo** - Confiança **75%**
+- **FISH TV** (MiTV): Agora **Movidos pela Pesca** - Confiança **75%**
+- **BAND SPORTS** (Dearbulut BR): Agora **Zenit x Baltika** - Confiança **70%**
+- **COMBATE** (Claro Git): Agora **Oktagon 98** - Confiança **59%**
+- **ESPN** (Claro Git): Agora **Bournemouth x Hull City - ao vivo** - Confiança **76%**
+- **Food Network** (MiTV): Agora **Na Pegada dos Food Trucks** - Confiança **71%**
+- **HBO FAMILY** (TV Plus): Agora **Happy Feet 2: O Pinguim** - Confiança **77%**
+- **History** (Claro Git): Agora **Grandes Máquinas Da História Com Dolph Lundgren** - Confiança **86%**
+- **SPORTV 2** (MiTV): Agora **Vasco x Bullers** - Confiança **71%**
+- **CARTOON NETWORK** (MiTV): Agora **Ursinhos em Curso** - Confiança **85%**
+- **HBO 2** (MiTV): Agora **Mortal Kombat 2** - Confiança **81%**
+- **HBO Plus** (IPTV-EPG BR): Agora **Superman** - Confiança **80%**
+- **CNN BRASIL** (MiTV): Agora **Ao vivo - CNN Agora** - Confiança **66%**
+- **ESPN 2** (MiTV): Agora **Ao vivo - Monza x Como** - Confiança **69%**
+- **ESPN 3** (Claro Git): Agora **Suécia x Escócia - ao vivo** - Confiança **63%**
+- **History 2** (MiTV): Agora **A Chegada do Apocalipse** - Confiança **80%**
+- **PREMIERE 5** (Claro Git): Agora **Com o PREMIERE dá jogo!** - Confiança **65%**
+- **PREMIERE 6** (Claro Git): Agora **Com o PREMIERE dá jogo!** - Confiança **59%**
+- **PREMIERE 7** (Claro Git): Agora **Com o PREMIERE dá jogo!** - Confiança **60%**
+- **BAND NEWS** (MiTV): Agora **Tarde BandNews** - Confiança **80%**
+- **Cartoonito** (MiTV): Agora **Pocoyo** - Confiança **78%**
+- **ESPN 4** (Claro Git): Agora **Nacional x Benfica - ao vivo** - Confiança **71%**
+- **ESPN 5** (Claro Git): Agora **NBB: Caxias x B. Cearense** - Confiança **66%**
+- **GLOOB** (MiTV): Agora **Miraculous - As Aventuras de Ladybug** - Confiança **90%**
+- **REDE TV** (MiTV): Agora **Assembleia de Deus - Brás** - Confiança **78%**
+- **BIS** (MiTV): Agora **Barão 40** - Confiança **88%**
+- **SPORTV 3** (Globo): Agora **Fórmula 1: 3º Treino Livre - Gp De Abu Dhabi** - Confiança **66%**
+- **DISCOVERY KIDS** (MiTV): Agora **Peppa** - Confiança **84%**
+- **Multishow** (MiTV): Agora **Reclame** - Confiança **87%**
+- **TV CULTURA** (Vivo Play API): Agora **Agrocultura** - Confiança **80%**
+- **Discovery Home & Health** (MiTV): Agora **Irmãos à Obra - Compra e Venda** - Confiança **84%**
+- **MODO VIAGEM** (Claro Git): Agora **Hey Ho!** - Confiança **69%**
+- **Canal OFF** (MiTV): Agora **Morando na Estrada** - Confiança **87%**
+- **ESPN 6** (EPG.lat BR): Agora **Bola de Prata** - Confiança **59%**
+- **GLOOBINHO** (Claro Git): Agora **Pipas** - Confiança **77%**
+- **RECORD NEWS** (MiTV): Agora **Hora News - Edição de Sábado** - Confiança **78%**
+- **DISCOVERY TURBO** (MiTV): Agora **Carros Irados** - Confiança **84%**
+- **GNT** (MiTV): Agora **Geladeiras em Ação** - Confiança **91%**
+- **TLC** (MiTV): Agora **4 Mulheres e 1 Marido** - Confiança **86%**
+- **TOONCAST** (MiTV): Agora **Scooby Doo, Cadê Você?** - Confiança **74%**
+- **X SPORTS** (Claro Git): Agora **Bayer Leverkusen x Borussia Monchengladbach - ao vivo** - Confiança **59%**
+- **BAND SP** (IPTV-EPG BR): Agora **Band Esporte Clube** - Confiança **54%**
+- **CANCAO NOVA** (MiTV): Agora **Ao vivo - Santa Missa** - Confiança **70%**
+- **Curta!** (MiTV): Agora **Oscar Niemeyer - A Vida É um Sopro** - Confiança **75%**
+- **LIFETIME** (MiTV): Agora **O Natal Real dos Corgi** - Confiança **77%**
+- **TV RA TIM BUM** (MiTV): Agora **Paramigos Imparáveis** - Confiança **78%**
+- **HGTV** (MiTV): Agora **Tendas Modernas** - Confiança **78%**
+- **Megapix** (Claro TV+ API): Agora **Nanny McPhee e As Lições Mágicas** - Confiança **82%**
+- **SBT NEWS** (Mais SBT): Agora **News Sábado** - Confiança **64%**
+- **Sony** (Claro Git): Agora **A Mulher Rei** - Confiança **83%**
+- **TNT** (Claro Git): Agora **Todo Mundo Odeia o Chris** - Confiança **78%**
+- **ARTE 1** (MiTV): Agora **Relações de Classe** - Confiança **82%**
+- **AXN** (MiTV): Agora **Alert: Missing Persons Unit** - Confiança **89%**
+- **CANAL DO BOI** (Claro Git): Agora **Leilão Nelore Do Golias** - Confiança **64%**
+- **E!** (WebFinal): Agora **Keeping Up With the Kardashians** - Confiança **43%**
+- **GB SP** (Globo Oficial API): Agora **SP1** - Confiança **71%**
+- **RECORDTV SP** (IPTV-EPG BR): Agora **The Love School - Escola do Amor** - Confiança **52%**
+- **TELECINE PIPOCA** (MiTV): Agora **Jurassic World - Domínio** - Confiança **82%**
+- **TELECINE PREMIUM** (TV Plus): Agora **Arca de Noé** - Confiança **76%**
+- **TV APARECIDA** (MiTV): Agora **Ao vivo - Santuário Nacional de Aparecida** - Confiança **60%**
+- **VIVA** (Claro Git): Agora **Tropicaliente** - Confiança **89%**
+- **GB RJ** (Globo Oficial API): Agora **RJ1** - Confiança **69%**
+- **GLOBO BRASÍLIA** (MiTV): Agora **Ao vivo - DF1** - Confiança **63%**
+- **Music Box Brazil** (MiTV): Agora **Manifesto** - Confiança **80%**
+- **PREMIERE 8** (IPTV-EPG BR): Agora **Premiere 8** - Confiança **54%**
+- **Space** (Claro Git): Agora **C.S.I** - Confiança **80%**
+- **TNT Séries** (Claro Git): Agora **Major Crimes** - Confiança **83%**
+- **Warner** (Claro Git): Agora **Um Sonho Possível** - Confiança **82%**
+- **REDE VIDA** (MiTV): Agora **Novena dos Filhos e Filhas de São José** - Confiança **80%**
+- **SBT SP** (Dearbulut BR): Agora **SBT Notícias** - Confiança **53%**
+- **TELECINE ACTION** (MiTV): Agora **Alerta de Emergência** - Confiança **82%**
+- **TELECINE CULT** (TV Plus): Agora **Ervas Secas** - Confiança **77%**
+- **TELECINE FUN** (TV Plus): Agora **Roubo Nas Alturas** - Confiança **77%**
+- **TELECINE TOUCH** (MiTV): Agora **Orgulho e Preconceito** - Confiança **82%**
+- **TV BRASIL** (Claro Git): Agora **Cozinha Amazônia** - Confiança **77%**
+- **AGROMAIS** (Dearbulut BR): Agora **Programa Leilões** - Confiança **65%**
+- **FUTURA** (MiTV): Agora **Manual de Sobrevivência para o Século 21** - Confiança **88%**
+- **GB NORDESTE** (MiTV): Agora **Ao vivo - NE1** - Confiança **55%**
+- **GB RBS PORTO ALEGRE** (MiTV): Agora **Jornal do Almoço** - Confiança **53%**
+- **GLOBO NEWS** (Globo): Agora **Jornal GloboNews - Edição do Meio-dia - ao vivo** - Confiança **83%**
+- **PRIME BOX BRAZIL** (MiTV): Agora **Brasil e Alemanha: 200 Anos de História** - Confiança **72%**
+- **SBT** (MiTV): Agora **Ao vivo - SBT Notícias** - Confiança **75%**
+- **Travel Box Brazil** (MiTV): Agora **Cartão de Embarque** - Confiança **83%**
+- **TV NOVO TEMPO** (MiTV): Agora **Bom de Bíblia** - Confiança **62%**
+- **CANAL WOOHOO** (MiTV): Agora **Resenha Woohoo** - Confiança **79%**
+- **Discovery** (MiTV): Agora **Gladiadores da Natureza** - Confiança **84%**
+- **Fashion TV** (MiTV): Agora **Caravana Internacional da Moda** - Confiança **74%**
+- **TV DIARIO** (MiTV): Agora **Jogada - 1º Tempo** - Confiança **58%**
+- **EPTV CAMPINAS** (Globo Oficial API): Agora **EPTV 1** - Confiança **46%**
+- **EPTV RIBEIRÃO PRETO** (IPTV-EPG BR): Agora **Monza x Como - Campeonato Italiano** - Confiança **47%**
+- **GB MINAS** (Globo Oficial API): Agora **MG1** - Confiança **46%**
+- **GB NSC FLORIANOPOLIS** (Globo Oficial API): Agora **Jornal do Almoço** - Confiança **55%**
+- **GB RPC CURITIBA** (Globo Oficial API): Agora **Meio-Dia Paraná** - Confiança **51%**
+- **GB TV BAHIA** (Globo Oficial API): Agora **Bahia Meio Dia** - Confiança **54%**
+- **GB TV CENTRO AMERICA** (MiTV): Agora **Ao vivo - MT1** - Confiança **52%**
+- **GB TV GAZETA VITORIA** (Globo Oficial API): Agora **Gazeta Meio Dia** - Confiança **46%**
+- **GB TV LIBERAL BELEM** (Globo Oficial API): Agora **JL1 - Jornal Liberal 1ª Edição** - Confiança **52%**
+- **GB TV SERGIPE** (MiTV): Agora **SE1** - Confiança **52%**
+- **GB TV VERDES MARES** (Dearbulut BR): Agora **CE1** - Confiança **48%**
+- **INTER TV GRANDE MINAS** (Globo Oficial API): Agora **Inter 1** - Confiança **55%**
+- **INTER TV SERRA MAR** (Globo Oficial API): Agora **Inter 1 RJ** - Confiança **54%**
+- **NSC JOINVILLE** (Globo Oficial API): Agora **Jornal do Almoço** - Confiança **55%**
+- **NSC TV CHAPECO** (Globo Oficial API): Agora **Jornal do Almoço** - Confiança **55%**
+- **RBS PELOTAS** (MiTV): Agora **Jornal do Almoço** - Confiança **53%**
+- **RECORD TV BELEM** (MiTV): Agora **The Love School - Escola do Amor** - Confiança **48%**
+- **RPC FOZ DO IGUACU** (Globo Oficial API): Agora **Meio-Dia Paraná** - Confiança **51%**
+- **RPC MARINGA** (Globo Oficial API): Agora **Meio-Dia Paraná** - Confiança **51%**
+- **RPC TV PARANAVAI** (Globo Oficial API): Agora **Meio-Dia Paraná** - Confiança **55%**
+- **RPC TV PONTA GROSSA** (Globo Oficial API): Agora **Meio-Dia Paraná** - Confiança **55%**
+- **Trace Brazuca** (MiTV): Agora **Hits Non Stop** - Confiança **55%**
+- **TV ASA BRANCA** (Globo Oficial API): Agora **AB1** - Confiança **46%**
+- **TV GAZETA SUL** (Globo Oficial API): Agora **Gazeta Meio Dia** - Confiança **52%**
+- **TV INTEGRAÇÃO JUIZ DE FORA** (Globo Oficial API): Agora **MG1** - Confiança **52%**
+- **TV MIRANTE SAO LUIS** (Globo Oficial API): Agora **JM1** - Confiança **49%**
+- **TV RIO SUL** (Globo Oficial API): Agora **RJ1 - TV Rio Sul** - Confiança **55%**
+- **TV TEM BAURU** (Globo Oficial API): Agora **Especial Novorizontino: "És o Orgulho do Interior"** - Confiança **54%**
+- **TV TEM ITAPETININGA** (Globo Oficial API): Agora **Especial Novorizontino: "És o Orgulho do Interior"** - Confiança **54%**
+- **TV TEM S J RIO PRETO** (Globo Oficial API): Agora **Especial Novorizontino: "És o Orgulho do Interior"** - Confiança **46%**
+- **TV TEM SOROCABA** (Globo Oficial API): Agora **Especial Novorizontino: "És o Orgulho do Interior"** - Confiança **54%**
+- **TV TRIBUNA SANTOS** (Globo Oficial API): Agora **Jornal da Tribuna - 1ª Edição** - Confiança **51%**
+- **TV VANGUARDA TAUBATE** (Globo Oficial API): Agora **Link Vanguarda** - Confiança **54%**
+- **USA Network** (Claro Git): Agora **Suits** - Confiança **67%**
+- **CANAL RURAL** (GuiaDeTV): Agora **Terra Pecuária** - Confiança **72%**
+- **Dog TV** (MiTV): Agora **Estímulo** - Confiança **60%**
+- **A&E** (Claro Git): Agora **Quem dá Mais?** - Confiança **85%**
+- **BAND CAMPINAS** (Vivo Play API): Agora **STU Pro Tour de Skate - Etapa do Rio de Janeiro - Final Feminina** - Confiança **61%**
+- **EPTV SUL DE MINAS** (Globo Oficial API): Agora **EPTV 1** - Confiança **56%**
+- **GB TV ANHANGUERA** (MiTV): Agora **Ao vivo - JA1** - Confiança **60%**
+- **GB TV CABO BRANCO** (MiTV): Agora **Ao vivo - JPB1** - Confiança **61%**
+- **GB TV GAZETA ALAGOAS** (Globo Oficial API): Agora **AB1** - Confiança **49%**
+- **JOVEN PAN NEWS** (Claro Git): Agora **Fast News - 1ª Edição** - Confiança **73%**
+- **RECORDTV MANAUS** (MiTV): Agora **The Love School - Escola do Amor** - Confiança **77%**
+- **RECORDTV MG** (MiTV): Agora **The Love School - Escola do Amor** - Confiança **71%**
+- **TV DIARIO MOGI DAS CRUZES** (Globo Oficial API): Agora **Diário TV - 1ª Edição** - Confiança **54%**
+- **TV FRONTEIRA P PRUDENTE** (Globo Oficial API): Agora **SP1** - Confiança **67%**
+- **TV GAZETA SP** (IPTV-EPG BR): Agora **Gazeta Autos** - Confiança **73%**
+- **TV VANGUARDA S J CAMPOS** (Globo Oficial API): Agora **Link Vanguarda** - Confiança **54%**
+- **ZooMoo** (MiTV): Agora **Nino Dino - Na Terra dos Dinossauros** - Confiança **63%**
+- **GLOBO CENTRO AMÉRICA** (MiTV): Agora **Ao vivo - MT1** - Confiança **52%**
+- **RECORD RS** (MiTV): Agora **The Love School - Escola do Amor** - Confiança **53%**
+- **TV SENADO** (MiTV): Agora **Parlamento Brasil** - Confiança **75%**
+- **Universal TV** (Claro Git): Agora **Chicago Fire** - Confiança **85%**
+- **AMC** (MiTV): Agora **Jason Bourne** - Confiança **78%**
+- **BAND RJ** (MiTV): Agora **Band Esporte Clube** - Confiança **59%**
+- **BOA VONTADE** (MiTV): Agora **Soldadinhos de Deus, da LBV** - Confiança **63%**
+- **CANAL BRASIL** (MiTV): Agora **Junho 2013 - O Começo do Avesso** - Confiança **79%**
+- **Cinemax** (TV Plus): Agora **Harry Potter e a Câmara Secreta** - Confiança **75%**
+- **CNN INTERNACIONAL** (Claro Git): Agora **The Amanpour Hour** - Confiança **62%**
+- **Discovery Science** (MiTV): Agora **Códigos e Conspirações** - Confiança **82%**
+- **Discovery Theater** (MiTV): Agora **Alasca: Perigo no Ar** - Confiança **85%**
+- **Discovery World** (MiTV): Agora **Vende-se Pântano** - Confiança **81%**
+- **Film & Arts** (MiTV): Agora **A Gala das Moedas Amarelas** - Confiança **80%**
+- **Globo TV TEM Sao Jose do Rio Preto** (Globo Oficial API): Agora **SP1** - Confiança **67%**
+- **GLOBO TV VERDES MARES CARIRI** (MiTV): Agora **Ao vivo - CE1** - Confiança **51%**
+- **GLOBO VERDES MARES** (Dearbulut BR): Agora **CE1** - Confiança **48%**
+- **IDEAL TV** (MiTV): Agora **Ao vivo - Bayer Leverkusen x Borussia Mönchengladbach** - Confiança **51%**
+- **INTER TV DOS VALES** (Globo Oficial API): Agora **Inter 1** - Confiança **54%**
+- **Investigação Discovery** (MiTV): Agora **Lobo em Pele de Cordeiro** - Confiança **74%**
+- **NHK** (MiTV): Agora **Special Drama** - Confiança **60%**
+- **NSC BLUMENAU** (Globo Oficial API): Agora **Jornal do Almoço** - Confiança **55%**
+- **RECORDTV PARAIBA TV CORREIO** (MiTV): Agora **The Love School - Escola do Amor** - Confiança **77%**
+- **RECORDTV RJ** (IPTV-EPG BR): Agora **The Love School - Escola do Amor** - Confiança **54%**
+- **SBT RJ** (IPTV-EPG BR): Agora **Cariocou** - Confiança **54%**
+- **SPORTYNET 1** (Claro Git): Agora **Programação Esportiva** - Confiança **46%**
+- **SPORTYNET 2** (Claro Git): Agora **Programação Esportiva** - Confiança **46%**
+- **SPORTYNET 3** (Claro Git): Agora **Programação Esportiva** - Confiança **38%**
+- **Universal Studio** (MiTV): Agora **Natal Fora do Tempo** - Confiança **78%**
+- **TNT Novelas** (Claro Git): Agora **Os Dez Mandamentos** - Confiança **63%**
+- **TV CLUBE TERESINA** (Globo Oficial API): Agora **PITV1** - Confiança **46%**
+- **BLOOMBERG** (MiTV): Agora **Bloomberg Wall Street Week** - Confiança **67%**
+- **FOX NEWS** (MiTV): Agora **Ao vivo - Saturday in America** - Confiança **67%**
+- **GLOBO AMAPÁ** (Globo Oficial API): Agora **Jornal do Amapá - 1ª Edição** - Confiança **46%**
+- **GLOBO INTER TV COSTA BRANCA** (MiTV): Agora **Inter 1** - Confiança **48%**
+- **GLOBO TEM BAURU** (Globo Oficial API): Agora **Especial Novorizontino: "És o Orgulho do Interior"** - Confiança **46%**
+- **GLOBO TV MIRANTE COCAIS** (Globo Oficial API): Agora **JM1** - Confiança **49%**
+- **RECORD ITAPOAN** (MiTV): Agora **The Love School - Escola do Amor** - Confiança **48%**
+- **TV CAMARA** (MiTV): Agora **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural** - Confiança **69%**
+- **TVE** (MiTV): Agora **El escarabajo verde** - Confiança **47%**
+- **Adult Swim** (Claro Git): Agora **Dragon Ball Z** - Confiança **67%**
+- **ASSEMBLÉIA LEGISLATIVA** (MiTV): Agora **Atividade Parlamentar** - Confiança **55%**
+- **BAND** (MiTV): Agora **Ao vivo - Etapa do Rio de Janeiro - Final Feminina** - Confiança **74%**
+- **Band Belem** (MiTV): Agora **Ao vivo - Etapa do Rio de Janeiro - Final Feminina** - Confiança **53%**
+- **BAND RS** (Vivo Play API): Agora **STU Pro Tour de Skate - Etapa do Rio de Janeiro - Final Feminina** - Confiança **52%**
+- **CANAL UOL** (Claro Git): Agora **Na Pilha Com Tati Bernardi - Nova Temporada - estreia** - Confiança **66%**
+- **CNBC BRASIL** (Vivo Play API): Agora **Jornal Times Brasil** - Confiança **55%**
+- **Conmebol TV 1** (IPTV-EPG BR): Agora **Sem programação** - Confiança **15%**
+- **EPTV CENTRAL SAO CARLOS** (Globo Oficial API): Agora **EPTV 1** - Confiança **46%**
+- **GB REDE AMAZONICA MANAUS** (MiTV): Agora **JAM1** - Confiança **52%**
+- **GB TV REDE AMAZONICA BOA VISTA** (Globo Oficial API): Agora **Jornal de Roraima - 1ª Edição** - Confiança **46%**
+- **GB TV REDE AMAZONICA MACAPA** (Globo Oficial API): Agora **Jornal do Amapá - 1ª Edição** - Confiança **46%**
+- **GB TV REDE AMAZONICA PORTO VELHO** (Globo Oficial API): Agora **Jornal de Rondônia - 1ª edição** - Confiança **46%**
+- **GLOBO BAHIA** (Globo Oficial API): Agora **Bahia Meio Dia** - Confiança **54%**
+- **Globo NSC TV Florianopolis** (Globo Oficial API): Agora **Jornal do Almoço** - Confiança **55%**
+- **Globo RBS TV Porto Alegre** (MiTV): Agora **Jornal do Almoço** - Confiança **53%**
+- **Globo Rede Bahia** (Globo Oficial API): Agora **Bahia Meio Dia** - Confiança **54%**
+- **Globo RPC TV Curitiba** (Globo Oficial API): Agora **Meio-Dia Paraná** - Confiança **55%**
+- **GLOBO SJRP** (Globo Oficial API): Agora **Especial Novorizontino: "És o Orgulho do Interior"** - Confiança **46%**
+- **GLOBO TV ALVORADA DO SUL** (MiTV): Agora **PI1** - Confiança **37%**
+- **Globo TV Vanguarda S J dos Campos** (Globo Oficial API): Agora **Link Vanguarda** - Confiança **54%**
+- **INTER TV ALTO LITORAL** (Globo Oficial API): Agora **Inter 1 RJ** - Confiança **54%**
+- **MARKKET** (Vivo Play API): Agora **Eu no Agro com Nando Farinha** - Confiança **60%**
+- **NSC TV BLUMENAU** (Globo Oficial API): Agora **Jornal do Almoço** - Confiança **55%**
+- **NSC TV CENTRO OESTE** (Globo Oficial API): Agora **Jornal do Almoço** - Confiança **52%**
+- **NSC TV CRICIUMA** (Globo Oficial API): Agora **Jornal do Almoço** - Confiança **55%**
+- **Nsports** (WebFinal): Agora **Superliga B de Vôlei Feminino** - Confiança **50%**
+- **PAI ETERNO** (Claro Git): Agora **Receita Do Padre** - Confiança **58%**
+- **PARAMOUNT PLUS 1** (Claro Git): Agora **Libertadores e Sulamericana** - Confiança **52%**
+- **PARAMOUNT PLUS 2** (Claro Git): Agora **Libertadores e Sulamericana** - Confiança **54%**
+- **PARAMOUNT PLUS 3** (Claro Git): Agora **Libertadores e Sulamericana** - Confiança **54%**
+- **PARAMOUNT PLUS 4** (Claro Git): Agora **Libertadores e Sulamericana** - Confiança **54%**
+- **RBS CAXIAS DO SUL** (MiTV): Agora **Jornal do Almoço** - Confiança **53%**
+- **RBS TV CAXIAS DO SUL** (MiTV): Agora **Jornal do Almoço** - Confiança **50%**
+- **RBS TV PASSO FUNDO** (MiTV): Agora **Jornal do Almoço** - Confiança **53%**
+- **RBS TV SANTA MARIA** (MiTV): Agora **Jornal do Almoço** - Confiança **50%**
+- **RECORD INTERIOR SP** (Vivo Play API): Agora **The Love School - Escola do Amor** - Confiança **56%**
+- **RECORD RIO** (MiTV): Agora **The Love School - Escola do Amor** - Confiança **52%**
+- **RECORD TV CAMPINAS** (MiTV): Agora **The Love School - Escola do Amor** - Confiança **79%**
+- **RECORDTV DF** (MiTV): Agora **The Love School - Escola do Amor** - Confiança **53%**
+- **RECORDTV FRANCA E RIBEIRAO** (MiTV): Agora **The Love School - Escola do Amor** - Confiança **79%**
+- **RECORDTV GOIAS** (MiTV): Agora **The Love School - Escola do Amor** - Confiança **60%**
+- **RECORDTV LESTE** (MiTV): Agora **The Love School - Escola do Amor** - Confiança **79%**
+- **RECORDTV PAULISTA** (MiTV): Agora **The Love School - Escola do Amor** - Confiança **52%**
+- **RECORDTV PIAUI A10** (MiTV): Agora **The Love School - Escola do Amor** - Confiança **77%**
+- **RECORDTV RJ INTERIOR** (Vivo Play API): Agora **The Love School - Escola do Amor** - Confiança **54%**
+- **RECORDTV SP INTERIOR** (Vivo Play API): Agora **The Love School - Escola do Amor** - Confiança **56%**
+- **RECORDTV THATHI CAMPINAS** (MiTV): Agora **The Love School - Escola do Amor** - Confiança **79%**
+- **RECORDTV UBERLANDIA** (MiTV): Agora **The Love School - Escola do Amor** - Confiança **77%**
+- **RPC CASCAVEL** (Globo Oficial API): Agora **Meio-Dia Paraná** - Confiança **51%**
+- **RPC LONDRINA** (Globo Oficial API): Agora **Meio-Dia Paraná** - Confiança **51%**
+- **SBT VTV SANTOS CAMPINAS** (MiTV): Agora **Ao vivo - SBT Notícias** - Confiança **79%**
+- **TV EVANGELIZAR** (Vivo Play API): Agora **Santuário Nossa Senhora de Guadalupe** - Confiança **58%**
+- **TV INTEGRAÇÃO ARAXA** (MiTV): Agora **Ao vivo - MG1** - Confiança **52%**
+- **TV INTEGRACAO UBERABA** (MiTV): Agora **Ao vivo - MG1** - Confiança **52%**
+- **TV INTEGRACAO UBERLANDIA** (Globo Oficial API): Agora **MG1** - Confiança **52%**
+- **TV MORENA CAMPO GRANDE** (Globo Oficial API): Agora **MS1** - Confiança **52%**
+- **TV SANTA CRUZ** (Globo Oficial API): Agora **Bahia Meio Dia** - Confiança **54%**
+- **TV SUBAE** (Globo Oficial API): Agora **Bahia Meio Dia** - Confiança **54%**
+- **TV SUDOESTE** (Globo Oficial API): Agora **Bahia Meio Dia** - Confiança **50%**
+- **BAND BAHIA** (MiTV): Agora **Mundo dos Negócios** - Confiança **49%**
+- **DUMDUM** (Vivo Play API): Agora **Nino Dino - Na Terra dos Dinossauros** - Confiança **62%**
+- **GLOBO AMAZÔNICA RIO BRANCO** (Globo Oficial API): Agora **Jornal do Acre - 1ª Edição** - Confiança **53%**
+- **GLOBO ANHANGUERA CATALAO** (MiTV): Agora **Ao vivo - JA1** - Confiança **55%**
+- **GLOBO ANHANGUERA GOIANIA** (MiTV): Agora **Ao vivo - JA1** - Confiança **58%**
+- **GLOBO BELÉM** (Globo Oficial API): Agora **JL1 - Jornal Liberal 1ª Edição** - Confiança **54%**
+- **GLOBO CABO BRANCO** (MiTV): Agora **Ao vivo - JPB1** - Confiança **61%**
+- **GLOBO EPCAMPINAS** (Globo Oficial API): Agora **EPTV 1** - Confiança **46%**
+- **GLOBO INTER GRANDE MINAS** (Globo Oficial API): Agora **Inter 1** - Confiança **55%**
+- **GLOBO JUAZEIRO BAHIA** (Globo Oficial API): Agora **Bahia Meio Dia** - Confiança **54%**
+- **GLOBO MORENA** (Globo Oficial API): Agora **MS1** - Confiança **52%**
+- **GLOBO TEM SOROCABA** (Globo Oficial API): Agora **Especial Novorizontino: "És o Orgulho do Interior"** - Confiança **46%**
+- **GLOBO TRIBUNA SANTOS** (Globo Oficial API): Agora **Jornal da Tribuna - 1ª Edição** - Confiança **51%**
+- **GLOBO VANG S J CAMPOS** (Globo Oficial API): Agora **Link Vanguarda** - Confiança **54%**
+- **MALHAÇÃO FAST** (Globoplay Oficial API): Agora **Malhação - Múltipla Escolha** - Confiança **58%**
+- **RECORD** (MiTV): Agora **The Love School - Escola do Amor** - Confiança **76%**
+- **RECORD BRASILIA** (MiTV): Agora **The Love School - Escola do Amor** - Confiança **53%**
+- **RECORDTV GUARARAPES** (MiTV): Agora **The Love School - Escola do Amor** - Confiança **77%**
+- **REDE SUPER** (MiTV): Agora **Fala Pastor** - Confiança **55%**
+- **RIT TV** (MiTV): Agora **A Hora da Graça de Deus** - Confiança **62%**
+- **SBT TV JORNAL RECIFE** (MiTV): Agora **Show de Bola** - Confiança **35%**
+- **TV JUSTICA** (Dearbulut BR): Agora **Repórter Justiça** - Confiança **66%**
+- **BAND TV GOIANIA** (MiTV): Agora **Acelerados** - Confiança **36%**
+- **BAND TV MINAS** (MiTV): Agora **Band Esporte Clube** - Confiança **56%**
+- **Conmebol TV 2** (IPTV-EPG BR): Agora **Sem programação** - Confiança **15%**
+- **Conmebol TV 3** (IPTV-EPG BR): Agora **Sem programação** - Confiança **15%**
+- **Conmebol TV 4** (Claro TV+ API): Agora **Libertadores e Sulamericana** - Confiança **40%**
+- **EPTV SAO CARLOS** (Globo Oficial API): Agora **EPTV 1** - Confiança **46%**
+- **GB TV MORENA** (Globo Oficial API): Agora **MS1** - Confiança **52%**
+- **GB TV REDE AMAZONICA MANAUS** (MiTV): Agora **JAM1** - Confiança **52%**
+- **GB TV REDE AMAZONICA RIO BRANCO** (Globo Oficial API): Agora **Jornal do Acre - 1ª Edição** - Confiança **48%**
+- **GE TV** (IPTV-EPG BR): Agora **Praia Clube x Osasco - Superliga Feminina de Vôlei** - Confiança **66%**
+- **Globo Bahia Vitória da Conquista** (Globo Oficial API): Agora **Bahia Meio Dia** - Confiança **54%**
+- **GLOBOBELOHORIZONTE** (Globo Oficial API): Agora **MG1** - Confiança **52%**
+- **GLOBO BOA VISTA** (MiTV): Agora **Ao vivo - Praça TV - 1ª Edição** - Confiança **75%**
+- **GLOBO EPRIBEIRAO PRETO** (IPTV-EPG BR): Agora **Monza x Como - Campeonato Italiano** - Confiança **47%**
+- **GLOBO EPSUL DE MINAS** (Globo Oficial API): Agora **EPTV 1** - Confiança **54%**
+- **GLOBO FEIRA DE SANTANA BAHIA** (Globo Oficial API): Agora **Bahia Meio Dia** - Confiança **54%**
+- **GLOBO GAZETA VITÓRIA** (Globo Oficial API): Agora **Gazeta Meio Dia** - Confiança **46%**
+- **GLOBO INTEG JUIZ DE FORA** (Globo Oficial API): Agora **MG1** - Confiança **52%**
+- **GLOBO INTER CABUGI** (MiTV): Agora **Inter 1** - Confiança **52%**
+- **GLOBO INTER DOS VALES** (Globo Oficial API): Agora **Inter 1** - Confiança **55%**
+- **GLOBO INTER TV CABUGI** (MiTV): Agora **Inter 1** - Confiança **52%**
+- **GLOBOINTERTVGRANDEMINASMG** (Globo Oficial API): Agora **Inter 1** - Confiança **55%**
+- **GLOBO INTERTV PLANICIE** (Globo Oficial API): Agora **Inter 1 RJ** - Confiança **54%**
+- **GLOBO MARANHÃO** (Globo Oficial API): Agora **JM1** - Confiança **54%**
+- **GLOBONSCCHAPECO** (Globo Oficial API): Agora **Jornal do Almoço** - Confiança **55%**
+- **GLOBONSCCRICIUMA** (Globo Oficial API): Agora **Jornal do Almoço** - Confiança **55%**
+- **GLOBO PERNAMBUCO** (MiTV): Agora **Ao vivo - NE1** - Confiança **55%**
+- **GLOBO RBS TV BAGE** (MiTV): Agora **Jornal do Almoço** - Confiança **53%**
+- **GLOBORBSTVPELOTAS** (MiTV): Agora **Jornal do Almoço** - Confiança **53%**
+- **GLOBO REDE AMAZONAS ARQUEMES** (MiTV): Agora **Ao vivo - Praça TV - 1ª Edição** - Confiança **75%**
+- **Globo Rede Amazonica** (MiTV): Agora **JAM1** - Confiança **56%**
+- **Globo Rede Amazonica Rio Branco** (Globo Oficial API): Agora **Jornal do Acre - 1ª Edição** - Confiança **48%**
+- **GLOBO REDE AMAZONICA RONDONIA** (Globo Oficial API): Agora **Jornal de Rondônia - 1ª edição** - Confiança **46%**
+- **GLOBORPCPARANAVAI** (Globo Oficial API): Agora **Meio-Dia Paraná** - Confiança **51%**
+- **GLOBO SERGIPE** (MiTV): Agora **SE1** - Confiança **52%**
+- **GLOBO TV ALAGOAS** (Globo Oficial API): Agora **AB1** - Confiança **49%**
+- **GLOBO TV ANHANGUERA ARAGUAINA** (MiTV): Agora **Ao vivo - JA1** - Confiança **55%**
+- **GLOBO TV ANHANGUERA GOIANIA** (MiTV): Agora **Ao vivo - JA1** - Confiança **58%**
+- **GLOBOTVDIARIO** (Globo Oficial API): Agora **Diário TV - 1ª Edição** - Confiança **54%**
+- **GLOBO TV GAZETA SUL ES** (Globo Oficial API): Agora **Gazeta Meio Dia** - Confiança **52%**
+- **GLOBOTVINTEGARAXA** (MiTV): Agora **Ao vivo - MG1** - Confiança **52%**
+- **GLOBOTVINTEGJUIZDEFORA** (Globo Oficial API): Agora **MG1** - Confiança **52%**
+- **GLOBO TV MIRANTE BALSAS MARANHAO** (Globo Oficial API): Agora **JM1** - Confiança **49%**
+- **GLOBO TV NORDESTE** (MiTV): Agora **Ao vivo - NE1** - Confiança **52%**
+- **GLOBO TV SANTA CRUZ ITABUNA BAHIA** (Globo Oficial API): Agora **Bahia Meio Dia** - Confiança **54%**
+- **GLOBOTVSERRAMAR** (MiTV): Agora **Ao vivo - Praça TV - 1ª Edição** - Confiança **75%**
+- **GLOBOTVVANGSJCAMPOS** (Globo Oficial API): Agora **Link Vanguarda** - Confiança **54%**
+- **INTER TV CABUGI NATAL** (MiTV): Agora **Inter 1** - Confiança **52%**
+- **NHK WORLD** (WebFinal): Agora **Special Drama** - Confiança **43%**
+- **RAI** (MiTV): Agora **Speciale Tg3** - Confiança **58%**
+- **RECORD CAMPOS DOS GOYTACAZES** (MiTV): Agora **The Love School - Escola do Amor** - Confiança **79%**
+- **RECORDTV BA** (MiTV): Agora **The Love School - Escola do Amor** - Confiança **37%**
+- **RECORD TV BAHIA** (MiTV): Agora **The Love School - Escola do Amor** - Confiança **49%**
+- **RECORD TV CIDADE CEARA** (MiTV): Agora **The Love School - Escola do Amor** - Confiança **77%**
+- **RECORDTV FRANCA** (MiTV): Agora **The Love School - Escola do Amor** - Confiança **79%**
+- **RECORDTV GO** (Dearbulut BR): Agora **The Love School - Escola do Amor** - Confiança **55%**
+- **RECORDTV LITORAL VALE DO PARAIBA** (MiTV): Agora **The Love School - Escola do Amor** - Confiança **77%**
+- **RECORD TV MINAS** (MiTV): Agora **The Love School - Escola do Amor** - Confiança **53%**
+- **RECORDTV PARANAIBA UBERLANDIA** (MiTV): Agora **The Love School - Escola do Amor** - Confiança **77%**
+- **RECORDTV RORAIMA** (MiTV): Agora **The Love School - Escola do Amor** - Confiança **77%**
+- **RECORD TV SANTA CATARINA** (MiTV): Agora **The Love School - Escola do Amor** - Confiança **77%**
+- **RECORDTV VILA REAL** (MiTV): Agora **The Love School - Escola do Amor** - Confiança **77%**
+- **REDE AMAZONICA ARIQUEMES** (Globo Oficial API): Agora **Jornal de Rondônia - 1ª edição** - Confiança **46%**
+- **REDE AMAZONICA COARI** (MiTV): Agora **JAM1** - Confiança **56%**
+- **REDE AMAZONICA HUMAITA** (MiTV): Agora **JAM1** - Confiança **52%**
+- **REDE AMAZONICA ITACOTIARA** (MiTV): Agora **JAM1** - Confiança **55%**
+- **REDE AMAZONICA JI PARANA** (Globo Oficial API): Agora **Jornal de Rondônia - 1ª edição** - Confiança **46%**
+- **REDE AMAZONICA PARINTINS** (Globo Oficial API): Agora **Jornal do Amazonas - 1ª Edição** - Confiança **54%**
+- **REDE AMAZONICA VILHENA** (Dearbulut BR): Agora **JAM1** - Confiança **62%**
+- **REDE GOSPEL** (MiTV): Agora **Ao vivo - Renascer** - Confiança **61%**
+- **REDETV PAMPA** (MiTV): Agora **14º Fórum Econômico Gaúcho** - Confiança **48%**
+- **SBT JANGADEIRO CE** (MiTV): Agora **Acontece na TV** - Confiança **47%**
+- **SBT PR** (MiTV): Agora **Giro da Massa** - Confiança **56%**
+- **SBT REDE MASSA** (MiTV): Agora **Giro da Massa** - Confiança **56%**
+- **SBT TV ALTEROSA** (MiTV): Agora **Bola na Área** - Confiança **46%**
+- **SBT TV CAMPINAS** (MiTV): Agora **Ao vivo - SBT Notícias** - Confiança **79%**
+- **SBT TV SERRA DOURADA** (MiTV): Agora **Jornal do Meio Dia** - Confiança **47%**
+- **SBT VTV CAMPINAS** (MiTV): Agora **Ao vivo - SBT Notícias** - Confiança **79%**
+- **TERRA VIVA** (Dearbulut BR): Agora **Leilão Virtual Chave de Ouro** - Confiança **63%**
+- **TV ALVORADA** (Globo Oficial API): Agora **PITV1** - Confiança **46%**
+- **TV ANHANGUERA ANAPOLIS** (MiTV): Agora **Ao vivo - JA1** - Confiança **55%**
+- **TV ANHANGUERA CATALAO** (MiTV): Agora **Ao vivo - JA1** - Confiança **55%**
+- **TV ANHANGUERA GURUPI** (MiTV): Agora **Ao vivo - JA1** - Confiança **55%**
+- **TV ANHANGUERA ITUMBIARA** (MiTV): Agora **Ao vivo - JA1** - Confiança **55%**
+- **TV ANHANGUERA JATAI** (MiTV): Agora **Ao vivo - JA1** - Confiança **55%**
+- **TV ANHANGUERA LUZIANIA** (MiTV): Agora **Ao vivo - JA1** - Confiança **63%**
+- **TV ANHANGUERA PORANGATU** (MiTV): Agora **Ao vivo - JA1** - Confiança **58%**
+- **TV ANHANGUERA RIO VERDE** (MiTV): Agora **Ao vivo - JA1** - Confiança **55%**
+- **TV CENTRO AMERICA NORTE** (MiTV): Agora **Ao vivo - MT1** - Confiança **52%**
+- **TV CENTRO AMERICA SUL** (MiTV): Agora **Ao vivo - MT1** - Confiança **52%**
+- **TV CENTRO AMERICA TANGARA DA SERRA** (MiTV): Agora **Ao vivo - MT1** - Confiança **52%**
+- **TV GRANDE RIO** (Globo Oficial API): Agora **GR 1** - Confiança **46%**
+- **TV LIBERAL CASTANHAL** (Globo Oficial API): Agora **JL1 - Jornal Liberal 1ª Edição** - Confiança **52%**
+- **TV LIBERAL MARABA** (Globo Oficial API): Agora **JL1 - Jornal Liberal 1ª Edição** - Confiança **52%**
+- **TV LIBERAL PARAGOMINAS** (Globo Oficial API): Agora **JL1 - Jornal Liberal 1ª Edição** - Confiança **52%**
+- **TV LIBERAL PARAUAPEBAS** (Globo Oficial API): Agora **JL1 - Jornal Liberal 1ª Edição** - Confiança **52%**
+- **TV MIRANTE BALSAS** (Globo Oficial API): Agora **JM1** - Confiança **49%**
+- **TV MIRANTE IMPERATRIZ** (Globo Oficial API): Agora **JM1** - Confiança **49%**
+- **TV MORENA CORUMBA** (Globo Oficial API): Agora **MS1** - Confiança **52%**
+- **TV MORENA PONTA PORA** (MiTV): Agora **MS1** - Confiança **52%**
+- **TV OESTE** (Vivo Play API): Agora **Esporte sem Firula** - Confiança **50%**
+- **TV PAMPA RS** (MiTV): Agora **14º Fórum Econômico Gaúcho** - Confiança **57%**
+- **TV PARAIBA** (MiTV): Agora **Ao vivo - JPB1** - Confiança **57%**
+- **TV SAO FRANCISCO** (Globo Oficial API): Agora **Bahia Meio Dia** - Confiança **54%**
+- **TV TAPAJOS** (Globo Oficial API): Agora **Jornal Tapajós 1ª Edição** - Confiança **46%**
+- **TV UNIAO** (MiTV): Agora **Super Clipes** - Confiança **55%**
+- **BAND CEARA** (MiTV): Agora **Band Esporte Clube** - Confiança **79%**
+- **BAND NATAL** (MiTV): Agora **Band Esporte Clube** - Confiança **54%**
+- **CNN BRASIL MONEY** (Vivo Play API): Agora **Alta Voltagem** - Confiança **55%**
+- **CNN ESPANHOL** (MiTV): Agora **Oppenheimer presenta** - Confiança **55%**
+- **GLOBO AMAZONICA PORTO VELHO** (Globo Oficial API): Agora **Jornal de Rondônia - 1ª edição** - Confiança **46%**
+- **GLOBO AMAZONICA RONDONIA** (Globo Oficial API): Agora **Jornal de Rondônia - 1ª edição** - Confiança **46%**
+- **GLOBO DIARIO MOGI DAS CRUZES** (Globo Oficial API): Agora **Diário TV - 1ª Edição** - Confiança **54%**
+- **GLOBO FRONTEIRA PAULISTA** (Globo Oficial API): Agora **SP1** - Confiança **67%**
+- **GLOBO INTEG ARAXÁ** (MiTV): Agora **Ao vivo - MG1** - Confiança **52%**
+- **GLOBO INTEG UBERLÂNDIA** (Globo Oficial API): Agora **MG1** - Confiança **52%**
+- **GLOBO INTER ALTO LITORAL** (Globo Oficial API): Agora **Inter 1 RJ** - Confiança **54%**
+- **GLOBO RBS PASSO FUNDO** (MiTV): Agora **Jornal do Almoço** - Confiança **53%**
+- **GLOBO RPC PONTA GROSSA** (Globo Oficial API): Agora **Meio-Dia Paraná** - Confiança **51%**
+- **GLOBO SERRA MAR** (MiTV): Agora **Ao vivo - Praça TV - 1ª Edição** - Confiança **75%**
+- **GLOBO TERESINA** (MiTV): Agora **PI1** - Confiança **50%**
+- **GLOBO VANG TAUBATE** (Globo Oficial API): Agora **Link Vanguarda** - Confiança **54%**
+- **POLISHOP** (Claro Git): Agora **Programação Polishop TV** - Confiança **48%**
+- **RECORD RICTV MARINGA** (MiTV): Agora **The Love School - Escola do Amor** - Confiança **77%**
+- **RECORD TV CORREIO JOAO PESSOA** (MiTV): Agora **The Love School - Escola do Amor** - Confiança **77%**
+- **RECORD TV TROPICAL** (MiTV): Agora **The Love School - Escola do Amor** - Confiança **77%**
+- **SBT BRASILIA** (MiTV): Agora **É Sábado** - Confiança **47%**
+- **SBT MG TV ALTEROSA** (MiTV): Agora **Bola na Área** - Confiança **46%**
+- **SBT PARA** (MiTV): Agora **Ao vivo - SBT Notícias** - Confiança **47%**
+- **SBT RS** (MiTV): Agora **Meu Caderno de Receitas** - Confiança **47%**
+- **SBT TV ARATU BAHIA** (MiTV): Agora **Central do Juca** - Confiança **47%**
+- **SESCTV** (MiTV): Agora **Amazônia, Arqueologia da Floresta** - Confiança **50%**
+- **BAND BSB** (MiTV): Agora **Band Esporte Clube** - Confiança **79%**
+- **BAND CASCAVEL** (MiTV): Agora **Band Esporte Clube** - Confiança **79%**
+- **BAND CASCAVEL PR** (MiTV): Agora **Ao vivo - Etapa do Rio de Janeiro - Final Feminina** - Confiança **58%**
+- **BAND CASCAVEL TV TAROBA** (MiTV): Agora **Band Esporte Clube** - Confiança **79%**
+- **BAND MANAIRA PARAIBA** (MiTV): Agora **Band Esporte Clube** - Confiança **79%**
+- **Band MG** (MiTV): Agora **Band Esporte Clube** - Confiança **56%**
+- **BAND NORDESTE** (MiTV): Agora **Band Esporte Clube** - Confiança **77%**
+- **BAND PARAIBA** (MiTV): Agora **Band Esporte Clube** - Confiança **79%**
+- **BAND PARANA** (MiTV): Agora **Band Esporte Clube** - Confiança **79%**
+- **BAND PAULISTA** (Vivo Play API): Agora **STU Pro Tour de Skate - Etapa do Rio de Janeiro - Final Feminina** - Confiança **64%**
+- **BAND RECIFE** (MiTV): Agora **Ao vivo - Etapa do Rio de Janeiro - Final Feminina** - Confiança **46%**
+- **BAND RIBEIRAO PRETO** (MiTV): Agora **Band Esporte Clube** - Confiança **77%**
+- **BAND RIO** (MiTV): Agora **Band Esporte Clube** - Confiança **56%**
+- **BAND SC TVBV** (MiTV): Agora **Band Esporte Clube** - Confiança **77%**
+- **BAND SJC** (MiTV): Agora **Band Esporte Clube** - Confiança **77%**
+- **BAND TRIANGULO** (Vivo Play API): Agora **STU Pro Tour de Skate - Etapa do Rio de Janeiro - Final Feminina** - Confiança **63%**
+- **BAND TV TRIBUNA RECIFE** (MiTV): Agora **Band Esporte Clube** - Confiança **79%**
+- **BAND VALE** (Vivo Play API): Agora **Band Esporte Clube** - Confiança **63%**
+- **CNN** (MiTV): Agora **Smerconish** - Confiança **54%**
+- **CTV NEWS** (TV Plus): Agora **Sem programação** - Confiança **15%**
+- **DPA FAST** (Open-EPG BR): Agora **D.P.A.- Detetives Do Prédio Azul** - Confiança **42%**
+- **EPTV ARARAQUARA** (Globo Oficial API): Agora **EPTV 1** - Confiança **46%**
+- **Globo** (MiTV): Agora **Ao vivo - Praça TV - 1ª Edição** - Confiança **63%**
+- **GLOBO ALAGOAS** (Globo Oficial API): Agora **AB1** - Confiança **49%**
+- **GLOBO AMAZÔNICA MANAUS** (Globo Oficial API): Agora **Jornal do Amazonas - 1ª Edição** - Confiança **54%**
+- **GLOBO CEARÁ** (Globo Oficial API): Agora **CETV 1ª Edição** - Confiança **37%**
+- **GLOBO EPSÃO CARLOS** (Globo Oficial API): Agora **EPTV 1** - Confiança **46%**
+- **GLOBO GAZETA ALAGOAS** (Globo Oficial API): Agora **AB1** - Confiança **49%**
+- **GLOBO GAZETA SUL** (Globo Oficial API): Agora **Gazeta Meio Dia** - Confiança **46%**
+- **GLOBO INTER PT** (Claro Git): Agora **SP1** - Confiança **81%**
+- **GLOBO INTER VALE MG** (Globo Oficial API): Agora **Inter 1** - Confiança **55%**
+- **GLOBO MIRANTE SÃO LUIS** (Globo Oficial API): Agora **JM1** - Confiança **46%**
+- **GLOBO NATAL** (MiTV): Agora **Inter 1** - Confiança **48%**
+- **GLOBO PE ASA BRANCA** (Globo Oficial API): Agora **AB1** - Confiança **46%**
+- **GLOBO RECIFE** (MiTV): Agora **Ao vivo - NE1** - Confiança **55%**
+- **GLOBO REDE AMAZONAS MACAPA** (MiTV): Agora **Ao vivo - Praça TV - 1ª Edição** - Confiança **75%**
+- **Globo Rio** (MiTV): Agora **Ao vivo - RJ1** - Confiança **63%**
+- **GLOBO RORAIMA** (Globo Oficial API): Agora **Jornal de Roraima - 1ª Edição** - Confiança **46%**
+- **GLOBO SANTA CRUZ** (Globo Oficial API): Agora **Bahia Meio Dia** - Confiança **54%**
+- **Globo São Paulo** (Globo Oficial API): Agora **SP1** - Confiança **49%**
+- **GLOBO TV ANHANGUERA GURUPI TOCANTINS** (MiTV): Agora **Ao vivo - JA1** - Confiança **55%**
+- **GLOBO TV ANHANGUERA PALMAS TOCANTINS** (MiTV): Agora **Ao vivo - JA1** - Confiança **55%**
+- **GLOBO TV GAZETA VITORIA ES** (Globo Oficial API): Agora **Gazeta Meio Dia** - Confiança **46%**
+- **GLOBO TV MIRANTE** (Globo Oficial API): Agora **JM1** - Confiança **49%**
+- **GLOBO TV OESTE BAHIA** (Globo Oficial API): Agora **Bahia Meio Dia** - Confiança **54%**
+- **GLOBO TV VANG TAUBATE** (Globo Oficial API): Agora **Link Vanguarda** - Confiança **54%**
+- **GLOBO VITÓRIA** (Globo Oficial API): Agora **Gazeta Meio Dia** - Confiança **46%**
+- **MAX 1** (MiTV): Agora **Madame Durocher** - Confiança **46%**
+- **NBR** (MiTV): Agora **Aqui Tem Infra** - Confiança **55%**
+- **NICK** (IPTV-EPG BR): Agora **Sem programação** - Confiança **15%**
+- **RBS CAXIAS** (Dearbulut BR): Agora **Sem programação** - Confiança **15%**
+- **RBS PASSO FUNDO GLOBO** (MiTV): Agora **Jornal do Almoço** - Confiança **46%**
+- **RECEITAS FAST** (Globo): Agora **Estrelas** - Confiança **46%**
+- **RECORD LITORAL VALE DO PARNAIBA** (MiTV): Agora **The Love School - Escola do Amor** - Confiança **79%**
+- **RECORD SERGIPE** (MiTV): Agora **The Love School - Escola do Amor** - Confiança **77%**
+- **RECORD SIC TV RONDONIA** (MiTV): Agora **The Love School - Escola do Amor** - Confiança **77%**
+- **RECORD SJR PRETO** (MiTV): Agora **The Love School - Escola do Amor** - Confiança **79%**
+- **RECORDTV ATALAIA** (MiTV): Agora **The Love School - Escola do Amor** - Confiança **77%**
+- **RECORDTV BAURU** (MiTV): Agora **The Love School - Escola do Amor** - Confiança **79%**
+- **RECORDTV CABRALIA** (Dearbulut BR): Agora **Jornal do Meio-Dia - Edição de Sábado** - Confiança **63%**
+- **RECORDTV CURITIBA** (MiTV): Agora **Balanço Geral PR - Edição de Sábado** - Confiança **37%**
+- **RECORDTV FLORIANOPOLIS** (MiTV): Agora **Balanço Geral SC - Edição de Sábado** - Confiança **37%**
+- **RECORDTV NDTV FLORIANOPOLIS** (MiTV): Agora **Balanço Geral SC - Edição de Sábado** - Confiança **37%**
+- **RECORDTV RECIFE** (MiTV): Agora **The Love School - Escola do Amor** - Confiança **77%**
+- **RECORDTV RIC MARINGA** (MiTV): Agora **The Love School - Escola do Amor** - Confiança **77%**
+- **RECORDTV RN TV TROPICAL** (MiTV): Agora **The Love School - Escola do Amor** - Confiança **79%**
+- **RECORDTV VITORIA** (MiTV): Agora **The Love School - Escola do Amor** - Confiança **77%**
+- **REDE 21** (Claro TV+ API): Agora **Igreja Universal do Reino de Deus** - Confiança **52%**
+- **REDE AMAZONICA CACOAL** (Dearbulut BR): Agora **JAM1** - Confiança **62%**
+- **REDE AMAZONICA CRUZEIRO DO SUL** (Globo Oficial API): Agora **Jornal do Acre - 1ª Edição** - Confiança **55%**
+- **REDE AMAZONICA MANACAPURU** (MiTV): Agora **JAM1** - Confiança **52%**
+- **REDE AMAZONICA RORAINOPOLIS** (Dearbulut BR): Agora **JAM1** - Confiança **62%**
+- **Rede Brasil** (EPG.lat BR): Agora **Os Três Patetas** - Confiança **73%**
+- **REDE CNT** (MiTV): Agora **Palavra Amiga** - Confiança **65%**
+- **SBT ALAGOAS TV PONTA VERDE** (MiTV): Agora **Iapois** - Confiança **35%**
+- **SBT ALTAMIRA** (MiTV): Agora **Ao vivo - SBT Notícias** - Confiança **79%**
+- **SBT CUIABA** (MiTV): Agora **Ao vivo - SBT Notícias** - Confiança **47%**
+- **SBT DIFUSORA** (MiTV): Agora **Ao vivo - SBT Notícias** - Confiança **79%**
+- **SBT FOZ DO IGUACU** (MiTV): Agora **Ao vivo - SBT Notícias** - Confiança **79%**
+- **SBT INTERIOR SP** (Vivo Play API): Agora **SBT Notícias** - Confiança **58%**
+- **SBT JORNAL PE** (MiTV): Agora **Show de Bola** - Confiança **35%**
+- **SBT MARINGA** (MiTV): Agora **Giro da Massa** - Confiança **44%**
+- **SBT NOVA FRIBURGO** (Vivo Play API): Agora **Cariocou** - Confiança **70%**
+- **SBT PONTA GROSSA** (MiTV): Agora **Ao vivo - SBT Notícias** - Confiança **79%**
+- **SBTRIO** (MiTV): Agora **Cariocou** - Confiança **50%**
+- **SBT SAO LUIZ** (MiTV): Agora **Ao vivo - SBT Notícias** - Confiança **79%**
+- **SBT SIM** (MiTV): Agora **Ao vivo - SBT Notícias** - Confiança **79%**
+- **SBT TAMBAU PARAIBA** (MiTV): Agora **Ao vivo - SBT Notícias** - Confiança **79%**
+- **SBT TH PLUS VALE** (MiTV): Agora **Ao vivo - SBT Notícias** - Confiança **58%**
+- **SBT TV ALTEROSA MG** (MiTV): Agora **Bola na Área** - Confiança **46%**
+- **SBT TV PIAUI** (MiTV): Agora **Sábado Série** - Confiança **35%**
+- **SBT TV RBS** (Vivo Play API): Agora **Meu Caderno de Receitas** - Confiança **69%**
+- **SBT TV RN** (MiTV): Agora **Ao vivo - SBT Notícias** - Confiança **79%**
+- **SBT VITORIOSA** (MiTV): Agora **Ao vivo - SBT Notícias** - Confiança **79%**
+- **TBS** (MiTV): Agora **Os Dez Mandamentos** - Confiança **56%**
+- **TCM** (MiTV): Agora **O Desafio das Águias** - Confiança **72%**
+- **TruTV** (MiTV): Agora **Dragon Ball Z** - Confiança **71%**
+- **Tv Cidade Verde Picos** (MiTV): Agora **Sábado Série** - Confiança **35%**
+- **TVE BAHIA** (MiTV): Agora **Bem Viver** - Confiança **47%**
+- **TV GRANDE RIO PETROLINA** (Globo Oficial API): Agora **GR 1** - Confiança **46%**
+- **TV LIBERAL ALTAMIRA** (Globo Oficial API): Agora **JL1 - Jornal Liberal 1ª Edição** - Confiança **52%**
+- **TV LIBERAL REDENCAO** (Globo Oficial API): Agora **JL1 - Jornal Liberal 1ª Edição** - Confiança **52%**
+- **TV Santa Cruz Bahia** (MiTV): Agora **Ao vivo - Bahia Meio Dia** - Confiança **49%**
+- **UNIVERSAL REALITY** (Claro Git): Agora **Below Deck - Vida a Bordo** - Confiança **67%**
+- **AGRO CANAL** (TV Plus): Agora **Terralmo Negócios Rurais** - Confiança **31%**
+- **BAND BRASILIA** (MiTV): Agora **Ao vivo - Etapa do Rio de Janeiro - Final Feminina** - Confiança **55%**
+- **Band Curitiba** (MiTV): Agora **Ao vivo - Etapa do Rio de Janeiro - Final Feminina** - Confiança **58%**
+- **Band Maceio** (MiTV): Agora **Ao vivo - Etapa do Rio de Janeiro - Final Feminina** - Confiança **54%**
+- **BAND PA** (MiTV): Agora **Ao vivo - Etapa do Rio de Janeiro - Final Feminina** - Confiança **53%**
+- **BAND PR** (MiTV): Agora **Ao vivo - Etapa do Rio de Janeiro - Final Feminina** - Confiança **58%**
+- **BAND TV ARAPUAN PB** (MiTV): Agora **Band Esporte Clube** - Confiança **77%**
+- **BOX KIDS TV** (Vivo Play API): Agora **Recreio do Jacarelvis** - Confiança **64%**
+- **Chef TV** (MiTV): Agora **Dicas Imperdíveis** - Confiança **66%**
+- **DREAMWORKS** (Vivo Play API): Agora **O Chefinho - De Volta aos Negócios** - Confiança **58%**
+- **GLOBO AMAZONICA ITACOATIARA** (MiTV): Agora **JAM1** - Confiança **55%**
+- **GLOBO AMAZÔNICA MACAPÁ** (MiTV): Agora **Ao vivo - Praça TV - 1ª Edição** - Confiança **75%**
+- **GLOBO AMAZONICA PARINTINS** (MiTV): Agora **JAM1** - Confiança **55%**
+- **GLOBO ANHANGUERA** (MiTV): Agora **Ao vivo - JA1** - Confiança **60%**
+- **GLOBO ANHANGUERA ANAPOLIS** (MiTV): Agora **Ao vivo - JA1** - Confiança **55%**
+- **GLOBO ANHANGUERA ITUMBIARA** (MiTV): Agora **Ao vivo - JA1** - Confiança **55%**
+- **GLOBO ANHANGUERA JATAI** (MiTV): Agora **Ao vivo - JA1** - Confiança **55%**
+- **GLOBO ANHANGUERA LUZIANIA** (MiTV): Agora **Ao vivo - JA1** - Confiança **58%**
+- **GLOBO ANHANGUERA PORANGATU** (MiTV): Agora **Ao vivo - JA1** - Confiança **58%**
+- **GLOBO ANHANGUERA TOCANTINS** (MiTV): Agora **Ao vivo - JA1** - Confiança **58%**
+- **GLOBO ASA BRANCA** (Globo Oficial API): Agora **AB1** - Confiança **46%**
+- **GLOBO BELÉM LIBERAL** (MiTV): Agora **Ao vivo - JL1** - Confiança **74%**
+- **GLOBO BOA VISTA RORAIMA** (MiTV): Agora **Ao vivo - Praça TV - 1ª Edição** - Confiança **75%**
+- **GLOBO CACOAL** (MiTV): Agora **Ao vivo - Praça TV - 1ª Edição** - Confiança **75%**
+- **GLOBO DIÁRIO FORTALEZA** (MiTV): Agora **Ao vivo - CE1** - Confiança **54%**
+- **GLOBO DIVINÓPOLIS** (Claro Git): Agora **SP1** - Confiança **81%**
+- **Globo EPTV Central** (Globo Oficial API): Agora **EPTV 1** - Confiança **46%**
+- **GLOBO GAZETA ES** (Globo Oficial API): Agora **Gazeta Meio Dia** - Confiança **46%**
+- **GLOBO GAZETA SUL ES** (Globo Oficial API): Agora **Gazeta Meio Dia** - Confiança **46%**
+- **Globo Integração Araxa** (Globo Oficial API): Agora **MG1** - Confiança **76%**
+- **Globo Integração Uberaba** (MiTV): Agora **Ao vivo - Praça TV - 1ª Edição** - Confiança **75%**
+- **GLOBO INTERTV CEL FABRICIANO** (Globo Oficial API): Agora **Inter 1 RJ** - Confiança **54%**
+- **GLOBO INTERTV GOV VALADARES** (Globo Oficial API): Agora **Inter 1 RJ** - Confiança **54%**
+- **GLOBO JUAZEIRO DO NORTE** (MiTV): Agora **Ao vivo - Praça TV - 1ª Edição** - Confiança **75%**
+- **GLOBO MIRANTE COCAIS** (Globo Oficial API): Agora **JM1** - Confiança **49%**
+- **GLOBO NACIONAL** (Claro Git): Agora **SP1** - Confiança **81%**
+- **Globo Novelas** (Claro Git): Agora **Tropicaliente** - Confiança **89%**
+- **GLOBO NOW** (Claro Git): Agora **SP1** - Confiança **81%**
+- **GLOBO NSC CENTRO OESTE** (Globo Oficial API): Agora **Jornal do Almoço** - Confiança **55%**
+- **GLOBO OESTE BARREIRAS BAHIA** (Globo Oficial API): Agora **Bahia Meio Dia** - Confiança **54%**
+- **GLOBO PORTO VELHO** (MiTV): Agora **Ao vivo - Praça TV - 1ª Edição** - Confiança **75%**
+- **Globo RBS Centro Oeste** (MiTV): Agora **Jornal do Almoço** - Confiança **53%**
+- **Globo RBS Criciúma** (Globo Oficial API): Agora **Jornal do Almoço** - Confiança **53%**
+- **GLOBO RBS SANTA MARIA** (MiTV): Agora **Jornal do Almoço** - Confiança **53%**
+- **GLOBO RBS TV CRUZ ALTA** (MiTV): Agora **Jornal do Almoço** - Confiança **53%**
+- **GLOBO RBS TV ERECHIM** (MiTV): Agora **Jornal do Almoço** - Confiança **53%**
+- **GLOBO RBS TV SANTA ROSA** (MiTV): Agora **Jornal do Almoço** - Confiança **50%**
+- **GLOBO RBS TV URUGUAIANA** (MiTV): Agora **Jornal do Almoço** - Confiança **53%**
+- **Globo Recife PE** (Globo Oficial API): Agora **NE1** - Confiança **37%**
+- **GLOBO RIO SUL** (Globo Oficial API): Agora **RJ1 - TV Rio Sul** - Confiança **55%**
+- **GLOBO RJ ALTO LITORAL** (MiTV): Agora **Ao vivo - RJ1** - Confiança **63%**
+- **GLOBO RJ INTERIOR** (MiTV): Agora **Ao vivo - RJ1** - Confiança **63%**
+- **GLOBO RPC GUARAPUAVA** (Globo Oficial API): Agora **Meio-Dia Paraná** - Confiança **51%**
+- **GLOBO TAPAJÓS PA** (Globo Oficial API): Agora **JL1 - Jornal Liberal 1ª Edição** - Confiança **52%**
+- **GLOBO TAPAJÓS SANTARÉM** (MiTV): Agora **Ao vivo - Praça TV - 1ª Edição** - Confiança **75%**
+- **GLOBO TEM ITAPETININGA** (Globo Oficial API): Agora **Especial Novorizontino: "És o Orgulho do Interior"** - Confiança **46%**
+- **Globo TV Asa Branca PE** (Globo Oficial API): Agora **AB1** - Confiança **46%**
+- **Globo TV Cabo Branco PB** (MiTV): Agora **Ao vivo - JPB1** - Confiança **61%**
+- **Globo TV Clube PI** (MiTV): Agora **PI1** - Confiança **50%**
+- **Globo TV Grande Rio PE** (Globo Oficial API): Agora **GR 1** - Confiança **46%**
+- **GLOBO TV GUAJARÁ MIRIM** (Claro Git): Agora **SP1** - Confiança **81%**
+- **GLOBO TV ITACOTIARA** (Claro Git): Agora **SP1** - Confiança **81%**
+- **GLOBO TV JI PARANA** (Globo Oficial API): Agora **Jornal de Rondônia - 1ª edição** - Confiança **46%**
+- **Globo TV Oeste BA** (Globo Oficial API): Agora **Bahia Meio Dia** - Confiança **54%**
+- **GLOBO TV PARINTINS** (MiTV): Agora **Ao vivo - Praça TV - 1ª Edição** - Confiança **75%**
+- **GLOBO TV RBS BAGÉ** (MiTV): Agora **Jornal do Almoço** - Confiança **53%**
+- **Globo TV Subaé BA** (Globo Oficial API): Agora **Bahia Meio Dia** - Confiança **54%**
+- **Globo TV Sudoeste BA** (Globo Oficial API): Agora **Bahia Meio Dia** - Confiança **54%**
+- **GLOBO TV VANGUARDA TTE** (Globo Oficial API): Agora **Link Vanguarda** - Confiança **54%**
+- **GLOBO TV VILHENA** (MiTV): Agora **Ao vivo - Praça TV - 1ª Edição** - Confiança **75%**
+- **Globo Vanguarda Taubaté** (Globo Oficial API): Agora **Link Vanguarda** - Confiança **54%**
+- **LA Boomerang** (Vivo Play API): Agora **Pocoyo** - Confiança **70%**
+- **LA Cartoon Network** (Claro Git): Agora **Ursinhos Em Curso** - Confiança **77%**
+- **LA Discovery** (Claro Git): Agora **Ilhas Tropicais** - Confiança **73%**
+- **LA Discovery KIDS** (Claro Git): Agora **Peppa Pig** - Confiança **77%**
+- **LA Discovery Science** (Claro Git): Agora **Códigos e Conspirações** - Confiança **75%**
+- **LA Discovery Turbo** (Claro Git): Agora **Invasão de Garagens** - Confiança **75%**
+- **LA ESPN 2** (MiTV): Agora **Ao vivo - Monza x Como** - Confiança **69%**
+- **LA ESPN 3** (Claro Git): Agora **Suécia x Escócia - ao vivo** - Confiança **61%**
+- **LA HBO Family** (TV Plus): Agora **Happy Feet 2: O Pinguim** - Confiança **75%**
+- **LA HBO PLUS** (IPTV-EPG BR): Agora **Superman** - Confiança **76%**
+- **LIKE** (Claro TV+ API): Agora **Trailers, Entrevistas e Festivais** - Confiança **51%**
+- **MEgaTV** (MiTV): Agora **Vício Tem Cura** - Confiança **56%**
+- **Paramount Channel** (EPGShare BR2): Agora **Sem programação** - Confiança **15%**
+- **PARAMOUNT PLUS PLTF 1** (Claro Git): Agora **Libertadores e Sulamericana** - Confiança **52%**
+- **PARAMOUNT PLUS PLTF 2** (Claro Git): Agora **Libertadores e Sulamericana** - Confiança **54%**
+- **PARAMOUNT PLUS PLTF 3** (Claro Git): Agora **Libertadores e Sulamericana** - Confiança **54%**
+- **RECORD CORREIO PB** (MiTV): Agora **The Love School - Escola do Amor** - Confiança **79%**
+- **RECORD ES** (MiTV): Agora **The Love School - Escola do Amor** - Confiança **79%**
+- **RECORD FLORIANÓPOLIS SC NDTV** (MiTV): Agora **Balanço Geral SC - Edição de Sábado** - Confiança **37%**
+- **RECORD MT** (MiTV): Agora **Jornal do Meio-Dia - Edição de Sábado** - Confiança **37%**
+- **RECORD NATAL** (MiTV): Agora **The Love School - Escola do Amor** - Confiança **77%**
+- **RECORD PA** (MiTV): Agora **The Love School - Escola do Amor** - Confiança **48%**
+- **RECORD PAJUÇARA AL** (MiTV): Agora **The Love School - Escola do Amor** - Confiança **46%**
+- **RECORD PIAUÍ TV ANTENA 10** (MiTV): Agora **The Love School - Escola do Amor** - Confiança **77%**
+- **RECORD PR** (MiTV): Agora **Balanço Geral PR - Edição de Sábado** - Confiança **37%**
+- **RECORD REMANSO MA** (MiTV): Agora **The Love School - Escola do Amor** - Confiança **79%**
+- **RECORD RN** (MiTV): Agora **The Love School - Escola do Amor** - Confiança **79%**
+- **RECORD SC** (MiTV): Agora **Balanço Geral SC - Edição de Sábado** - Confiança **37%**
+- **RECORD SIC RO** (Dearbulut BR): Agora **The Love School - Escola do Amor** - Confiança **62%**
+- **RECORD TO** (MiTV): Agora **The Love School - Escola do Amor** - Confiança **37%**
+- **Record TV Bahia Itabuna** (MiTV): Agora **The Love School - Escola do Amor** - Confiança **48%**
+- **Record TV Fortaleza** (MiTV): Agora **The Love School - Escola do Amor** - Confiança **77%**
+- **Record TV Guaíba RS** (MiTV): Agora **The Love School - Escola do Amor** - Confiança **57%**
+- **Record TV Rio Preto** (Vivo Play API): Agora **The Love School - Escola do Amor** - Confiança **64%**
+- **Record TV Santos e Vale** (MiTV): Agora **The Love School - Escola do Amor** - Confiança **79%**
+- **REDE BRASIL TV** (EPG.lat BR): Agora **Os Três Patetas** - Confiança **73%**
+- **REDE FAMILIA** (MiTV): Agora **Família Kids** - Confiança **53%**
+- **REDE MINAS** (MiTV): Agora **Geraes** - Confiança **54%**
+- **Sabor & Arte** (Vivo Play API): Agora **Vem, Larissa** - Confiança **69%**
+- **SBT Alagoas** (MiTV): Agora **Iapois** - Confiança **35%**
+- **SBT ALLAMANDA RO** (Vivo Play API): Agora **Cariocou** - Confiança **70%**
+- **SBT AM** (MiTV): Agora **Ao vivo - SBT Notícias** - Confiança **79%**
+- **SBT AMAZONAS** (MiTV): Agora **Ao vivo - SBT Notícias** - Confiança **79%**
+- **SBT BA** (MiTV): Agora **Central do Juca** - Confiança **43%**
+- **SBT CASTANHAL TV PARAENSE** (MiTV): Agora **Ao vivo - SBT Notícias** - Confiança **79%**
+- **SBT CENTRAL** (Vivo Play API): Agora **SBT Notícias** - Confiança **69%**
+- **SBT CUIABA MT** (Dearbulut BR): Agora **SBT Notícias** - Confiança **40%**
+- **SBT Difusora Caxias** (MiTV): Agora **Ao vivo - SBT Notícias** - Confiança **79%**
+- **SBT GO** (Genius): Agora **É Sábado** - Confiança **43%**
+- **SBT MA** (Dearbulut BR): Agora **Assembleia de Deus - Brás** - Confiança **31%**
+- **SBT MG** (MiTV): Agora **Bola na Área** - Confiança **44%**
+- **SBT MT** (MiTV): Agora **Ao vivo - SBT Notícias** - Confiança **47%**
+- **SBT Nacional** (Dearbulut BR): Agora **SBT Notícias** - Confiança **71%**
+- **SBT PA** (MiTV): Agora **Ao vivo - SBT Notícias** - Confiança **47%**
+- **SBT PA GUAJARÁ** (MiTV): Agora **Ao vivo - SBT Notícias** - Confiança **47%**
+- **SBT PE** (MiTV): Agora **Show de Bola** - Confiança **44%**
+- **SBT PI** (MiTV): Agora **Sábado Série** - Confiança **35%**
+- **SBT Rede Massa PR** (MiTV): Agora **Giro da Massa** - Confiança **56%**
+- **SBT RIBEIRÃO PRETO** (MiTV): Agora **Ao vivo - SBT Notícias** - Confiança **79%**
+- **SBT SAO LUIZ MA** (Dearbulut BR): Agora **Assembleia de Deus - Brás** - Confiança **31%**
+- **SBT SC** (MiTV): Agora **Ao vivo - SBT Notícias** - Confiança **35%**
+- **SBT SCC** (MiTV): Agora **Ao vivo - SBT Notícias** - Confiança **79%**
+- **SBT TO** (MiTV): Agora **Ao vivo - SBT Notícias** - Confiança **35%**
+- **SBT TRIBUNAES** (MiTV): Agora **Ao vivo - SBT Notícias** - Confiança **79%**
+- **SBT TV Tambaú PB** (Open-EPG BR): Agora **Sem programação** - Confiança **21%**
+- **SPORTV 4** (Globo): Agora **Sem programação** - Confiança **28%**
+- **TV A CRÍTICA** (MiTV): Agora **A Critica nos Bairros** - Confiança **60%**
+- **TV DIARIO FORTALEZA** (MiTV): Agora **Jogada - 1º Tempo** - Confiança **58%**
+- **TV ESCOLA** (MiTV): Agora **Zumbido** - Confiança **46%**
+- **TV IMACULADA** (TV Plus): Agora **Respostas** - Confiança **30%**
+- **TV MEIO NORTE** (TV Plus): Agora **Mixtura** - Confiança **22%**
+- **TV MUNDO MAIOR** (TV Plus): Agora **Recuperação** - Confiança **30%**
+- **TV PAMPA** (MiTV): Agora **14º Fórum Econômico Gaúcho** - Confiança **57%**
+- **UNIVERSAL** (Claro Git): Agora **Chicago Fire** - Confiança **85%**
+- **Xsports 2** (Dearbulut BR): Agora **Caxias do Sul x Fortaleza** - Confiança **42%**
+- **Sportynet PLUS 1** (Claro Git): Agora **Programação Esportiva** - Confiança **46%**
+- **Sportynet PLUS 2** (Claro Git): Agora **Programação Esportiva** - Confiança **46%**
+- **Sabor & Art** (Vivo Play API): Agora **Vem, Larissa** - Confiança **69%**
+- **Sportynet PLUS 3** (Claro Git): Agora **Programação Esportiva** - Confiança **38%**
+- **TIMES Exclusivo CNBC** (Vivo Play API): Agora **Jornal Times Brasil** - Confiança **49%**
+- **CARTOON NETWOORK** (MiTV): Agora **Ursinhos em Curso** - Confiança **85%**
+- **CULTURA PA** (Vivo Play API): Agora **Agrocultura** - Confiança **66%**
+- **EVANGELIZAR** (Vivo Play API): Agora **Santuário Nossa Senhora de Guadalupe** - Confiança **58%**
+- **FOOD NETWOORK** (MiTV): Agora **Na Pegada dos Food Trucks** - Confiança **71%**
+- **RECORD NSC SANTA CATARINA** (MiTV): Agora **The Love School - Escola do Amor** - Confiança **77%**
+- **RECORD TV PARANA** (MiTV): Agora **The Love School - Escola do Amor** - Confiança **77%**
+- **RECORD SERGIPE ATALAIA** (MiTV): Agora **The Love School - Escola do Amor** - Confiança **77%**
+- **SBT JANGADEIRO** (MiTV): Agora **Acontece na TV** - Confiança **47%**
+- **SBT PARANA** (MiTV): Agora **Giro da Massa** - Confiança **56%**
+- **TOONSCAST** (MiTV): Agora **Scooby Doo, Cadê Você?** - Confiança **74%**
+- **SPORTYNET** (Vivo Play API): Agora **Entrevista Maycon Cardozo Bayern** - Confiança **56%**
+- **Band FM Bahia** (Dearbulut BR): Agora **Mundo dos Negócios** - Confiança **47%**
+- **Jovem Pan SP** (Claro Git): Agora **Fast News - 1ª Edição** - Confiança **73%**
+- **Band News RJ** (MiTV): Agora **Tarde BandNews** - Confiança **80%**
+- **GLOBO RJ INTER ALTO LITORAL** (Globo Oficial API): Agora **Inter 1 RJ** - Confiança **54%**
+- **GLOBO RJ INTER TV ALTO LITORAL** (Globo Oficial API): Agora **Inter 1 RJ** - Confiança **54%**
+- **GLOBO RJ PLANÍCIE** (MiTV): Agora **Ao vivo - RJ1** - Confiança **63%**
+- **GLOBO EPTV CENTRAL SÃO CARLOS SP** (Globo Oficial API): Agora **EPTV 1** - Confiança **46%**
+- **GLOBO TV BELÉM** (Globo Oficial API): Agora **JL1 - Jornal Liberal 1ª Edição** - Confiança **54%**
+- **GLOBO TV BRASÍLIA** (MiTV): Agora **Ao vivo - DF1** - Confiança **63%**
+- **GLOBO TV PORTO VELHO** (MiTV): Agora **Ao vivo - Praça TV - 1ª Edição** - Confiança **75%**
+- **GLOBO AMAZONICA RO** (Globo Oficial API): Agora **Jornal de Rondônia - 1ª edição** - Confiança **46%**
+- **GLOBO AMAZÔNICA CRUZEIRO ACRE** (MiTV): Agora **Ao vivo - Praça TV - 1ª Edição** - Confiança **75%**
+- **GLOBO BAHIA SANTA CRUZ** (Globo Oficial API): Agora **Bahia Meio Dia** - Confiança **54%**
+- **GLOBO BAHIA VDC** (Globo Oficial API): Agora **Bahia Meio Dia** - Confiança **54%**
+- **GLOBO INTEGRAÇÃO UBERLÂNDIA** (Globo Oficial API): Agora **MG1** - Confiança **76%**
+- **GLOBO INTER CABUGI RN** (MiTV): Agora **Inter 1** - Confiança **52%**
+- **GLOBO INTER TV CORONEL FABRICIANO** (Globo Oficial API): Agora **Inter 1 RJ** - Confiança **54%**
+- **GLOBO INTER TV GOVERNADOR VALADARES** (MiTV): Agora **Inter 1** - Confiança **52%**
+- **GLOBO NSC TV JOINVILLE** (Globo Oficial API): Agora **Jornal do Almoço** - Confiança **55%**
+- **GLOBO RBS SANTA CRUZ** (MiTV): Agora **Ao vivo - Bahia Meio Dia** - Confiança **52%**
+- **GLOBO SÃO JOSÉ DO RIO PRETO** (Globo Oficial API): Agora **SP1** - Confiança **67%**
+- **GLOBO TV ANHANGUERA TOCANTINS** (MiTV): Agora **Ao vivo - JA1** - Confiança **58%**
+- **GLOBO TV CLUBE PIAUÍ** (MiTV): Agora **PI1** - Confiança **50%**
+- **GLOBO TV FRONTEIRA PAULISTA** (Globo Oficial API): Agora **SP1** - Confiança **67%**
+- **GLOBO TV GAZETA ES** (Globo Oficial API): Agora **Gazeta Meio Dia** - Confiança **46%**
+- **GLOBO TV INTEGRAÇÃO ITUITABA** (Claro Git): Agora **SP1** - Confiança **81%**
+- **GLOBO TV INTEGRAÇÃO JUIZ DE FORA MG** (Globo Oficial API): Agora **MG1** - Confiança **63%**
+- **GLOBO TV LIBERAL PARAUABEBAS** (Globo Oficial API): Agora **JL1 - Jornal Liberal 1ª Edição** - Confiança **52%**
+- **GLOBO TV RECIFE** (MiTV): Agora **Ao vivo - NE1** - Confiança **55%**
+- **GLOBO TV TEM TAUBATÉ** (Globo Oficial API): Agora **SP1** - Confiança **67%**
+- **GLOBO TV VANGUARDA SJC** (Globo Oficial API): Agora **Link Vanguarda** - Confiança **54%**
+- **GLOBO TV VERDES MARES CE** (MiTV): Agora **Ao vivo - CE1** - Confiança **54%**
+- **Globo Vanguarda S. J. dos Campos** (MiTV): Agora **Ao vivo - Jornal do Almoço** - Confiança **54%**
+- **Globo Integração Ituiutaba MG** (Globo Oficial API): Agora **MG1** - Confiança **64%**
+- **Globo Integracao Juiz de Fora** (Globo Oficial API): Agora **MG1** - Confiança **52%**
+- **Globo Inter TV dos Vales MG** (Globo): Agora **Jornal GloboNews - Edição do Meio-dia - ao vivo** - Confiança **83%**
+- **Globo Inter TV Alto Litoral RJ** (Globo Oficial API): Agora **Inter 1 RJ** - Confiança **54%**
+- **Globo Inter TV Planície RJ** (Globo Oficial API): Agora **Inter 1 RJ** - Confiança **54%**
+- **Globo Inter TV Serra Mar RJ** (Globo Oficial API): Agora **Inter 1 RJ** - Confiança **54%**
+- **Globo NSC TV Centro Oeste Joaçaba** (Globo Oficial API): Agora **Jornal do Almoço** - Confiança **55%**
+- **Globo RBS TV dos Vales Santa Cruz do Sul** (MiTV): Agora **Ao vivo - Bahia Meio Dia** - Confiança **52%**
+- **Globo TV Anhanguera Palmas TO** (MiTV): Agora **Ao vivo - JA1** - Confiança **55%**
+- **Globo TV Anhanguera Gurupi TO** (MiTV): Agora **Ao vivo - JA1** - Confiança **55%**
+- **Globo TV Anhanguera Araguaina TO** (MiTV): Agora **Ao vivo - JA1** - Confiança **55%**
+- **Globo Verdes Mares Fortaleza** (Dearbulut BR): Agora **CE1** - Confiança **48%**
+- **Globo Verdes Mares Cariri CE** (MiTV): Agora **Ao vivo - CE1** - Confiança **54%**
+- **Globo TV Santa Cruz do Sul Itabuna BA** (Globo Oficial API): Agora **Bahia Meio Dia** - Confiança **54%**
+- **Globo TV São Francisco BA** (Globo Oficial API): Agora **Bahia Meio Dia** - Confiança **54%**
+- **Globo Inter TV Cabugi Natal RN** (MiTV): Agora **Inter 1** - Confiança **52%**
+- **Globo Inter TV Costa Branca RN** (MiTV): Agora **Inter 1** - Confiança **52%**
+- **Globo TV Liberal Belém PA** (Globo Oficial API): Agora **JL1 - Jornal Liberal 1ª Edição** - Confiança **52%**
+- **Globo TV Liberal Redenção PA** (Globo Oficial API): Agora **JL1 - Jornal Liberal 1ª Edição** - Confiança **52%**
+- **Globo TV Liberal Castanhal PA** (Globo Oficial API): Agora **JL1 - Jornal Liberal 1ª Edição** - Confiança **52%**
+- **Globo TV Liberal Altamira PA** (Globo Oficial API): Agora **JL1 - Jornal Liberal 1ª Edição** - Confiança **52%**
+- **Globo TV Liberal Maraba PA** (Globo Oficial API): Agora **JL1 - Jornal Liberal 1ª Edição** - Confiança **52%**
+- **Globo TV Liberal Paragominas PA** (Globo Oficial API): Agora **JL1 - Jornal Liberal 1ª Edição** - Confiança **52%**
+- **Globo TV Liberal Parauapebas PA** (Globo Oficial API): Agora **JL1 - Jornal Liberal 1ª Edição** - Confiança **52%**
+- **Globo TV Tapajós Santarém PA** (Globo Oficial API): Agora **JL1 - Jornal Liberal 1ª Edição** - Confiança **52%**
+- **Globo TV Mirante São Luís MA** (Globo Oficial API): Agora **JM1** - Confiança **49%**
+- **Globo TV Mirante Balsas MA** (Globo Oficial API): Agora **JM1** - Confiança **49%**
+- **Globo TV Mirante Imperatriz MA** (Globo Oficial API): Agora **JM1** - Confiança **49%**
+- **Globo TV Mirante Cocais MA** (Globo Oficial API): Agora **JM1** - Confiança **49%**
+- **Globo TV Alvorada do Sul PI** (Globo Oficial API): Agora **PITV1** - Confiança **46%**
+- **Globo Rede Amazônica Parintins AM** (MiTV): Agora **JAM1** - Confiança **55%**
+- **Globo Rede Amazônica Macapá AP** (Globo Oficial API): Agora **Jornal do Amapá - 1ª Edição** - Confiança **46%**
+- **Globo Rede Amazônica Porto Velho RO** (Globo Oficial API): Agora **Jornal de Rondônia - 1ª edição** - Confiança **67%**
+- **Globo Rede Amazônica Boa Vista RR** (Globo Oficial API): Agora **Jornal de Roraima - 1ª Edição** - Confiança **46%**
+- **Globo Rede Amazônica Rio Branco AC** (Globo Oficial API): Agora **Jornal do Acre - 1ª Edição** - Confiança **53%**
+- **Globo Rede Amazônica Coari AM** (MiTV): Agora **JAM1** - Confiança **53%**
+- **Globo Rede Amazônica Humaita AM** (Globo Oficial API): Agora **Jornal do Amazonas - 1ª Edição** - Confiança **54%**
+- **Globo Rede Amazônica Itacoatiara AM** (MiTV): Agora **JAM1** - Confiança **53%**
+- **Globo Rede Amazônica Manacapuru AM** (Globo Oficial API): Agora **Jornal do Amazonas - 1ª Edição** - Confiança **54%**
+- **Globo Rede Amazônica Rorainópolis RR** (Globo Oficial API): Agora **Jornal de Roraima - 1ª Edição** - Confiança **46%**
+- **Globo Rede Amazônica Cruzeiro do Sul AC** (Globo Oficial API): Agora **Jornal do Acre - 1ª Edição** - Confiança **48%**
+- **Globo Rede Amazônica Ariquemedes RO** (Globo Oficial API): Agora **Jornal de Rondônia - 1ª edição** - Confiança **46%**
+- **Globo Rede Amazônica Coacal RO** (Globo Oficial API): Agora **Jornal de Rondônia - 1ª edição** - Confiança **46%**
+- **Globo Rede Amazônica Ji Paraná RO** (Globo Oficial API): Agora **Jornal de Rondônia - 1ª edição** - Confiança **46%**
+- **Globo Rede Amazônica Vilhena RO** (Globo Oficial API): Agora **Jornal de Rondônia - 1ª edição** - Confiança **46%**
+- **Globo Asa Branca Caruaru PE** (Globo Oficial API): Agora **AB1** - Confiança **46%**
+- **GLOBO PE** (Globo Oficial API): Agora **AB1** - Confiança **46%**
+- **SBT JORNAL** (MiTV): Agora **Show de Bola** - Confiança **35%**
+- **BAND TV ARAPUAN** (MiTV): Agora **Band Esporte Clube** - Confiança **77%**
+- **SBT TV Tambaú** (Open-EPG BR): Agora **Sem programação** - Confiança **21%**
+- **FUTURAMA** (Claro Git): Agora **Manual De Sobrevivência Para O Século x X I** - Confiança **78%**
+- **FBI Internacional** (Claro Git): Agora **Talentos Em Grande** - Confiança **55%**
+- **XXX Sextreme** (MiTV): Agora **Brincando com a Loira P...a** - Confiança **61%**
+- **Pantanal** (Dearbulut BR): Agora **Programação RedeTV!** - Confiança **45%**
+- **Eurochannel** (MiTV): Agora **Amor no Paraíso** - Confiança **73%**
+- **France 24** (EPG.lat BR): Agora **Esrpl Noticias** - Confiança **57%**
+- **Sony Movies** (EPGShare BR1): Agora **Cores da Justiça** - Confiança **69%**
