@@ -350,6 +350,31 @@ def _egress_info() -> str:
     return _EGRESS_INFO["v"]
 
 
+_CF_CODES = {
+    "1005": "o dono do site bloqueou o ASN (rede) deste IP: típico de datacenter/GitHub",
+    "1006": "o IP foi banido pelo dono do site", "1007": "o IP foi banido pelo dono do site", "1008": "o IP foi banido pelo dono do site",
+    "1009": "o dono do site bloqueou o PAÍS/região deste IP",
+    "1010": "assinatura do cliente (navegador/bot) bloqueada",
+    "1015": "limite de requisições (rate limit): espere ou reduza a frequência",
+    "1020": "uma regra de firewall (WAF) do provedor bloqueou esta requisição (IP/ASN/país/bot)",
+}
+
+
+def cloudflare_reason(resp) -> str:
+    """Se a resposta é uma página de bloqueio da Cloudflare, devolve o motivo legível ('' se não for)."""
+    hdr = {k.lower(): v for k, v in resp.headers.items()}
+    body = (getattr(resp, "text", "") or "")
+    is_cf = "cloudflare" in hdr.get("server", "").lower() or "cf-ray" in hdr or "cloudflare" in body[:4000].lower()
+    if not is_cf:
+        return ""
+    if hdr.get("cf-mitigated") == "challenge" or "Just a moment" in body[:2000]:
+        return "desafio anti-bot da Cloudflare (JS/captcha): o cloudscraper tenta resolver; se persistir, use outro IP"
+    m = re.search(r"(?:error\s*(?:code:?\s*)?|code:\s*)(1\d{3})\b", body, re.IGNORECASE)
+    if m:
+        return f"Cloudflare erro {m.group(1)}: {_CF_CODES.get(m.group(1), 'acesso negado pelo firewall do site')}"
+    return "Cloudflare bloqueou o acesso (página de bloqueio sem código legível)"
+
+
 def _print_block_diagnostics(url: str, attempts: list[str], last_resp, secrets: list[str]) -> None:
     host = urllib.parse.urlparse(url).netloc
     if host in _DIAG_DONE:
@@ -362,6 +387,9 @@ def _print_block_diagnostics(url: str, attempts: list[str], last_resp, secrets: 
         extras = {k: hdr[k] for k in ("server", "cf-ray", "via", "x-cache", "content-type") if k in hdr}
         prev = _redact((last_resp.text or "").strip()[:100].replace("\n", " "), secrets)
         print(f"       resposta: HTTP {last_resp.status_code} {extras} início do corpo: {prev!r}")
+        cf = cloudflare_reason(last_resp)
+        if cf:
+            print(f"       => {cf}")
     print(f"       IP de saída do runner: {_egress_info()}")
     codes = " ".join(attempts)
     if "403" in codes or "401" in codes:
