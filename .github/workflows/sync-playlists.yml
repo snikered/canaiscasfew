@@ -12,8 +12,9 @@ concurrency:
 
 jobs:
   sincronizar:
-    runs-on: ubuntu-latest
-    timeout-minutes: 10
+    # Defina a variável de repositório RUNNER_LABEL=self-hosted para rodar no SEU computador/servidor (IP residencial)
+    runs-on: ${{ vars.RUNNER_LABEL || 'ubuntu-latest' }}
+    timeout-minutes: 20
     if: ${{ github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success' }}
     env:
       PYTHONUNBUFFERED: "1"
@@ -24,7 +25,13 @@ jobs:
       M3U_URL_5: ${{ secrets.M3U_URL_5 }}
       GIST_TOKEN: ${{ secrets.GIST_TOKEN }}
       GIST_ID: ${{ secrets.GIST_ID }}
-      BR_PROXY: ${{ secrets.BR_PROXY }}
+      BR_PROXY: ${{ secrets.BR_PROXY }}          # proxy para TODAS as listas (opcional)
+      M3U_PROXY_1: ${{ secrets.M3U_PROXY_1 }}    # proxy só da lista n (opcional; tem prioridade sobre BR_PROXY)
+      M3U_PROXY_2: ${{ secrets.M3U_PROXY_2 }}
+      M3U_PROXY_3: ${{ secrets.M3U_PROXY_3 }}
+      M3U_PROXY_4: ${{ secrets.M3U_PROXY_4 }}
+      M3U_PROXY_5: ${{ secrets.M3U_PROXY_5 }}
+      PROXY_MODE: ${{ vars.PROXY_MODE || 'fallback' }}   # fallback = tenta direto e, se bloquear, usa o proxy; always = só proxy
       EPG_PUBLIC_URL: "https://raw.githubusercontent.com/${{ github.repository }}/epg/epg.xml.gz"
 
     steps:
@@ -43,7 +50,7 @@ jobs:
 
       - name: Instalar dependências
         run: |
-          pip install requests cloudscraper urllib3
+          pip install "requests[socks]" cloudscraper urllib3
 
       - name: Corrigir TVG-IDs das listas e enviar para o Gist Secreto
         run: |
