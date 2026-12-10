@@ -290,35 +290,113 @@ def build_br_headers(ua: str, host_url: str = "") -> dict[str, str]:
     return headers
 
 
-def create_http_client() -> requests.Session:
+# --------------------------------------------------------------------------- rede
+# 403 igual para todos os User-Agents = bloqueio no servidor por IP/ASN (datacenter) ou por país. Cabeçalhos como
+# X-Forwarded-For NÃO mudam isso: o provedor vê o IP real da conexão. O que funciona é sair por outro IP:
+# runner próprio (self-hosted), ou proxy/VPN seu (M3U_PROXY_<n> por lista, ou BR_PROXY para todas).
+PROXY_MODE = os.environ.get("PROXY_MODE", "fallback").strip().lower()      # fallback = direto primeiro | always = só proxy
+UA_TRIES_PER_ROUTE = max(1, int(os.environ.get("UA_TRIES_PER_ROUTE", "2")))  # 403 repetido não depende do UA
+_ACTIVE_PROXY = os.environ.get("BR_PROXY", "").strip()
+_DIAG_DONE: set[str] = set()
+_EGRESS_INFO: dict[str, str] = {}
+
+
+def set_active_list(i: int) -> None:
+    """Proxy da lista i: M3U_PROXY_<i> se existir, senão BR_PROXY."""
+    global _ACTIVE_PROXY
+    _ACTIVE_PROXY = os.environ.get(f"M3U_PROXY_{i}", "").strip() or os.environ.get("BR_PROXY", "").strip()
+
+
+def create_http_client(proxy: str = "") -> requests.Session:
     if cloudscraper is not None:
         session = cloudscraper.create_scraper(
             browser={"browser": "chrome", "platform": "windows", "mobile": False}
         )
     else:
         session = requests.Session()
-
-    br_proxy = os.environ.get("BR_PROXY", "").strip()
-    if br_proxy:
-        session.proxies = {"http": br_proxy, "https": br_proxy}
+    if proxy:
+        session.proxies = {"http": proxy, "https": proxy}
     return session
 
 
-def request_with_bypass(url: str, stream: bool = False, timeout: int = 45) -> requests.Response:
-    session = create_http_client()
-    last_err: Exception | None = None
+def _routes() -> list[tuple[str, str]]:
+    if not _ACTIVE_PROXY:
+        return [("direto", "")]
+    if PROXY_MODE == "always":
+        return [("proxy", _ACTIVE_PROXY)]
+    return [("direto", ""), ("proxy", _ACTIVE_PROXY)]
 
-    for ua in IPTV_USER_AGENTS:
-        headers = build_br_headers(ua, url)
+
+def _url_secrets(url: str) -> list[str]:
+    q = urllib.parse.parse_qs(urllib.parse.urlparse(url).query)
+    vals = [v for k in ("username", "password") for v in q.get(k, []) if v]
+    return vals + [urllib.parse.quote(v, safe="") for v in vals]
+
+
+def _redact(text: str, secrets: list[str]) -> str:
+    for sec in sorted(set(secrets), key=len, reverse=True):
+        text = text.replace(sec, "***")
+    return text
+
+
+def _egress_info() -> str:
+    """IP/ASN de saída do runner (só em falha), para saber se é IP de datacenter."""
+    if "v" not in _EGRESS_INFO:
         try:
-            resp = session.get(url, headers=headers, stream=stream, timeout=timeout, allow_redirects=True)
-            if resp.status_code == 200:
-                return resp
-            last_err = RuntimeError(f"HTTP {resp.status_code}")
-        except Exception as exc:
-            last_err = exc
+            j = requests.get("https://ipinfo.io/json", timeout=6).json()
+            _EGRESS_INFO["v"] = f"{j.get('ip', '?')} | {j.get('org', '?')} | {j.get('country', '?')}"
+        except Exception:
+            _EGRESS_INFO["v"] = "indisponível"
+    return _EGRESS_INFO["v"]
 
-    raise RuntimeError(f"Todas as tentativas de bypass falharam ({last_err})")
+
+def _print_block_diagnostics(url: str, attempts: list[str], last_resp, secrets: list[str]) -> None:
+    host = urllib.parse.urlparse(url).netloc
+    if host in _DIAG_DONE:
+        return
+    _DIAG_DONE.add(host)
+    print(f"  -> ⚠ Diagnóstico de acesso a {host}:")
+    print(f"       tentativas: {' | '.join(attempts)}")
+    if last_resp is not None:
+        hdr = {k.lower(): v for k, v in last_resp.headers.items()}
+        extras = {k: hdr[k] for k in ("server", "cf-ray", "via", "x-cache", "content-type") if k in hdr}
+        prev = _redact((last_resp.text or "").strip()[:100].replace("\n", " "), secrets)
+        print(f"       resposta: HTTP {last_resp.status_code} {extras} início do corpo: {prev!r}")
+    print(f"       IP de saída do runner: {_egress_info()}")
+    codes = " ".join(attempts)
+    if "403" in codes or "401" in codes:
+        print("       => 403/401 em todos os User-Agents: o provedor bloqueia o IP/ASN do runner (datacenter) ou o país. "
+              "Soluções: runner self-hosted na sua rede, ou proxy/VPN próprio em M3U_PROXY_<n> / BR_PROXY.")
+    elif "Timeout" in codes or "ConnectionError" in codes:
+        print("       => timeout/conexão: porta ou IP filtrado para o runner (a porta não padrão, ex. :8880, costuma ser filtrada).")
+
+
+def request_with_bypass(url: str, stream: bool = False, timeout: int = 45) -> requests.Response:
+    secrets = _url_secrets(url)
+    attempts: list[str] = []
+    last_resp = None
+    for label, proxy in _routes():
+        session = create_http_client(proxy)
+        blocked = 0
+        for ua in IPTV_USER_AGENTS:
+            headers = build_br_headers(ua, url)
+            tag = f"{label}/{ua.split('/')[0][:12]}"
+            try:
+                resp = session.get(url, headers=headers, stream=stream, timeout=timeout, allow_redirects=True)
+            except Exception as exc:
+                attempts.append(f"{tag}: {type(exc).__name__}")
+                continue
+            if resp.status_code == 200:
+                if label == "proxy":
+                    print("     (acesso via proxy)")
+                return resp
+            attempts.append(f"{tag}: {resp.status_code}")
+            last_resp = resp
+            blocked = blocked + 1 if resp.status_code in (401, 403) else 0
+            if blocked >= UA_TRIES_PER_ROUTE:      # mesmo 403 com UAs diferentes: o UA não é o problema
+                break
+    _print_block_diagnostics(url, attempts, last_resp, secrets)
+    raise RuntimeError(f"Acesso negado/falhou ({'; '.join(attempts[-4:])})")
 
 
 def infer_fallback_channel_group(channel_name: str, current_group: str) -> str:
@@ -819,8 +897,24 @@ def push_files_to_secret_gist_via_git(generated_files: list[Path], token: str, g
         shutil.rmtree(work_dir, ignore_errors=True)
 
 
+def ensure_epg_available() -> None:
+    """Rodando fora do GitHub (PC/Termux/runner próprio) não há checkout da branch epg: baixa pelo EPG_PUBLIC_URL."""
+    p = find_epg_gz_path()
+    url = os.environ.get("EPG_PUBLIC_URL", "").strip()
+    if (p.exists() and p.stat().st_size > 100) or not url:
+        return
+    try:
+        r = requests.get(url, timeout=90)
+        r.raise_for_status()
+        Path("epg.xml.gz").write_bytes(r.content)
+        print(f"✓ epg.xml.gz baixado de EPG_PUBLIC_URL ({len(r.content) / 1024 / 1024:.1f} MB).")
+    except Exception as exc:
+        print(f"Aviso: não consegui baixar o EPG ({type(exc).__name__}).")
+
+
 def main() -> None:
     epg_public_url = os.environ.get("EPG_PUBLIC_URL", "").strip()
+    ensure_epg_available()
     epg_path = find_epg_gz_path()
     epg_index, id_to_canonical_name = load_epg_id_index(epg_path)
 
@@ -834,6 +928,7 @@ def main() -> None:
             continue
 
         print(f"\nProcessando M3U_URL_{i}...")
+        set_active_list(i)
         full_file = out_dir / f"lista_{i}.m3u"
         live_file = out_dir / f"canais_{i}.m3u"
         map_file = out_dir / f"xtream_map_{i}.json"
