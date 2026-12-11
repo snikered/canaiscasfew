@@ -320,11 +320,15 @@ def create_http_client(proxy: str = "") -> requests.Session:
 
 
 def _routes() -> list[tuple[str, str]]:
-    if not _ACTIVE_PROXY:
-        return [("direto", "")]
-    if PROXY_MODE == "always":
-        return [("proxy", _ACTIVE_PROXY)]
-    return [("direto", ""), ("proxy", _ACTIVE_PROXY)]
+    relay = os.environ.get("M3U_RELAY_URL", "").strip()
+    rotas: list[tuple[str, str]] = [("direto", "")]
+    if relay:
+        rotas.append(("relay", relay))
+    if _ACTIVE_PROXY:
+        rotas.append(("proxy", _ACTIVE_PROXY))
+    if PROXY_MODE == "always" and len(rotas) > 1:
+        rotas = rotas[1:]
+    return rotas
 
 
 def _url_secrets(url: str) -> list[str]:
@@ -363,16 +367,20 @@ _CF_CODES = {
 def cloudflare_reason(resp) -> str:
     """Se a resposta é uma página de bloqueio da Cloudflare, devolve o motivo legível ('' se não for)."""
     hdr = {k.lower(): v for k, v in resp.headers.items()}
-    body = (getattr(resp, "text", "") or "")
-    is_cf = "cloudflare" in hdr.get("server", "").lower() or "cf-ray" in hdr or "cloudflare" in body[:4000].lower()
+    raw = (getattr(resp, "text", "") or "")
+    is_cf = "cloudflare" in hdr.get("server", "").lower() or "cf-ray" in hdr or "cloudflare" in raw[:6000].lower()
     if not is_cf:
         return ""
-    if hdr.get("cf-mitigated") == "challenge" or "Just a moment" in body[:2000]:
+    if hdr.get("cf-mitigated") == "challenge" or "Just a moment" in raw[:3000]:
         return "desafio anti-bot da Cloudflare (JS/captcha): o cloudscraper tenta resolver; se persistir, use outro IP"
-    m = re.search(r"(?:error\s*(?:code:?\s*)?|code:\s*)(1\d{3})\b", body, re.IGNORECASE)
+    text = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", raw))                  # o código fica dentro de <span>
+    m = re.search(r"(?:error(?:\s+code)?|code)\s*:?\s*(1\d{3})\b", text, re.IGNORECASE) or re.search(r"\b(10[0-2]\d)\b", text)
     if m:
         return f"Cloudflare erro {m.group(1)}: {_CF_CODES.get(m.group(1), 'acesso negado pelo firewall do site')}"
-    return "Cloudflare bloqueou o acesso (página de bloqueio sem código legível)"
+    t = re.search(r"<title>(.*?)</title>", raw, re.IGNORECASE | re.DOTALL)
+    h = re.search(r"<h1[^>]*>(.*?)</h1>", raw, re.IGNORECASE | re.DOTALL)
+    dica = " | ".join(re.sub(r"<[^>]+>|\s+", " ", x.group(1)).strip()[:70] for x in (t, h) if x)
+    return f"Cloudflare bloqueou o acesso (sem código legível; título/cabeçalho: {dica or 'vazio'})"
 
 
 def _print_block_diagnostics(url: str, attempts: list[str], last_resp, secrets: list[str]) -> None:
@@ -404,19 +412,30 @@ def request_with_bypass(url: str, stream: bool = False, timeout: int = 45) -> re
     attempts: list[str] = []
     last_resp = None
     for label, proxy in _routes():
-        session = create_http_client(proxy)
+        session = create_http_client(proxy if label == "proxy" else "")
         blocked = 0
         for ua in IPTV_USER_AGENTS:
             headers = build_br_headers(ua, url)
             tag = f"{label}/{ua.split('/')[0][:12]}"
             try:
-                resp = session.get(url, headers=headers, stream=stream, timeout=timeout, allow_redirects=True)
+                if label == "relay":
+                    relay_headers = {"X-Relay-Token": os.environ.get("M3U_RELAY_TOKEN", ""), "X-Relay-UA": ua,
+                                     "User-Agent": "iptv-sync"}
+                    resp = session.post(proxy, json={"url": url}, headers=relay_headers, timeout=timeout)
+                    final = resp.headers.get("x-upstream-url", "")
+                    if final:
+                        resp.url = final          # o resto do script deduz o host real pelo resp.url
+                    up = resp.headers.get("x-upstream-status", "")
+                    if up.isdigit() and int(up) != 200:
+                        resp.status_code = int(up)
+                else:
+                    resp = session.get(url, headers=headers, stream=stream, timeout=timeout, allow_redirects=True)
             except Exception as exc:
                 attempts.append(f"{tag}: {type(exc).__name__}")
                 continue
             if resp.status_code == 200:
-                if label == "proxy":
-                    print("     (acesso via proxy)")
+                if label != "direto":
+                    print(f"     (acesso via {label})")
                 return resp
             attempts.append(f"{tag}: {resp.status_code}")
             last_resp = resp
@@ -925,6 +944,33 @@ def push_files_to_secret_gist_via_git(generated_files: list[Path], token: str, g
         shutil.rmtree(work_dir, ignore_errors=True)
 
 
+def load_env_file() -> str:
+    """Carrega M3U_URL_n, GIST_TOKEN... de um arquivo local (Termux/PC) sem sobrescrever variáveis já definidas.
+    Ordem: $SYNC_ENV_FILE, ~/.config/iptv-sync/env, ./.env. Nunca imprime valores."""
+    for cand in (os.environ.get("SYNC_ENV_FILE", ""), str(Path.home() / ".config" / "iptv-sync" / "env"), ".env"):
+        if not cand or not Path(cand).is_file():
+            continue
+        n = 0
+        for raw in Path(cand).read_text(encoding="utf-8", errors="ignore").splitlines():
+            line = raw.strip()
+            if not line or line.startswith("#"):
+                continue
+            if line.startswith("export "):
+                line = line[7:].strip()
+            if "=" not in line:
+                continue
+            k, v = line.split("=", 1)
+            k, v = k.strip(), v.strip()
+            if len(v) >= 2 and v[0] == v[-1] and v[0] in "\"'":
+                v = v[1:-1]
+            if k and k not in os.environ:
+                os.environ[k] = v
+                n += 1
+        print(f"✓ {n} variáveis carregadas de {cand}")
+        return cand
+    return ""
+
+
 def ensure_epg_available() -> None:
     """Rodando fora do GitHub (PC/Termux/runner próprio) não há checkout da branch epg: baixa pelo EPG_PUBLIC_URL."""
     p = find_epg_gz_path()
@@ -941,6 +987,7 @@ def ensure_epg_available() -> None:
 
 
 def main() -> None:
+    load_env_file()
     epg_public_url = os.environ.get("EPG_PUBLIC_URL", "").strip()
     ensure_epg_available()
     epg_path = find_epg_gz_path()
