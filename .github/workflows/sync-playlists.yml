@@ -31,6 +31,8 @@ jobs:
       M3U_PROXY_3: ${{ secrets.M3U_PROXY_3 }}
       M3U_PROXY_4: ${{ secrets.M3U_PROXY_4 }}
       M3U_PROXY_5: ${{ secrets.M3U_PROXY_5 }}
+      M3U_RELAY_URL: ${{ secrets.M3U_RELAY_URL }}      # relay no seu Cloudflare Worker (opcional)
+      M3U_RELAY_TOKEN: ${{ secrets.M3U_RELAY_TOKEN }}
       PROXY_MODE: ${{ vars.PROXY_MODE || 'fallback' }}   # fallback = tenta direto e, se bloquear, usa o proxy; always = só proxy
       EPG_PUBLIC_URL: "https://raw.githubusercontent.com/${{ github.repository }}/epg/epg.xml.gz"
 
