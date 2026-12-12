@@ -1,0 +1,623 @@
+{
+  "generated_at_brt": "12/12/2026 04:12:38 -0300",
+  "epg_file": "output/epg.xml.gz",
+  "summary": {
+    "xml_channels": 741,
+    "programmes": 60480,
+    "min_gap_minutes": 2,
+    "min_future_hours": 24,
+    "no_now_count": 1,
+    "gaps_count": 35,
+    "short_horizon_count": 1,
+    "empty_channels_count": 0,
+    "unsafe_ids_count": 0,
+    "missing_total": 1093,
+    "missing_br_real": 43,
+    "missing_ppv_evento": 304,
+    "missing_estrangeiro": 679,
+    "missing_duplicata": 67
+  },
+  "source_errors": {
+    "Open-EPG BR 4": "Falha ao baixar (HTTP Error 404: Not Found)"
+  },
+  "no_now": [
+    {
+      "channel_id": "sbt.cuiaba.mt",
+      "source": "Dearbulut BR",
+      "future_hours": 23.3,
+      "next": "12/12 06:00 (SBT Notícias)",
+      "reason": "Divergência/match entre fontes (1/3 concordam, conf. 22%) — tapa-buracos bloqueou fontes divergentes"
+    }
+  ],
+  "gaps": [
+    {
+      "channel_id": "dpa.fast",
+      "source": "Open-EPG BR",
+      "gap_count": 116,
+      "max_gap_min": 34,
+      "samples": [
+        "11/12 22:24-22:30 (5m)",
+        "11/12 22:54-23:00 (5m)",
+        "11/12 23:24-23:30 (5m)",
+        "11/12 23:54-00:00 (5m)",
+        "12/12 00:24-00:30 (5m)"
+      ],
+      "reason": "Falta de conteúdo em todas as fontes (3 fontes com buraco na origem)"
+    },
+    {
+      "channel_id": "idealtv.br",
+      "source": "MiTV",
+      "gap_count": 4,
+      "max_gap_min": 120,
+      "samples": [
+        "13/12 20:00-22:00 (120m)",
+        "14/12 04:00-06:00 (120m)",
+        "14/12 12:00-14:00 (120m)",
+        "14/12 20:00-22:00 (120m)"
+      ],
+      "reason": "Divergência/match entre fontes (2/4 concordam, conf. 42%) — tapa-buracos bloqueou fontes divergentes"
+    },
+    {
+      "channel_id": "band.belem",
+      "source": "MiTV",
+      "gap_count": 3,
+      "max_gap_min": 120,
+      "samples": [
+        "14/12 11:30-13:30 (120m)",
+        "14/12 19:30-21:30 (120m)",
+        "15/12 03:30-04:00 (30m)"
+      ],
+      "reason": "Falta de conteúdo na origem regional (MiTV; 2 fontes) — afiliada/grade local veio com lacuna"
+    },
+    {
+      "channel_id": "band.pa",
+      "source": "MiTV",
+      "gap_count": 3,
+      "max_gap_min": 120,
+      "samples": [
+        "14/12 11:30-13:30 (120m)",
+        "14/12 19:30-21:30 (120m)",
+        "15/12 03:30-04:00 (30m)"
+      ],
+      "reason": "Falta de conteúdo na origem regional (MiTV; 2 fontes) — afiliada/grade local veio com lacuna"
+    },
+    {
+      "channel_id": "ESCOLA",
+      "source": "EPGShare BR2",
+      "gap_count": 1,
+      "max_gap_min": 489,
+      "samples": [
+        "13/12 17:15-01:24 (489m)"
+      ],
+      "reason": "Divergência/match entre fontes (3/8 concordam, conf. 42%) — tapa-buracos bloqueou fontes divergentes"
+    },
+    {
+      "channel_id": "sbt.cuiaba.mt",
+      "source": "Dearbulut BR",
+      "gap_count": 1,
+      "max_gap_min": 195,
+      "samples": [
+        "12/12 02:45-06:00 (195m)"
+      ],
+      "reason": "Divergência/match entre fontes (1/3 concordam, conf. 22%) — tapa-buracos bloqueou fontes divergentes"
+    },
+    {
+      "channel_id": "FilmAndArts.br",
+      "source": "Claro TV+ API",
+      "gap_count": 1,
+      "max_gap_min": 140,
+      "samples": [
+        "14/12 07:25-09:45 (140m)"
+      ],
+      "reason": "Lacuna comum nas fontes alinhadas (base: Claro TV+ API, 14 fontes, conf. 78%)"
+    },
+    {
+      "channel_id": "Pantanal",
+      "source": "Dearbulut BR",
+      "gap_count": 1,
+      "max_gap_min": 75,
+      "samples": [
+        "12/12 01:45-03:00 (75m)"
+      ],
+      "reason": "Falta de conteúdo em todas as fontes (2 fontes com buraco na origem)"
+    },
+    {
+      "channel_id": "sbt.ma",
+      "source": "Dearbulut BR",
+      "gap_count": 1,
+      "max_gap_min": 75,
+      "samples": [
+        "12/12 01:45-03:00 (75m)"
+      ],
+      "reason": "Divergência/match entre fontes (2/16 concordam, conf. 34%) — tapa-buracos bloqueou fontes divergentes"
+    },
+    {
+      "channel_id": "sbt.sao.luiz.ma",
+      "source": "Dearbulut BR",
+      "gap_count": 1,
+      "max_gap_min": 75,
+      "samples": [
+        "12/12 01:45-03:00 (75m)"
+      ],
+      "reason": "Divergência/match entre fontes (2/16 concordam, conf. 34%) — tapa-buracos bloqueou fontes divergentes"
+    },
+    {
+      "channel_id": "RMINAS",
+      "source": "MiTV",
+      "gap_count": 1,
+      "max_gap_min": 60,
+      "samples": [
+        "14/12 05:00-06:00 (60m)"
+      ],
+      "reason": "Divergência/match entre fontes (1/3 concordam, conf. 34%) — tapa-buracos bloqueou fontes divergentes"
+    },
+    {
+      "channel_id": "rede.familia",
+      "source": "MiTV",
+      "gap_count": 1,
+      "max_gap_min": 60,
+      "samples": [
+        "14/12 04:00-05:00 (60m)"
+      ],
+      "reason": "Divergência/match entre fontes (1/3 concordam, conf. 34%) — tapa-buracos bloqueou fontes divergentes"
+    },
+    {
+      "channel_id": "sbt.alagoas",
+      "source": "MiTV",
+      "gap_count": 1,
+      "max_gap_min": 45,
+      "samples": [
+        "13/12 17:15-18:00 (45m)"
+      ],
+      "reason": "Falta de conteúdo na origem regional (MiTV; 2 fontes) — afiliada/grade local veio com lacuna"
+    },
+    {
+      "channel_id": "sbt.alagoas.tv.ponta.verde",
+      "source": "MiTV",
+      "gap_count": 1,
+      "max_gap_min": 45,
+      "samples": [
+        "13/12 17:15-18:00 (45m)"
+      ],
+      "reason": "Falta de conteúdo na origem regional (MiTV; 2 fontes) — afiliada/grade local veio com lacuna"
+    },
+    {
+      "channel_id": "sbt.ba",
+      "source": "MiTV",
+      "gap_count": 1,
+      "max_gap_min": 45,
+      "samples": [
+        "13/12 17:15-18:00 (45m)"
+      ],
+      "reason": "Falta de conteúdo na fonte única (MiTV) — nenhuma outra fonte cobriu o canal para tapar o buraco"
+    },
+    {
+      "channel_id": "sbt.cuiaba",
+      "source": "MiTV",
+      "gap_count": 1,
+      "max_gap_min": 45,
+      "samples": [
+        "13/12 17:15-18:00 (45m)"
+      ],
+      "reason": "Falta de conteúdo na origem regional (MiTV; 3 fontes) — afiliada/grade local veio com lacuna"
+    },
+    {
+      "channel_id": "sbt.jangadeiro",
+      "source": "MiTV",
+      "gap_count": 1,
+      "max_gap_min": 45,
+      "samples": [
+        "13/12 17:15-18:00 (45m)"
+      ],
+      "reason": "Falta de conteúdo na origem regional (MiTV; 3 fontes) — afiliada/grade local veio com lacuna"
+    },
+    {
+      "channel_id": "sbt.jangadeiro.ce",
+      "source": "MiTV",
+      "gap_count": 1,
+      "max_gap_min": 45,
+      "samples": [
+        "13/12 17:15-18:00 (45m)"
+      ],
+      "reason": "Falta de conteúdo na origem regional (MiTV; 3 fontes) — afiliada/grade local veio com lacuna"
+    },
+    {
+      "channel_id": "sbt.jornal",
+      "source": "MiTV",
+      "gap_count": 1,
+      "max_gap_min": 45,
+      "samples": [
+        "13/12 17:15-18:00 (45m)"
+      ],
+      "reason": "Falta de conteúdo na origem regional (MiTV; 2 fontes) — afiliada/grade local veio com lacuna"
+    },
+    {
+      "channel_id": "sbt.jornal.pe",
+      "source": "MiTV",
+      "gap_count": 1,
+      "max_gap_min": 45,
+      "samples": [
+        "13/12 17:15-18:00 (45m)"
+      ],
+      "reason": "Falta de conteúdo na origem regional (MiTV; 2 fontes) — afiliada/grade local veio com lacuna"
+    },
+    {
+      "channel_id": "sbt.maringa",
+      "source": "MiTV",
+      "gap_count": 1,
+      "max_gap_min": 45,
+      "samples": [
+        "13/12 17:15-18:00 (45m)"
+      ],
+      "reason": "Falta de conteúdo na fonte única (MiTV) — nenhuma outra fonte cobriu o canal para tapar o buraco"
+    },
+    {
+      "channel_id": "sbt.mg",
+      "source": "MiTV",
+      "gap_count": 1,
+      "max_gap_min": 45,
+      "samples": [
+        "13/12 17:15-18:00 (45m)"
+      ],
+      "reason": "Falta de conteúdo na fonte única (MiTV) — nenhuma outra fonte cobriu o canal para tapar o buraco"
+    },
+    {
+      "channel_id": "sbt.mt",
+      "source": "MiTV",
+      "gap_count": 1,
+      "max_gap_min": 45,
+      "samples": [
+        "13/12 17:15-18:00 (45m)"
+      ],
+      "reason": "Falta de conteúdo na origem regional (MiTV; 3 fontes) — afiliada/grade local veio com lacuna"
+    },
+    {
+      "channel_id": "sbt.pa",
+      "source": "MiTV",
+      "gap_count": 1,
+      "max_gap_min": 45,
+      "samples": [
+        "13/12 17:15-18:00 (45m)"
+      ],
+      "reason": "Falta de conteúdo na origem regional (MiTV; 3 fontes) — afiliada/grade local veio com lacuna"
+    },
+    {
+      "channel_id": "sbt.pa.guajara",
+      "source": "MiTV",
+      "gap_count": 1,
+      "max_gap_min": 45,
+      "samples": [
+        "13/12 17:15-18:00 (45m)"
+      ],
+      "reason": "Falta de conteúdo na origem regional (MiTV; 3 fontes) — afiliada/grade local veio com lacuna"
+    },
+    {
+      "channel_id": "sbt.para",
+      "source": "MiTV",
+      "gap_count": 1,
+      "max_gap_min": 45,
+      "samples": [
+        "13/12 17:15-18:00 (45m)"
+      ],
+      "reason": "Falta de conteúdo na origem regional (MiTV; 3 fontes) — afiliada/grade local veio com lacuna"
+    },
+    {
+      "channel_id": "sbt.pe",
+      "source": "MiTV",
+      "gap_count": 1,
+      "max_gap_min": 45,
+      "samples": [
+        "13/12 17:15-18:00 (45m)"
+      ],
+      "reason": "Falta de conteúdo na fonte única (MiTV) — nenhuma outra fonte cobriu o canal para tapar o buraco"
+    },
+    {
+      "channel_id": "sbt.pi",
+      "source": "MiTV",
+      "gap_count": 1,
+      "max_gap_min": 45,
+      "samples": [
+        "13/12 17:15-18:00 (45m)"
+      ],
+      "reason": "Falta de conteúdo na origem regional (MiTV; 2 fontes) — afiliada/grade local veio com lacuna"
+    },
+    {
+      "channel_id": "sbt.sc",
+      "source": "MiTV",
+      "gap_count": 1,
+      "max_gap_min": 45,
+      "samples": [
+        "13/12 17:15-18:00 (45m)"
+      ],
+      "reason": "Falta de conteúdo na origem regional (MiTV; 2 fontes) — afiliada/grade local veio com lacuna"
+    },
+    {
+      "channel_id": "sbt.to",
+      "source": "MiTV",
+      "gap_count": 1,
+      "max_gap_min": 45,
+      "samples": [
+        "13/12 17:15-18:00 (45m)"
+      ],
+      "reason": "Falta de conteúdo na origem regional (MiTV; 2 fontes) — afiliada/grade local veio com lacuna"
+    },
+    {
+      "channel_id": "sbt.tv.aratu.bahia",
+      "source": "MiTV",
+      "gap_count": 1,
+      "max_gap_min": 45,
+      "samples": [
+        "13/12 17:15-18:00 (45m)"
+      ],
+      "reason": "Falta de conteúdo na origem regional (MiTV; 3 fontes) — afiliada/grade local veio com lacuna"
+    },
+    {
+      "channel_id": "sbt.tv.jornal.recife",
+      "source": "MiTV",
+      "gap_count": 1,
+      "max_gap_min": 45,
+      "samples": [
+        "13/12 17:15-18:00 (45m)"
+      ],
+      "reason": "Falta de conteúdo na origem regional (MiTV; 2 fontes) — afiliada/grade local veio com lacuna"
+    },
+    {
+      "channel_id": "sbt.tv.piaui",
+      "source": "MiTV",
+      "gap_count": 1,
+      "max_gap_min": 45,
+      "samples": [
+        "13/12 17:15-18:00 (45m)"
+      ],
+      "reason": "Falta de conteúdo na origem regional (MiTV; 2 fontes) — afiliada/grade local veio com lacuna"
+    },
+    {
+      "channel_id": "sbt.tv.serra.dourada",
+      "source": "MiTV",
+      "gap_count": 1,
+      "max_gap_min": 45,
+      "samples": [
+        "13/12 17:15-18:00 (45m)"
+      ],
+      "reason": "Falta de conteúdo na origem regional (MiTV; 3 fontes) — afiliada/grade local veio com lacuna"
+    },
+    {
+      "channel_id": "tv.cidade.verde.picos",
+      "source": "MiTV",
+      "gap_count": 1,
+      "max_gap_min": 45,
+      "samples": [
+        "13/12 17:15-18:00 (45m)"
+      ],
+      "reason": "Falta de conteúdo na origem regional (MiTV; 2 fontes) — afiliada/grade local veio com lacuna"
+    }
+  ],
+  "short_horizon": [
+    {
+      "channel_id": "sbt.cuiaba.mt",
+      "source": "Dearbulut BR",
+      "future_hours": 23.3,
+      "progs": 20,
+      "reason": "Divergência/match entre fontes (1/3 concordam, conf. 22%) — tapa-buracos bloqueou fontes divergentes"
+    }
+  ],
+  "empty_channels": [],
+  "unsafe_ids": [],
+  "missing_br_real": [
+    {
+      "name": "SBT PLUS Novelas",
+      "target_id": "auto.sbtplusnovelas",
+      "reason": "Falta de conteúdo ou fonte fora do ar (Open-EPG BR 4)"
+    },
+    {
+      "name": "Love Nature",
+      "target_id": "auto.lovenature",
+      "reason": "Falta de conteúdo ou fonte fora do ar (Open-EPG BR 4)"
+    },
+    {
+      "name": "TV GIDEOES",
+      "target_id": "auto.tvgideoes",
+      "reason": "Falta de conteúdo ou fonte fora do ar (Open-EPG BR 4)"
+    },
+    {
+      "name": "BLACK IS KING",
+      "target_id": "auto.blackisking",
+      "reason": "Falta de conteúdo ou fonte fora do ar (Open-EPG BR 4)"
+    },
+    {
+      "name": "Casqueiro TV",
+      "target_id": "auto.casqueirotv",
+      "reason": "Falta de conteúdo ou fonte fora do ar (Open-EPG BR 4)"
+    },
+    {
+      "name": "CHDTV",
+      "target_id": "auto.chdtv",
+      "reason": "Falta de conteúdo ou fonte fora do ar (Open-EPG BR 4)"
+    },
+    {
+      "name": "COM BRASIL",
+      "target_id": "auto.combrasil",
+      "reason": "Falta de conteúdo ou fonte fora do ar (Open-EPG BR 4)"
+    },
+    {
+      "name": "GOSPEL MOVIES TELEVISION",
+      "target_id": "auto.gospelmoviestelevision",
+      "reason": "Falta de conteúdo ou fonte fora do ar (Open-EPG BR 4)"
+    },
+    {
+      "name": "IGREJA UNIVERSAL",
+      "target_id": "auto.igrejauniversal",
+      "reason": "Falta de conteúdo ou fonte fora do ar (Open-EPG BR 4)"
+    },
+    {
+      "name": "LIVEHENRIQUEANDJULIANO1904",
+      "target_id": "auto.livehenriqueandjuliano1904",
+      "reason": "Falta de conteúdo ou fonte fora do ar (Open-EPG BR 4)"
+    },
+    {
+      "name": "MusicTop",
+      "target_id": "auto.musictop",
+      "reason": "Falta de conteúdo ou fonte fora do ar (Open-EPG BR 4)"
+    },
+    {
+      "name": "NATURE TIME",
+      "target_id": "auto.naturetime",
+      "reason": "Falta de conteúdo ou fonte fora do ar (Open-EPG BR 4)"
+    },
+    {
+      "name": "NEW BRASIL",
+      "target_id": "auto.newbrasil",
+      "reason": "Falta de conteúdo ou fonte fora do ar (Open-EPG BR 4)"
+    },
+    {
+      "name": "Play TV Horse",
+      "target_id": "auto.playtvhorse",
+      "reason": "Falta de conteúdo ou fonte fora do ar (Open-EPG BR 4)"
+    },
+    {
+      "name": "Rede Universo TV",
+      "target_id": "auto.redeuniversotv",
+      "reason": "Falta de conteúdo ou fonte fora do ar (Open-EPG BR 4)"
+    },
+    {
+      "name": "SBT PLUS Silvio Santos",
+      "target_id": "auto.sbtplussilviosantos",
+      "reason": "Falta de conteúdo ou fonte fora do ar (Open-EPG BR 4)"
+    },
+    {
+      "name": "SBT PLUS Tvzyn",
+      "target_id": "auto.sbtplustvzyn",
+      "reason": "Falta de conteúdo ou fonte fora do ar (Open-EPG BR 4)"
+    },
+    {
+      "name": "SPORTSNET",
+      "target_id": "auto.sportsnet",
+      "reason": "Falta de conteúdo ou fonte fora do ar (Open-EPG BR 4)"
+    },
+    {
+      "name": "TV Igreja Mundial",
+      "target_id": "auto.tvigrejamundial",
+      "reason": "Falta de conteúdo ou fonte fora do ar (Open-EPG BR 4)"
+    },
+    {
+      "name": "TV Nova Juarez",
+      "target_id": "auto.tvnovajuarez",
+      "reason": "Falta de conteúdo ou fonte fora do ar (Open-EPG BR 4)"
+    },
+    {
+      "name": "TV WS BRASIL",
+      "target_id": "auto.tvwsbrasil",
+      "reason": "Falta de conteúdo ou fonte fora do ar (Open-EPG BR 4)"
+    },
+    {
+      "name": "Universo TV",
+      "target_id": "auto.universotv",
+      "reason": "Falta de conteúdo ou fonte fora do ar (Open-EPG BR 4)"
+    },
+    {
+      "name": "AGROBRASILTV",
+      "target_id": "auto.agrobrasiltv",
+      "reason": "Falta de conteúdo ou fonte fora do ar (Open-EPG BR 4)"
+    },
+    {
+      "name": "BAH! TV",
+      "target_id": "auto.bahtv",
+      "reason": "Falta de conteúdo ou fonte fora do ar (Open-EPG BR 4)"
+    },
+    {
+      "name": "CATVE",
+      "target_id": "auto.catve",
+      "reason": "Falta de conteúdo ou fonte fora do ar (Open-EPG BR 4)"
+    },
+    {
+      "name": "CENTRALTOP TV",
+      "target_id": "auto.centraltoptv",
+      "reason": "Falta de conteúdo ou fonte fora do ar (Open-EPG BR 4)"
+    },
+    {
+      "name": "DJTV",
+      "target_id": "auto.djtv",
+      "reason": "Falta de conteúdo ou fonte fora do ar (Open-EPG BR 4)"
+    },
+    {
+      "name": "FRFRANCE243",
+      "target_id": "auto.frfrance243",
+      "reason": "Falta de conteúdo ou fonte fora do ar (Open-EPG BR 4)"
+    },
+    {
+      "name": "Igreja Mundial",
+      "target_id": "auto.igrejamundial",
+      "reason": "Falta de conteúdo ou fonte fora do ar (Open-EPG BR 4)"
+    },
+    {
+      "name": "IGREJA MUNDIAL IMPD",
+      "target_id": "auto.igrejamundialimpd",
+      "reason": "Falta de conteúdo ou fonte fora do ar (Open-EPG BR 4)"
+    },
+    {
+      "name": "KIDS MAIS",
+      "target_id": "auto.kidsmais",
+      "reason": "Falta de conteúdo ou fonte fora do ar (Open-EPG BR 4)"
+    },
+    {
+      "name": "MUsic MC Dance",
+      "target_id": "auto.musicmcdance",
+      "reason": "Falta de conteúdo ou fonte fora do ar (Open-EPG BR 4)"
+    },
+    {
+      "name": "REDE GENIISES",
+      "target_id": "auto.redegeniises",
+      "reason": "Falta de conteúdo ou fonte fora do ar (Open-EPG BR 4)"
+    },
+    {
+      "name": "Remo TV 1",
+      "target_id": "auto.remotv1",
+      "reason": "Falta de conteúdo ou fonte fora do ar (Open-EPG BR 4)"
+    },
+    {
+      "name": "RETRO MUSIC",
+      "target_id": "auto.retromusic",
+      "reason": "Falta de conteúdo ou fonte fora do ar (Open-EPG BR 4)"
+    },
+    {
+      "name": "ROCK BR TV",
+      "target_id": "auto.rockbrtv",
+      "reason": "Falta de conteúdo ou fonte fora do ar (Open-EPG BR 4)"
+    },
+    {
+      "name": "ROCK TV",
+      "target_id": "auto.rocktv",
+      "reason": "Falta de conteúdo ou fonte fora do ar (Open-EPG BR 4)"
+    },
+    {
+      "name": "RS21",
+      "target_id": "auto.rs21",
+      "reason": "Falta de conteúdo ou fonte fora do ar (Open-EPG BR 4)"
+    },
+    {
+      "name": "SANTUÁRIO DE FÁTIMA",
+      "target_id": "auto.santuariodefatima",
+      "reason": "Falta de conteúdo ou fonte fora do ar (Open-EPG BR 4)"
+    },
+    {
+      "name": "SPORTV 4",
+      "target_id": "auto.sportv4",
+      "reason": "Falta de conteúdo ou fonte fora do ar (Open-EPG BR 4)"
+    },
+    {
+      "name": "TBC BRASIL CENTRAL GO",
+      "target_id": "auto.tbcbrasilcentralgo",
+      "reason": "Falta de conteúdo ou fonte fora do ar (Open-EPG BR 4)"
+    },
+    {
+      "name": "TV MANÁ BR",
+      "target_id": "auto.tvmana",
+      "reason": "Falta de conteúdo ou fonte fora do ar (Open-EPG BR 4)"
+    },
+    {
+      "name": "UNIQUE TV",
+      "target_id": "auto.uniquetv",
+      "reason": "Falta de conteúdo ou fonte fora do ar (Open-EPG BR 4)"
+    }
+  ]
+}
