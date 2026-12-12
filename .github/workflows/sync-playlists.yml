@@ -33,6 +33,12 @@ jobs:
       M3U_PROXY_5: ${{ secrets.M3U_PROXY_5 }}
       M3U_RELAY_URL: ${{ secrets.M3U_RELAY_URL }}      # relay no seu Cloudflare Worker (opcional)
       M3U_RELAY_TOKEN: ${{ secrets.M3U_RELAY_TOKEN }}
+      UPSTREAM_HOST_1: ${{ vars.UPSTREAM_HOST_1 }}
+      UPSTREAM_HOST_2: ${{ vars.UPSTREAM_HOST_2 }}
+      UPSTREAM_HOST_3: ${{ vars.UPSTREAM_HOST_3 }}
+      UPSTREAM_HOST_4: ${{ vars.UPSTREAM_HOST_4 }}
+      UPSTREAM_HOST_5: ${{ vars.UPSTREAM_HOST_5 }}
+      NO_CREDENTIALS_IN_GIST: ${{ vars.NO_CREDENTIALS_IN_GIST || '1' }}   # 1 = Gist sem senha (o Worker preenche)
       PROXY_MODE: ${{ vars.PROXY_MODE || 'fallback' }}   # fallback = tenta direto e, se bloquear, usa o proxy; always = só proxy
       EPG_PUBLIC_URL: "https://raw.githubusercontent.com/${{ github.repository }}/epg/epg.xml.gz"
 
