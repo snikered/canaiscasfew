@@ -301,9 +301,30 @@ _DIAG_DONE: set[str] = set()
 _EGRESS_INFO: dict[str, str] = {}
 
 
+_ACTIVE_LIST = 1
+# Gist sem credenciais: as URLs de stream saem como __HOST__/live/__USER__/__PASS__/<id>.ts e o Worker troca pelos
+# dados de quem pediu o /get.php. Assim o Gist (e o arquivo que o Worker entrega) não carrega a senha do provedor.
+NO_CREDENTIALS_IN_GIST = os.environ.get("NO_CREDENTIALS_IN_GIST", "1").strip().lower() in {"1", "true", "yes"}
+_RE_CRED_STREAM = re.compile(r"^https?://[^/]+/(live|movie|series)/[^/]+/[^/]+/(.+)$", re.IGNORECASE)
+
+
+def public_stream_url(url: str) -> str:
+    if not NO_CREDENTIALS_IN_GIST:
+        return url
+    m = _RE_CRED_STREAM.match(url)
+    return f"__HOST__/{m.group(1).lower()}/__USER__/__PASS__/{m.group(2)}" if m else url
+
+
+def upstream_host_override() -> str:
+    """UPSTREAM_HOST_<n>: fixa o host real do provedor no mapa (necessário quando a URL da lista aponta para o
+    seu Worker em vez do provedor, para o Worker não redirecionar para si mesmo)."""
+    return os.environ.get(f"UPSTREAM_HOST_{_ACTIVE_LIST}", "").strip().rstrip("/")
+
+
 def set_active_list(i: int) -> None:
     """Proxy da lista i: M3U_PROXY_<i> se existir, senão BR_PROXY."""
-    global _ACTIVE_PROXY
+    global _ACTIVE_PROXY, _ACTIVE_LIST
+    _ACTIVE_LIST = i
     _ACTIVE_PROXY = os.environ.get(f"M3U_PROXY_{i}", "").strip() or os.environ.get("BR_PROXY", "").strip()
 
 
@@ -703,7 +724,7 @@ def build_direct_m3u_playlist(
             if pending_extinf is None:
                 continue
 
-            stream_url = line
+            stream_url = public_stream_url(line)
             extinf_line = pending_extinf
             pending_extinf = None
 
@@ -802,7 +823,7 @@ def build_live_playlists_and_xtream_map(
     source_host = f"{parsed.scheme}://{parsed.netloc}"
 
     xtream_tvgid_map: dict[str, str] = {
-        "__upstream_host__": source_host,
+        "__upstream_host__": upstream_host_override() or source_host,
     }
 
     print(f"  -> Consultando API de Canais Ao Vivo em {source_host}...")
@@ -813,7 +834,7 @@ def build_live_playlists_and_xtream_map(
         real_parsed = urllib.parse.urlparse(c_resp.url)
         if real_parsed.netloc:
             source_host = f"{real_parsed.scheme}://{real_parsed.netloc}"
-            xtream_tvgid_map["__upstream_host__"] = source_host
+            xtream_tvgid_map["__upstream_host__"] = upstream_host_override() or source_host
 
     try:
         c_live = c_resp.json()
@@ -903,7 +924,7 @@ def build_live_playlists_and_xtream_map(
             safe_logo = logo.replace('"', "'")
             safe_grp = grp.replace('"', "'")
 
-            stream_url = f"{source_host}/live/{q_user}/{q_pwd}/{sid}.ts"
+            stream_url = public_stream_url(f"{source_host}/live/{q_user}/{q_pwd}/{sid}.ts")
             live_out.write(
                 f'#EXTINF:-1 tvg-id="{safe_id}" tvg-name="{safe_name}" tvg-logo="{safe_logo}" group-title="{safe_grp}",{ch_name}\n'
                 f"{stream_url}\n"
@@ -925,21 +946,45 @@ def build_live_playlists_and_xtream_map(
     return live_count, matched_epg
 
 
+def _git(args: list[str], cwd: Path, secrets: list[str]) -> str:
+    """Roda git sem vazar o token em mensagens de erro (a URL do remote leva o token)."""
+    r = subprocess.run(["git", *args], cwd=cwd, capture_output=True, text=True)
+    if r.returncode != 0:
+        msg = (r.stderr or r.stdout or "").strip()
+        for sec in secrets:
+            msg = msg.replace(sec, "***")
+        raise RuntimeError(f"git {args[0]} falhou: {msg[:300]}")
+    return r.stdout
+
+
 def push_files_to_secret_gist_via_git(generated_files: list[Path], token: str, gist_id: str) -> None:
+    """Clona o Gist, atualiza SÓ os arquivos desta execução e envia sem --force.
+    Antes: git init + push --force com apenas os arquivos gerados => uma lista bloqueada (403) apagava do Gist
+    o lista_N.m3u e o xtream_map_N.json da última execução boa."""
     work_dir = Path(tempfile.mkdtemp(prefix="gist_push_"))
     try:
-        gist_repo_url = f"https://x-access-token:{token}@gist.github.com/{gist_id}.git"
-        subprocess.run(["git", "init", "-b", "main"], cwd=work_dir, check=True, stdout=subprocess.DEVNULL)
-        subprocess.run(["git", "config", "user.name", "github-actions[bot]"], cwd=work_dir, check=True)
-        subprocess.run(["git", "config", "user.email", "github-actions[bot]@users.noreply.github.com"], cwd=work_dir, check=True)
+        base = os.environ.get("GIST_GIT_BASE", "").strip()          # só para testes locais
+        repo_url = f"{base}/{gist_id}.git" if base else f"https://x-access-token:{token}@gist.github.com/{gist_id}.git"
+        secrets = [token] if token else []
+        repo = work_dir / "repo"
+        _git(["clone", "--quiet", repo_url, str(repo)], work_dir, secrets)
+        _git(["config", "user.name", "github-actions[bot]"], repo, secrets)
+        _git(["config", "user.email", "github-actions[bot]@users.noreply.github.com"], repo, secrets)
 
         for fpath in generated_files:
-            shutil.copy2(fpath, work_dir / fpath.name)
-
-        subprocess.run(["git", "add", "."], cwd=work_dir, check=True)
-        subprocess.run(["git", "commit", "-m", "Atualiza Canais + Mapa Xtream (Ultra-Rapido sem VOD)"], cwd=work_dir, check=True, stdout=subprocess.DEVNULL)
-        subprocess.run(["git", "push", "--force", gist_repo_url, "HEAD:main"], cwd=work_dir, check=True)
-        print(f"\n✓ Gist Secreto ({gist_id}) atualizado via Git Push com sucesso!")
+            shutil.copy2(fpath, repo / fpath.name)
+        _git(["add", "--", *[f.name for f in generated_files]], repo, secrets)
+        if not _git(["status", "--porcelain"], repo, secrets).strip():
+            print("\n✓ Gist já estava atualizado (nenhuma mudança).")
+            return
+        _git(["commit", "-q", "-m", "Atualiza Canais + Mapa Xtream (Ultra-Rapido sem VOD)"], repo, secrets)
+        try:
+            _git(["push", "--quiet", "origin", "HEAD"], repo, secrets)
+        except RuntimeError:
+            _git(["pull", "--rebase", "--quiet", "origin", "HEAD"], repo, secrets)   # outra execução publicou no meio
+            _git(["push", "--quiet", "origin", "HEAD"], repo, secrets)
+        mantidos = [n for n in _git(["ls-files"], repo, secrets).split() if n not in {f.name for f in generated_files}]
+        print(f"\n✓ Gist Secreto ({gist_id}) atualizado; arquivos de outras listas preservados: {len(mantidos)}.")
     finally:
         shutil.rmtree(work_dir, ignore_errors=True)
 
