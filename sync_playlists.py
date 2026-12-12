@@ -305,7 +305,7 @@ _ACTIVE_LIST = 1
 # Gist sem credenciais: as URLs de stream saem como __HOST__/live/__USER__/__PASS__/<id>.ts e o Worker troca pelos
 # dados de quem pediu o /get.php. Assim o Gist (e o arquivo que o Worker entrega) não carrega a senha do provedor.
 NO_CREDENTIALS_IN_GIST = os.environ.get("NO_CREDENTIALS_IN_GIST", "1").strip().lower() in {"1", "true", "yes"}
-_RE_CRED_STREAM = re.compile(r"^https?://[^/]+/(live|movie|series)/[^/]+/[^/]+/(.+)$", re.IGNORECASE)
+_RE_CRED_STREAM = re.compile(r"^https?://[^/]+(?:/[^/]+)*?/(live|movie|series)/[^/]+/[^/]+/(.+)$", re.IGNORECASE)
 
 
 def public_stream_url(url: str) -> str:
@@ -313,6 +313,15 @@ def public_stream_url(url: str) -> str:
         return url
     m = _RE_CRED_STREAM.match(url)
     return f"__HOST__/{m.group(1).lower()}/__USER__/__PASS__/{m.group(2)}" if m else url
+
+
+def path_prefix(path: str) -> str:
+    """Caminho antes de get.php/player_api.php. Com o Worker como fonte o número da lista vem no caminho (/4/get.php)
+    e precisa ser mantido nas chamadas da API, senão o Worker interpreta como a lista 1."""
+    for tail in ("/get.php", "/player_api.php"):
+        if path.endswith(tail):
+            return path[: -len(tail)].rstrip("/")
+    return path.rstrip("/") if path not in ("", "/") else ""
 
 
 def upstream_host_override() -> str:
@@ -693,7 +702,7 @@ def build_direct_m3u_playlist(
         raise RuntimeError(f"O link direto não retornou um arquivo M3U válido (#EXTINF ausente; início: {preview!r}).")
 
     header = f'#EXTM3U url-tvg="{epg_public_url}" x-tvg-url="{epg_public_url}"\n' if epg_public_url else "#EXTM3U\n"
-    xtream_tvgid_map: dict[str, str] = {"__upstream_host__": source_host}
+    xtream_tvgid_map: dict[str, str] = {"__upstream_host__": upstream_host_override() or source_host}
     live_count = 0
     matched_epg = 0
     vod_skipped = 0
@@ -821,19 +830,21 @@ def build_live_playlists_and_xtream_map(
     pwd = query["password"][0]
     q_user, q_pwd = urllib.parse.quote(user, safe=""), urllib.parse.quote(pwd, safe="")
     source_host = f"{parsed.scheme}://{parsed.netloc}"
+    api_base = source_host + path_prefix(parsed.path)
 
     xtream_tvgid_map: dict[str, str] = {
         "__upstream_host__": upstream_host_override() or source_host,
     }
 
-    print(f"  -> Consultando API de Canais Ao Vivo em {source_host}...")
+    print(f"  -> Consultando API de Canais Ao Vivo em {api_base}...")
     c_resp = request_with_bypass(
-        f"{source_host}/player_api.php?username={q_user}&password={q_pwd}&action=get_live_categories", timeout=30
+        f"{api_base}/player_api.php?username={q_user}&password={q_pwd}&action=get_live_categories", timeout=30
     )
     if c_resp.url:
         real_parsed = urllib.parse.urlparse(c_resp.url)
         if real_parsed.netloc:
             source_host = f"{real_parsed.scheme}://{real_parsed.netloc}"
+            api_base = source_host + path_prefix(real_parsed.path)
             xtream_tvgid_map["__upstream_host__"] = upstream_host_override() or source_host
 
     try:
@@ -853,7 +864,7 @@ def build_live_playlists_and_xtream_map(
     }
 
     s_resp = request_with_bypass(
-        f"{source_host}/player_api.php?username={q_user}&password={q_pwd}&action=get_live_streams", timeout=45
+        f"{api_base}/player_api.php?username={q_user}&password={q_pwd}&action=get_live_streams", timeout=45
     )
     try:
         s_live = s_resp.json()
@@ -924,7 +935,7 @@ def build_live_playlists_and_xtream_map(
             safe_logo = logo.replace('"', "'")
             safe_grp = grp.replace('"', "'")
 
-            stream_url = public_stream_url(f"{source_host}/live/{q_user}/{q_pwd}/{sid}.ts")
+            stream_url = public_stream_url(f"{api_base}/live/{q_user}/{q_pwd}/{sid}.ts")
             live_out.write(
                 f'#EXTINF:-1 tvg-id="{safe_id}" tvg-name="{safe_name}" tvg-logo="{safe_logo}" group-title="{safe_grp}",{ch_name}\n'
                 f"{stream_url}\n"
@@ -939,7 +950,10 @@ def build_live_playlists_and_xtream_map(
         print(f"       {n:5d}  {motivo} ({100 * n / max(1, live_count):.0f}%)")
     if sem_correspondencia:
         print(f"     sem correspondência (candidatos a alias/dicionário): {', '.join(sem_correspondencia[:15])}")
-    if SMOKE_TEST and amostra_com_epg:
+    if upstream_host_override():
+        print("  -> Modo Worker como fonte (UPSTREAM_HOST definido): teste de fumaça de stream ignorado "
+              "(o GitHub não alcança o stream; teste no TiviMate).")
+    elif SMOKE_TEST and amostra_com_epg:
         print("  -> Teste de fumaça da URL de stream (id numérico + .ts):")
         for sid in amostra_com_epg:
             print("       " + smoke_test_stream(source_host, q_user, q_pwd, sid))
