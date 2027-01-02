@@ -1,0 +1,756 @@
+# Validação e Consenso de Grade
+
+- **HBO** (MiTV): Agora **Harry Potter e a Pedra Filosofal** - Confiança **83%**
+- **PREMIERE CLUBES** (Claro Git): Agora **Flamengo x Cruzeiro** - Confiança **69%**
+- **HBO POP** (MiTV): Agora **Pedro Coelho** - Confiança **81%**
+- **PREMIERE 2** (Claro Git): Agora **Com o PREMIERE dá jogo!** - Confiança **65%**
+- **PREMIERE 3** (Claro Git): Agora **Com o PREMIERE dá jogo!** - Confiança **65%**
+- **HBO MUNDI** (MiTV): Agora **King Richard - Criando Campeãs** - Confiança **83%**
+- **HBO XTREME** (TV Plus): Agora **Sucker Punch - Mundo Surreal** - Confiança **76%**
+- **PREMIERE 4** (Claro Git): Agora **Com o PREMIERE dá jogo!** - Confiança **65%**
+- **Animal Planet** (MiTV): Agora **A Família Irwin** - Confiança **87%**
+- **HBO SIGNATURE** (MiTV): Agora **The White Lotus** - Confiança **89%**
+- **SporTV 1** (MiTV): Agora **A Reinvenção do Palmeiras** - Confiança **84%**
+- **FISH TV** (MiTV): Agora **Fish News** - Confiança **80%**
+- **BAND SPORTS** (Open-EPG BR): Agora **Retrospectiva 2026** - Confiança **74%**
+- **COMBATE** (Globo): Agora **Bare Knuckle: 97** - Confiança **76%**
+- **ESPN** (IPTV-EPG BR): Agora **Brighton & Hove Albion x Manchester United** - Confiança **80%**
+- **Food Network** (MiTV): Agora **Food Truck - A Grande Corrida** - Confiança **81%**
+- **HBO FAMILY** (MiTV): Agora **Meu Malvado Favorito 3** - Confiança **83%**
+- **History** (MiTV): Agora **Mistérios Inexplorados com Danny Trejo** - Confiança **89%**
+- **SPORTV 2** (Vivo Play API): Agora **Semifinal: Minas x Praia Clube - Copa Brasil de Vôlei Feminino** - Confiança **77%**
+- **CARTOON NETWORK** (MiTV): Agora **Hora de Aventura - Missões Secundárias** - Confiança **86%**
+- **HBO 2** (IPTV-EPG BR): Agora **Oppenheimer** - Confiança **68%**
+- **HBO Plus** (TV Plus): Agora **Anjos da Noite: A Rebelião** - Confiança **78%**
+- **CNN BRASIL** (MiTV): Agora **Ao vivo - CNN Agora** - Confiança **70%**
+- **ESPN 2** (IPTV-EPG BR): Agora **Clássicos ESPN** - Confiança **75%**
+- **ESPN 3** (IPTV-EPG BR): Agora **ESPN League** - Confiança **76%**
+- **History 2** (MiTV): Agora **O Efeito Nostradamus** - Confiança **80%**
+- **PREMIERE 5** (Claro Git): Agora **Com o PREMIERE dá jogo!** - Confiança **65%**
+- **PREMIERE 6** (Claro Git): Agora **Com o PREMIERE dá jogo!** - Confiança **65%**
+- **PREMIERE 7** (Claro Git): Agora **Com o PREMIERE dá jogo!** - Confiança **65%**
+- **BAND NEWS** (MiTV): Agora **Bandnews no Mundo** - Confiança **82%**
+- **Cartoonito** (MiTV): Agora **Blippi** - Confiança **77%**
+- **ESPN 4** (IPTV-EPG BR): Agora **VT - Burnley x Sheffield United** - Confiança **78%**
+- **ESPN 5** (IPTV-EPG BR): Agora **VT - Futebol Americano Universitário: Texas x Wake Forest** - Confiança **75%**
+- **GLOOB** (MiTV): Agora **Tara Duncan** - Confiança **90%**
+- **REDE TV** (IPTV-EPG BR): Agora **Ultrafarma** - Confiança **80%**
+- **BIS** (MiTV): Agora **O Samba me Criou** - Confiança **89%**
+- **SPORTV 3** (Claro Git): Agora **Surfe: Melhores Momentos - Etapa de Filipinas** - Confiança **80%**
+- **DISCOVERY KIDS** (MiTV): Agora **Peppa** - Confiança **85%**
+- **Multishow** (MiTV): Agora **O Dono do Lar** - Confiança **90%**
+- **TV CULTURA** (MiTV): Agora **Iuri & Udi** - Confiança **87%**
+- **Discovery Home & Health** (MiTV): Agora **Reforma Total com Nate e Jeremiah** - Confiança **84%**
+- **MODO VIAGEM** (Claro Git): Agora **Vinhos.Br** - Confiança **74%**
+- **Canal OFF** (MiTV): Agora **Euceano** - Confiança **88%**
+- **ESPN 6** (IPTV-EPG BR): Agora **VT - Wrexham x Blackburn Rovers** - Confiança **71%**
+- **GLOOBINHO** (MiTV): Agora **Little Angel** - Confiança **83%**
+- **RECORD NEWS** (MiTV): Agora **Cosme Rímoli** - Confiança **80%**
+- **DISCOVERY TURBO** (MiTV): Agora **Custom Club Argentina** - Confiança **83%**
+- **GNT** (MiTV): Agora **Que História É Essa, Porchat?** - Confiança **94%**
+- **TLC** (MiTV): Agora **Bem-Vindo à Família Plath** - Confiança **86%**
+- **TOONCAST** (MiTV): Agora **Meu Amigo da Escola É um Macaco** - Confiança **66%**
+- **X SPORTS** (Vivo Play API): Agora **Rodada Xsports** - Confiança **60%**
+- **BAND SP** (IPTV-EPG BR): Agora **Você Torceu Aqui** - Confiança **56%**
+- **CANCAO NOVA** (IPTV-EPG BR): Agora **Acampamento de Ano Novo** - Confiança **69%**
+- **Curta!** (MiTV): Agora **Máfia e Bancos** - Confiança **75%**
+- **LIFETIME** (TV Plus): Agora **Cunhada Perfeita** - Confiança **77%**
+- **TV RA TIM BUM** (MiTV): Agora **T.R.EX.C.I** - Confiança **84%**
+- **HGTV** (MiTV): Agora **A Batalha dos Decoradores** - Confiança **82%**
+- **Megapix** (TV Plus): Agora **Os Inseparáveis** - Confiança **81%**
+- **SBT NEWS** (Mais SBT): Agora **Mapa Mundi - inédito** - Confiança **66%**
+- **Sony** (MiTV): Agora **My Wife and Kids** - Confiança **76%**
+- **TNT** (MiTV): Agora **De Olho na Liga** - Confiança **82%**
+- **ARTE 1** (MiTV): Agora **Ancestralidades** - Confiança **82%**
+- **AXN** (MiTV): Agora **S.W.A.T.** - Confiança **89%**
+- **CANAL DO BOI** (MiTV): Agora **Genética BR** - Confiança **72%**
+- **E!** (WebFinal): Agora **Keeping Up With the Kardashians** - Confiança **43%**
+- **GB SP** (Claro Git): Agora **É de Casa** - Confiança **74%**
+- **RECORDTV SP** (IPTV-EPG BR): Agora **Fala Brasil - Edição de Sábado** - Confiança **55%**
+- **TELECINE PIPOCA** (IPTV-EPG BR): Agora **Caça às Bruxas** - Confiança **84%**
+- **TELECINE PREMIUM** (TV Plus): Agora **A Divisão** - Confiança **79%**
+- **TV APARECIDA** (MiTV): Agora **Ao vivo - Sábado no Santuário** - Confiança **60%**
+- **VIVA** (Claro Git): Agora **Deha - Entre O Bem E O Mal** - Confiança **89%**
+- **GB RJ** (IPTV-EPG BR): Agora **É de Casa** - Confiança **67%**
+- **GLOBO BRASÍLIA** (IPTV-EPG BR): Agora **É de Casa** - Confiança **66%**
+- **Music Box Brazil** (MiTV): Agora **Som no Sebo** - Confiança **79%**
+- **PREMIERE 8** (IPTV-EPG BR): Agora **Premiere 8** - Confiança **54%**
+- **Space** (MiTV): Agora **Fuga para a Vitória** - Confiança **70%**
+- **TNT Séries** (MiTV): Agora **Major Crimes** - Confiança **86%**
+- **Warner** (MiTV): Agora **Two and a Half Men** - Confiança **84%**
+- **REDE VIDA** (MiTV): Agora **Terço de Nossa Senhora** - Confiança **81%**
+- **SBT SP** (IPTV-EPG BR): Agora **Sábado Animado** - Confiança **54%**
+- **TELECINE ACTION** (IPTV-EPG BR): Agora **Red 2 - Aposentados e Ainda Mais Perigosos** - Confiança **84%**
+- **TELECINE CULT** (TV Plus): Agora **Bancando o Águia** - Confiança **81%**
+- **TELECINE FUN** (TV Plus): Agora **Pokémon O Filme: Hoopa E O Duelo Lendário** - Confiança **80%**
+- **TELECINE TOUCH** (TV Plus): Agora **Ó Pai Ó** - Confiança **80%**
+- **TV BRASIL** (MiTV): Agora **Criança Raiz** - Confiança **78%**
+- **AGROMAIS** (MiTV): Agora **Brasil Verde** - Confiança **64%**
+- **FUTURA** (MiTV): Agora **Sabores da Floresta** - Confiança **88%**
+- **GB NORDESTE** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **60%**
+- **GB RBS PORTO ALEGRE** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **57%**
+- **GLOBO NEWS** (MiTV): Agora **GloboNews Especial** - Confiança **84%**
+- **PRIME BOX BRAZIL** (MiTV): Agora **Brasil 2050** - Confiança **76%**
+- **SBT** (Mais SBT): Agora **Sábado Animado** - Confiança **76%**
+- **Travel Box Brazil** (MiTV): Agora **Patty Leone Top Travels** - Confiança **83%**
+- **TV NOVO TEMPO** (MiTV): Agora **Fé em Ação** - Confiança **62%**
+- **CANAL WOOHOO** (MiTV): Agora **Queue Games** - Confiança **81%**
+- **Discovery** (MiTV): Agora **África** - Confiança **86%**
+- **Fashion TV** (MiTV): Agora **Duelo de Marceneiros** - Confiança **80%**
+- **TV DIARIO** (MiTV): Agora **Movimento & Mercado** - Confiança **53%**
+- **EPTV CAMPINAS** (Globo Oficial API): Agora **É de Casa** - Confiança **47%**
+- **EPTV RIBEIRÃO PRETO** (IPTV-EPG BR): Agora **Clássicos ESPN** - Confiança **48%**
+- **GB MINAS** (Globo Oficial API): Agora **Sem programação** - Confiança **39%**
+- **GB NSC FLORIANOPOLIS** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **60%**
+- **GB RPC CURITIBA** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **55%**
+- **GB TV BAHIA** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **58%**
+- **GB TV CENTRO AMERICA** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **57%**
+- **GB TV GAZETA VITORIA** (Globo Oficial API): Agora **É de Casa** - Confiança **46%**
+- **GB TV LIBERAL BELEM** (Globo Oficial API): Agora **É de Casa** - Confiança **58%**
+- **GB TV SERGIPE** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **58%**
+- **GB TV VERDES MARES** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **60%**
+- **INTER TV GRANDE MINAS** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **60%**
+- **INTER TV SERRA MAR** (Globo Oficial API): Agora **É de Casa** - Confiança **54%**
+- **NSC JOINVILLE** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **60%**
+- **NSC TV CHAPECO** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **60%**
+- **RBS PELOTAS** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **57%**
+- **RECORD TV BELEM** (MiTV): Agora **Fala Brasil - Edição de Sábado** - Confiança **56%**
+- **RPC FOZ DO IGUACU** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **55%**
+- **RPC MARINGA** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **55%**
+- **RPC TV PARANAVAI** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **60%**
+- **RPC TV PONTA GROSSA** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **60%**
+- **Trace Brazuca** (MiTV): Agora **Focus** - Confiança **55%**
+- **TV ASA BRANCA** (Globo Oficial API): Agora **É de Casa** - Confiança **46%**
+- **TV GAZETA SUL** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **58%**
+- **TV INTEGRAÇÃO JUIZ DE FORA** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **57%**
+- **TV MIRANTE SAO LUIS** (Globo Oficial API): Agora **É de Casa** - Confiança **55%**
+- **TV RIO SUL** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **60%**
+- **TV TEM BAURU** (Globo Oficial API): Agora **É de Casa** - Confiança **54%**
+- **TV TEM ITAPETININGA** (Globo Oficial API): Agora **É de Casa** - Confiança **54%**
+- **TV TEM S J RIO PRETO** (Globo Oficial API): Agora **É de Casa** - Confiança **46%**
+- **TV TEM SOROCABA** (Globo Oficial API): Agora **É de Casa** - Confiança **54%**
+- **TV TRIBUNA SANTOS** (Globo Oficial API): Agora **É de Casa** - Confiança **54%**
+- **TV VANGUARDA TAUBATE** (Globo Oficial API): Agora **É de Casa** - Confiança **54%**
+- **USA Network** (Claro Git): Agora **Blue Bloods** - Confiança **72%**
+- **CANAL RURAL** (MiTV): Agora **Interligados - Vida no Campo** - Confiança **78%**
+- **Dog TV** (IPTV-EPG BR): Agora **Relaxamento** - Confiança **51%**
+- **A&E** (Claro Git): Agora **Quem dá Mais?** - Confiança **87%**
+- **BAND CAMPINAS** (Vivo Play API): Agora **Você Torceu Aqui** - Confiança **65%**
+- **EPTV SUL DE MINAS** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **60%**
+- **GB TV ANHANGUERA** (IPTV-EPG BR): Agora **É de Casa** - Confiança **60%**
+- **GB TV CABO BRANCO** (IPTV-EPG BR): Agora **É de Casa** - Confiança **62%**
+- **GB TV GAZETA ALAGOAS** (Globo Oficial API): Agora **É de Casa** - Confiança **55%**
+- **JOVEN PAN NEWS** (Claro Git): Agora **Morning Show - Melhores Momentos** - Confiança **75%**
+- **RECORDTV MANAUS** (IPTV-EPG BR): Agora **Fala Brasil - Edição de Sábado** - Confiança **77%**
+- **RECORDTV MG** (MiTV): Agora **Fala Brasil - Edição de Sábado** - Confiança **74%**
+- **TV DIARIO MOGI DAS CRUZES** (Globo Oficial API): Agora **É de Casa** - Confiança **54%**
+- **TV FRONTEIRA P PRUDENTE** (Claro Git): Agora **É de Casa** - Confiança **72%**
+- **TV GAZETA SP** (IPTV-EPG BR): Agora **Gazeta Shopping** - Confiança **77%**
+- **TV VANGUARDA S J CAMPOS** (Globo Oficial API): Agora **É de Casa** - Confiança **54%**
+- **ZooMoo** (MiTV): Agora **Flash, o Aventureiro** - Confiança **66%**
+- **GLOBO CENTRO AMÉRICA** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **57%**
+- **RECORD RS** (MiTV): Agora **Fala Brasil - Edição de Sábado** - Confiança **58%**
+- **TV SENADO** (Claro Git): Agora **Agenda Econômica** - Confiança **78%**
+- **Universal TV** (Claro Git): Agora **Chicago P.D.** - Confiança **87%**
+- **AMC** (IPTV-EPG BR): Agora **Sem Ar** - Confiança **78%**
+- **BAND RJ** (IPTV-EPG BR): Agora **Você Torceu Aqui** - Confiança **60%**
+- **BOA VONTADE** (MiTV): Agora **Cruzada do Novo Mandamento de Jesus - Reunião da Comunhão com Deus** - Confiança **68%**
+- **CANAL BRASIL** (MiTV): Agora **Jean Charles** - Confiança **79%**
+- **Cinemax** (MiTV): Agora **Tom & Jerry - O Filme** - Confiança **81%**
+- **CNN INTERNACIONAL** (Claro Git): Agora **Smerconish** - Confiança **62%**
+- **Discovery Science** (MiTV): Agora **Mistérios da Humanidade com Megan Fox** - Confiança **84%**
+- **Discovery Theater** (Claro Git): Agora **Os Reis do Esgoto** - Confiança **86%**
+- **Discovery World** (MiTV): Agora **Buying Alaska** - Confiança **83%**
+- **Film & Arts** (MiTV): Agora **O que o Amor Tem a Ver com Isso?** - Confiança **85%**
+- **Globo TV TEM Sao Jose do Rio Preto** (Claro Git): Agora **É de Casa** - Confiança **72%**
+- **GLOBO TV VERDES MARES CARIRI** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **57%**
+- **GLOBO VERDES MARES** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **60%**
+- **IDEAL TV** (MiTV): Agora **Rodada Xsports** - Confiança **57%**
+- **INTER TV DOS VALES** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **60%**
+- **Investigação Discovery** (MiTV): Agora **Crimes Grandiosos: A Escada** - Confiança **70%**
+- **NHK** (MiTV): Agora **Mini Program** - Confiança **60%**
+- **NSC BLUMENAU** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **60%**
+- **RECORDTV PARAIBA TV CORREIO** (IPTV-EPG BR): Agora **Fala Brasil - Edição de Sábado** - Confiança **77%**
+- **RECORDTV RJ** (IPTV-EPG BR): Agora **Fala Brasil - Edição de Sábado** - Confiança **57%**
+- **SBT RJ** (IPTV-EPG BR): Agora **Sábado Animado** - Confiança **57%**
+- **SPORTYNET 1** (TV Plus): Agora **Programação Esportiva** - Confiança **44%**
+- **SPORTYNET 2** (TV Plus): Agora **Programação Esportiva** - Confiança **44%**
+- **SPORTYNET 3** (Claro Git): Agora **Programação Esportiva** - Confiança **38%**
+- **Universal Studio** (Claro Git): Agora **Mistletoe Murders** - Confiança **66%**
+- **TNT Novelas** (Claro Git): Agora **Os Dez Mandamentos** - Confiança **62%**
+- **TV CLUBE TERESINA** (MiTV): Agora **Fala Brasil - Edição de Sábado** - Confiança **50%**
+- **BLOOMBERG** (MiTV): Agora **Ao vivo - Bloomberg This Weekend** - Confiança **73%**
+- **FOX NEWS** (MiTV): Agora **Ao vivo - Fox & Friends Weekend** - Confiança **67%**
+- **GLOBO AMAPÁ** (Globo Oficial API): Agora **É de Casa** - Confiança **72%**
+- **GLOBO INTER TV COSTA BRANCA** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **55%**
+- **GLOBO TEM BAURU** (Globo Oficial API): Agora **É de Casa** - Confiança **46%**
+- **GLOBO TV MIRANTE COCAIS** (Globo Oficial API): Agora **É de Casa** - Confiança **55%**
+- **RECORD ITAPOAN** (MiTV): Agora **Fala Brasil - Edição de Sábado** - Confiança **56%**
+- **TV CAMARA** (Claro Git): Agora **Comissão Mista de Orçamento - Audiência Pública** - Confiança **67%**
+- **TVE** (MiTV): Agora **Senderos del mundo** - Confiança **47%**
+- **Adult Swim** (EPGShare BR1): Agora **Frieren e a Jornada para o Além** - Confiança **67%**
+- **ASSEMBLÉIA LEGISLATIVA** (MiTV): Agora **Ao vivo - Alcance Enem** - Confiança **55%**
+- **BAND** (MiTV): Agora **Você Torceu Aqui** - Confiança **77%**
+- **Band Belem** (MiTV): Agora **Carros e Consórcios** - Confiança **52%**
+- **BAND RS** (Vivo Play API): Agora **Você Torceu Aqui** - Confiança **52%**
+- **CANAL UOL** (Claro Git): Agora **O Povo Quer Saber** - Confiança **70%**
+- **CNBC BRASIL** (Vivo Play API): Agora **Radar** - Confiança **55%**
+- **EPTV CENTRAL SAO CARLOS** (Globo Oficial API): Agora **É de Casa** - Confiança **47%**
+- **GB REDE AMAZONICA MANAUS** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **58%**
+- **GB TV REDE AMAZONICA BOA VISTA** (Globo Oficial API): Agora **Sem programação** - Confiança **45%**
+- **GB TV REDE AMAZONICA MACAPA** (Globo Oficial API): Agora **É de Casa** - Confiança **50%**
+- **GB TV REDE AMAZONICA PORTO VELHO** (Globo Oficial API): Agora **É de Casa** - Confiança **50%**
+- **GLOBO BAHIA** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **58%**
+- **Globo NSC TV Florianopolis** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **60%**
+- **Globo RBS TV Porto Alegre** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **57%**
+- **Globo Rede Bahia** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **58%**
+- **Globo RPC TV Curitiba** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **60%**
+- **GLOBO SJRP** (Globo Oficial API): Agora **É de Casa** - Confiança **46%**
+- **GLOBO TV ALVORADA DO SUL** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **53%**
+- **Globo TV Vanguarda S J dos Campos** (Globo Oficial API): Agora **É de Casa** - Confiança **54%**
+- **INTER TV ALTO LITORAL** (Globo Oficial API): Agora **É de Casa** - Confiança **54%**
+- **MARKKET** (Vivo Play API): Agora **Box Brazil Play News** - Confiança **60%**
+- **NSC TV BLUMENAU** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **60%**
+- **NSC TV CENTRO OESTE** (Globo Oficial API): Agora **É de Casa** - Confiança **58%**
+- **NSC TV CRICIUMA** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **60%**
+- **Nsports** (WebFinal): Agora **Acelerados** - Confiança **50%**
+- **PAI ETERNO** (Claro Git): Agora **Dedo de Prosa** - Confiança **64%**
+- **PARAMOUNT PLUS 1** (Claro Git): Agora **Libertadores e Sulamericana** - Confiança **52%**
+- **PARAMOUNT PLUS 2** (Claro Git): Agora **Libertadores e Sulamericana** - Confiança **54%**
+- **PARAMOUNT PLUS 3** (Claro Git): Agora **Libertadores e Sulamericana** - Confiança **54%**
+- **PARAMOUNT PLUS 4** (Claro Git): Agora **Libertadores e Sulamericana** - Confiança **54%**
+- **RBS CAXIAS DO SUL** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **57%**
+- **RBS TV CAXIAS DO SUL** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **54%**
+- **RBS TV PASSO FUNDO** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **57%**
+- **RBS TV SANTA MARIA** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **54%**
+- **RECORD INTERIOR SP** (Vivo Play API): Agora **Fala Brasil - Edição de Sábado** - Confiança **56%**
+- **RECORD RIO** (MiTV): Agora **Fala Brasil - Edição de Sábado** - Confiança **58%**
+- **RECORD TV CAMPINAS** (IPTV-EPG BR): Agora **Fala Brasil - Edição de Sábado** - Confiança **79%**
+- **RECORDTV DF** (MiTV): Agora **Fala Brasil - Edição de Sábado** - Confiança **58%**
+- **RECORDTV FRANCA E RIBEIRAO** (IPTV-EPG BR): Agora **Fala Brasil - Edição de Sábado** - Confiança **79%**
+- **RECORDTV GOIAS** (IPTV-EPG BR): Agora **Fala Brasil - Edição de Sábado** - Confiança **61%**
+- **RECORDTV LESTE** (IPTV-EPG BR): Agora **Fala Brasil - Edição de Sábado** - Confiança **79%**
+- **RECORDTV PAULISTA** (MiTV): Agora **Fala Brasil - Edição de Sábado** - Confiança **58%**
+- **RECORDTV PIAUI A10** (IPTV-EPG BR): Agora **Fala Brasil - Edição de Sábado** - Confiança **77%**
+- **RECORDTV RJ INTERIOR** (Vivo Play API): Agora **Fala Brasil - Edição de Sábado** - Confiança **54%**
+- **RECORDTV SP INTERIOR** (Vivo Play API): Agora **Fala Brasil - Edição de Sábado** - Confiança **56%**
+- **RECORDTV THATHI CAMPINAS** (IPTV-EPG BR): Agora **Fala Brasil - Edição de Sábado** - Confiança **79%**
+- **RECORDTV UBERLANDIA** (IPTV-EPG BR): Agora **Fala Brasil - Edição de Sábado** - Confiança **77%**
+- **RPC CASCAVEL** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **55%**
+- **RPC LONDRINA** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **55%**
+- **SBT VTV SANTOS CAMPINAS** (IPTV-EPG BR): Agora **Sábado Animado** - Confiança **86%**
+- **TV EVANGELIZAR** (Vivo Play API): Agora **Experiência de Deus** - Confiança **58%**
+- **TV INTEGRAÇÃO ARAXA** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **57%**
+- **TV INTEGRACAO UBERABA** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **57%**
+- **TV INTEGRACAO UBERLANDIA** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **57%**
+- **TV MORENA CAMPO GRANDE** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **57%**
+- **TV SANTA CRUZ** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **58%**
+- **TV SUBAE** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **58%**
+- **TV SUDOESTE** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **53%**
+- **BAND BAHIA** (MiTV): Agora **+ Info** - Confiança **49%**
+- **DUMDUM** (Vivo Play API): Agora **Flash, o Aventureiro** - Confiança **61%**
+- **GLOBO AMAZÔNICA RIO BRANCO** (MiTV): Agora **É de Casa** - Confiança **53%**
+- **GLOBO ANHANGUERA CATALAO** (IPTV-EPG BR): Agora **É de Casa** - Confiança **60%**
+- **GLOBO ANHANGUERA GOIANIA** (IPTV-EPG BR): Agora **É de Casa** - Confiança **62%**
+- **GLOBO BELÉM** (Globo Oficial API): Agora **É de Casa** - Confiança **54%**
+- **GLOBO CABO BRANCO** (IPTV-EPG BR): Agora **É de Casa** - Confiança **62%**
+- **GLOBO EPCAMPINAS** (Globo Oficial API): Agora **É de Casa** - Confiança **47%**
+- **GLOBO INTER GRANDE MINAS** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **60%**
+- **GLOBO JUAZEIRO BAHIA** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **58%**
+- **GLOBO MORENA** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **57%**
+- **GLOBO TEM SOROCABA** (Globo Oficial API): Agora **É de Casa** - Confiança **46%**
+- **GLOBO TRIBUNA SANTOS** (Globo Oficial API): Agora **É de Casa** - Confiança **54%**
+- **GLOBO VANG S J CAMPOS** (Globo Oficial API): Agora **É de Casa** - Confiança **54%**
+- **MALHAÇÃO FAST** (Globoplay Oficial API): Agora **Malhação - 1998** - Confiança **60%**
+- **RECORD** (MiTV): Agora **Fala Brasil - Edição de Sábado** - Confiança **78%**
+- **RECORD BRASILIA** (MiTV): Agora **Fala Brasil - Edição de Sábado** - Confiança **58%**
+- **RECORDTV GUARARAPES** (IPTV-EPG BR): Agora **Fala Brasil - Edição de Sábado** - Confiança **77%**
+- **REDE SUPER** (MiTV): Agora **GC Online** - Confiança **57%**
+- **RIT TV** (MiTV): Agora **Mulheres que Vencem** - Confiança **70%**
+- **SBT TV JORNAL RECIFE** (MiTV): Agora **Sábado Animado** - Confiança **50%**
+- **TV JUSTICA** (Claro Git): Agora **Programação TV Justiça** - Confiança **61%**
+- **BAND TV GOIANIA** (MiTV): Agora **Band Esporte Clube** - Confiança **53%**
+- **BAND TV MINAS** (MiTV): Agora **Carros e Consórcios** - Confiança **56%**
+- **Conmebol TV 4** (Claro TV+ API): Agora **Libertadores e Sulamericana** - Confiança **52%**
+- **EPTV SAO CARLOS** (Globo Oficial API): Agora **É de Casa** - Confiança **47%**
+- **GB TV MORENA** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **57%**
+- **GB TV REDE AMAZONICA MANAUS** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **58%**
+- **GB TV REDE AMAZONICA RIO BRANCO** (MiTV): Agora **É de Casa** - Confiança **55%**
+- **GE TV** (Claro Git): Agora **Giro Da Rodada - Brasileirão** - Confiança **70%**
+- **Globo Bahia Vitória da Conquista** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **58%**
+- **GLOBOBELOHORIZONTE** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **58%**
+- **GLOBO BOA VISTA** (IPTV-EPG BR): Agora **É de Casa** - Confiança **77%**
+- **GLOBO EPRIBEIRAO PRETO** (IPTV-EPG BR): Agora **Clássicos ESPN** - Confiança **48%**
+- **GLOBO EPSUL DE MINAS** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **54%**
+- **GLOBO FEIRA DE SANTANA BAHIA** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **58%**
+- **GLOBO GAZETA VITÓRIA** (Globo Oficial API): Agora **É de Casa** - Confiança **46%**
+- **GLOBO INTEG JUIZ DE FORA** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **57%**
+- **GLOBO INTER CABUGI** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **58%**
+- **GLOBO INTER DOS VALES** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **60%**
+- **GLOBO INTER TV CABUGI** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **58%**
+- **GLOBOINTERTVGRANDEMINASMG** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **60%**
+- **GLOBO INTERTV PLANICIE** (Globo Oficial API): Agora **É de Casa** - Confiança **54%**
+- **GLOBO MARANHÃO** (Globo Oficial API): Agora **É de Casa** - Confiança **54%**
+- **GLOBONSCCHAPECO** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **60%**
+- **GLOBONSCCRICIUMA** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **60%**
+- **GLOBO PERNAMBUCO** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **60%**
+- **GLOBO RBS TV BAGE** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **57%**
+- **GLOBORBSTVPELOTAS** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **57%**
+- **GLOBO REDE AMAZONAS ARQUEMES** (IPTV-EPG BR): Agora **É de Casa** - Confiança **77%**
+- **Globo Rede Amazonica** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **56%**
+- **Globo Rede Amazonica Rio Branco** (MiTV): Agora **É de Casa** - Confiança **55%**
+- **GLOBO REDE AMAZONICA RONDONIA** (Globo Oficial API): Agora **É de Casa** - Confiança **50%**
+- **GLOBORPCPARANAVAI** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **55%**
+- **GLOBO SERGIPE** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **58%**
+- **GLOBO TV ALAGOAS** (Globo Oficial API): Agora **É de Casa** - Confiança **55%**
+- **GLOBO TV ANHANGUERA ARAGUAINA** (IPTV-EPG BR): Agora **É de Casa** - Confiança **60%**
+- **GLOBO TV ANHANGUERA GOIANIA** (IPTV-EPG BR): Agora **É de Casa** - Confiança **62%**
+- **GLOBOTVDIARIO** (Globo Oficial API): Agora **É de Casa** - Confiança **54%**
+- **GLOBO TV GAZETA SUL ES** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **58%**
+- **GLOBOTVINTEGARAXA** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **57%**
+- **GLOBOTVINTEGJUIZDEFORA** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **57%**
+- **GLOBO TV MIRANTE BALSAS MARANHAO** (Globo Oficial API): Agora **É de Casa** - Confiança **55%**
+- **GLOBO TV NORDESTE** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **58%**
+- **GLOBO TV SANTA CRUZ ITABUNA BAHIA** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **58%**
+- **GLOBOTVSERRAMAR** (IPTV-EPG BR): Agora **É de Casa** - Confiança **77%**
+- **GLOBOTVVANGSJCAMPOS** (Globo Oficial API): Agora **É de Casa** - Confiança **54%**
+- **INTER TV CABUGI NATAL** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **58%**
+- **NHK WORLD** (WebFinal): Agora **Mini Program** - Confiança **43%**
+- **RAI** (MiTV): Agora **Buongiorno Benessere** - Confiança **58%**
+- **RECORD CAMPOS DOS GOYTACAZES** (IPTV-EPG BR): Agora **Fala Brasil - Edição de Sábado** - Confiança **79%**
+- **RECORDTV BA** (MiTV): Agora **Fala Brasil - Edição de Sábado** - Confiança **54%**
+- **RECORD TV BAHIA** (MiTV): Agora **Fala Brasil - Edição de Sábado** - Confiança **56%**
+- **RECORD TV CIDADE CEARA** (IPTV-EPG BR): Agora **Fala Brasil - Edição de Sábado** - Confiança **77%**
+- **RECORDTV FRANCA** (IPTV-EPG BR): Agora **Fala Brasil - Edição de Sábado** - Confiança **79%**
+- **RECORDTV GO** (Open-EPG BR): Agora **Fala Brasil - Edição de Sábado** - Confiança **58%**
+- **RECORDTV LITORAL VALE DO PARAIBA** (IPTV-EPG BR): Agora **Fala Brasil - Edição de Sábado** - Confiança **77%**
+- **RECORD TV MINAS** (MiTV): Agora **Fala Brasil - Edição de Sábado** - Confiança **58%**
+- **RECORDTV PARANAIBA UBERLANDIA** (IPTV-EPG BR): Agora **Fala Brasil - Edição de Sábado** - Confiança **77%**
+- **RECORDTV RORAIMA** (IPTV-EPG BR): Agora **Fala Brasil - Edição de Sábado** - Confiança **77%**
+- **RECORD TV SANTA CATARINA** (IPTV-EPG BR): Agora **Fala Brasil - Edição de Sábado** - Confiança **77%**
+- **RECORDTV VILA REAL** (IPTV-EPG BR): Agora **Fala Brasil - Edição de Sábado** - Confiança **77%**
+- **REDE AMAZONICA ARIQUEMES** (Globo Oficial API): Agora **É de Casa** - Confiança **50%**
+- **REDE AMAZONICA COARI** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **56%**
+- **REDE AMAZONICA HUMAITA** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **58%**
+- **REDE AMAZONICA ITACOTIARA** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **60%**
+- **REDE AMAZONICA JI PARANA** (Globo Oficial API): Agora **É de Casa** - Confiança **50%**
+- **REDE AMAZONICA PARINTINS** (Globo Oficial API): Agora **É de Casa** - Confiança **54%**
+- **REDE AMAZONICA VILHENA** (Dearbulut BR): Agora **É de Casa** - Confiança **62%**
+- **REDE GOSPEL** (Dearbulut BR): Agora **Melhores Momentos Gideão com Apóstolo** - Confiança **60%**
+- **REDETV PAMPA** (MiTV): Agora **Programa Religioso** - Confiança **53%**
+- **SBT JANGADEIRO CE** (MiTV): Agora **Sábado Animado** - Confiança **53%**
+- **SBT PR** (MiTV): Agora **Sábado Animado** - Confiança **55%**
+- **SBT REDE MASSA** (MiTV): Agora **Sábado Animado** - Confiança **55%**
+- **SBT TV ALTEROSA** (MiTV): Agora **Sábado Animado** - Confiança **53%**
+- **SBT TV CAMPINAS** (IPTV-EPG BR): Agora **Sábado Animado** - Confiança **86%**
+- **SBT TV SERRA DOURADA** (MiTV): Agora **Sábado Animado** - Confiança **53%**
+- **SBT VTV CAMPINAS** (IPTV-EPG BR): Agora **Sábado Animado** - Confiança **86%**
+- **TERRA VIVA** (Dearbulut BR): Agora **Leilão Virtual** - Confiança **67%**
+- **TV ALVORADA** (MiTV): Agora **Fala Brasil - Edição de Sábado** - Confiança **50%**
+- **TV ANHANGUERA ANAPOLIS** (IPTV-EPG BR): Agora **É de Casa** - Confiança **60%**
+- **TV ANHANGUERA CATALAO** (IPTV-EPG BR): Agora **É de Casa** - Confiança **60%**
+- **TV ANHANGUERA GURUPI** (IPTV-EPG BR): Agora **É de Casa** - Confiança **60%**
+- **TV ANHANGUERA ITUMBIARA** (IPTV-EPG BR): Agora **É de Casa** - Confiança **60%**
+- **TV ANHANGUERA JATAI** (IPTV-EPG BR): Agora **É de Casa** - Confiança **60%**
+- **TV ANHANGUERA LUZIANIA** (IPTV-EPG BR): Agora **É de Casa** - Confiança **66%**
+- **TV ANHANGUERA PORANGATU** (IPTV-EPG BR): Agora **É de Casa** - Confiança **62%**
+- **TV ANHANGUERA RIO VERDE** (IPTV-EPG BR): Agora **É de Casa** - Confiança **60%**
+- **TV CENTRO AMERICA NORTE** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **57%**
+- **TV CENTRO AMERICA SUL** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **57%**
+- **TV CENTRO AMERICA TANGARA DA SERRA** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **57%**
+- **TV GRANDE RIO** (Globo Oficial API): Agora **É de Casa** - Confiança **46%**
+- **TV LIBERAL CASTANHAL** (Globo Oficial API): Agora **É de Casa** - Confiança **58%**
+- **TV LIBERAL MARABA** (Globo Oficial API): Agora **É de Casa** - Confiança **58%**
+- **TV LIBERAL PARAGOMINAS** (Globo Oficial API): Agora **É de Casa** - Confiança **58%**
+- **TV LIBERAL PARAUAPEBAS** (Globo Oficial API): Agora **É de Casa** - Confiança **58%**
+- **TV MIRANTE BALSAS** (Globo Oficial API): Agora **É de Casa** - Confiança **55%**
+- **TV MIRANTE IMPERATRIZ** (Globo Oficial API): Agora **É de Casa** - Confiança **55%**
+- **TV MORENA CORUMBA** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **57%**
+- **TV MORENA PONTA PORA** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **57%**
+- **TV OESTE** (Vivo Play API): Agora **De Leste a Oeste** - Confiança **50%**
+- **TV PAMPA RS** (MiTV): Agora **Programa Religioso** - Confiança **58%**
+- **TV PARAIBA** (IPTV-EPG BR): Agora **É de Casa** - Confiança **62%**
+- **TV SAO FRANCISCO** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **58%**
+- **TV TAPAJOS** (Globo Oficial API): Agora **É de Casa** - Confiança **45%**
+- **TV UNIAO** (MiTV): Agora **Top Mais Especial** - Confiança **54%**
+- **BAND CEARA** (IPTV-EPG BR): Agora **Você Torceu Aqui** - Confiança **79%**
+- **BAND NATAL** (MiTV): Agora **Papo de Paddock** - Confiança **52%**
+- **CNN BRASIL MONEY** (WebFinal): Agora **CNN Money News** - Confiança **54%**
+- **CNN ESPANHOL** (MiTV): Agora **GloboEconomía** - Confiança **53%**
+- **GLOBO AMAZONICA PORTO VELHO** (Globo Oficial API): Agora **É de Casa** - Confiança **50%**
+- **GLOBO AMAZONICA RONDONIA** (Globo Oficial API): Agora **É de Casa** - Confiança **50%**
+- **GLOBO DIARIO MOGI DAS CRUZES** (Globo Oficial API): Agora **É de Casa** - Confiança **54%**
+- **GLOBO FRONTEIRA PAULISTA** (Claro Git): Agora **É de Casa** - Confiança **72%**
+- **GLOBO INTEG ARAXÁ** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **57%**
+- **GLOBO INTEG UBERLÂNDIA** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **57%**
+- **GLOBO INTER ALTO LITORAL** (Globo Oficial API): Agora **É de Casa** - Confiança **54%**
+- **GLOBO RBS PASSO FUNDO** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **57%**
+- **GLOBO RPC PONTA GROSSA** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **55%**
+- **GLOBO SERRA MAR** (IPTV-EPG BR): Agora **É de Casa** - Confiança **77%**
+- **GLOBO TERESINA** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **55%**
+- **GLOBO VANG TAUBATE** (Globo Oficial API): Agora **É de Casa** - Confiança **54%**
+- **POLISHOP** (Claro Git): Agora **Programação Polishop TV** - Confiança **54%**
+- **RECORD RICTV MARINGA** (IPTV-EPG BR): Agora **Fala Brasil - Edição de Sábado** - Confiança **77%**
+- **RECORD TV CORREIO JOAO PESSOA** (IPTV-EPG BR): Agora **Fala Brasil - Edição de Sábado** - Confiança **77%**
+- **RECORD TV TROPICAL** (IPTV-EPG BR): Agora **Fala Brasil - Edição de Sábado** - Confiança **77%**
+- **SBT BRASILIA** (Genius): Agora **Sábado Animado** - Confiança **56%**
+- **SBT MG TV ALTEROSA** (MiTV): Agora **Sábado Animado** - Confiança **53%**
+- **SBT PARA** (MiTV): Agora **Sábado Animado** - Confiança **53%**
+- **SBT RS** (MiTV): Agora **Sábado Animado** - Confiança **53%**
+- **SBT TV ARATU BAHIA** (Dearbulut BR): Agora **Sábado Animado** - Confiança **52%**
+- **SESCTV** (MiTV): Agora **Maria Bonita** - Confiança **57%**
+- **BAND BSB** (IPTV-EPG BR): Agora **Você Torceu Aqui** - Confiança **79%**
+- **BAND CASCAVEL** (IPTV-EPG BR): Agora **Você Torceu Aqui** - Confiança **79%**
+- **BAND CASCAVEL PR** (MiTV): Agora **Papo de Paddock** - Confiança **58%**
+- **BAND CASCAVEL TV TAROBA** (IPTV-EPG BR): Agora **Você Torceu Aqui** - Confiança **79%**
+- **BAND MANAIRA PARAIBA** (IPTV-EPG BR): Agora **Você Torceu Aqui** - Confiança **79%**
+- **Band MG** (MiTV): Agora **Carros e Consórcios** - Confiança **56%**
+- **BAND NORDESTE** (IPTV-EPG BR): Agora **Você Torceu Aqui** - Confiança **77%**
+- **BAND PARAIBA** (IPTV-EPG BR): Agora **Você Torceu Aqui** - Confiança **79%**
+- **BAND PARANA** (IPTV-EPG BR): Agora **Você Torceu Aqui** - Confiança **79%**
+- **BAND PAULISTA** (Vivo Play API): Agora **Você Torceu Aqui** - Confiança **65%**
+- **BAND RECIFE** (MiTV): Agora **Hora da Treta com Pablo Marques** - Confiança **46%**
+- **BAND RIBEIRAO PRETO** (IPTV-EPG BR): Agora **Você Torceu Aqui** - Confiança **77%**
+- **BAND RIO** (MiTV): Agora **Você Torceu Aqui** - Confiança **56%**
+- **BAND SC TVBV** (IPTV-EPG BR): Agora **Você Torceu Aqui** - Confiança **77%**
+- **BAND SJC** (IPTV-EPG BR): Agora **Você Torceu Aqui** - Confiança **77%**
+- **BAND TRIANGULO** (Vivo Play API): Agora **Você Torceu Aqui** - Confiança **65%**
+- **BAND TV TRIBUNA RECIFE** (IPTV-EPG BR): Agora **Você Torceu Aqui** - Confiança **79%**
+- **BAND VALE** (Vivo Play API): Agora **Manhã na Band** - Confiança **64%**
+- **CNN** (MiTV): Agora **CNN This Morning Weekend** - Confiança **54%**
+- **CTV NEWS** (TV Plus): Agora **Sem programação** - Confiança **15%**
+- **DPA FAST** (Open-EPG BR): Agora **D.P.A. Detetives Do Prédio Azul** - Confiança **51%**
+- **EPTV ARARAQUARA** (Globo Oficial API): Agora **É de Casa** - Confiança **46%**
+- **Globo** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **70%**
+- **GLOBO ALAGOAS** (Globo Oficial API): Agora **É de Casa** - Confiança **55%**
+- **GLOBO AMAZÔNICA MANAUS** (Globo Oficial API): Agora **É de Casa** - Confiança **54%**
+- **GLOBO CEARÁ** (Globo Oficial API): Agora **É de Casa** - Confiança **54%**
+- **GLOBO EPSÃO CARLOS** (Globo Oficial API): Agora **É de Casa** - Confiança **47%**
+- **GLOBO GAZETA ALAGOAS** (Globo Oficial API): Agora **É de Casa** - Confiança **55%**
+- **GLOBO GAZETA SUL** (Globo Oficial API): Agora **É de Casa** - Confiança **46%**
+- **GLOBO INTER PT** (Claro Git): Agora **É de Casa** - Confiança **86%**
+- **GLOBO INTER VALE MG** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **60%**
+- **GLOBO MIRANTE SÃO LUIS** (Globo Oficial API): Agora **É de Casa** - Confiança **46%**
+- **GLOBO NATAL** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **55%**
+- **GLOBO PE ASA BRANCA** (Globo Oficial API): Agora **É de Casa** - Confiança **46%**
+- **GLOBO RECIFE** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **60%**
+- **GLOBO REDE AMAZONAS MACAPA** (IPTV-EPG BR): Agora **É de Casa** - Confiança **77%**
+- **Globo Rio** (IPTV-EPG BR): Agora **É de Casa** - Confiança **66%**
+- **GLOBO RORAIMA** (Globo Oficial API): Agora **É de Casa** - Confiança **73%**
+- **GLOBO SANTA CRUZ** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **58%**
+- **Globo São Paulo** (Globo Oficial API): Agora **É de Casa** - Confiança **58%**
+- **GLOBO TV ANHANGUERA GURUPI TOCANTINS** (IPTV-EPG BR): Agora **É de Casa** - Confiança **60%**
+- **GLOBO TV ANHANGUERA PALMAS TOCANTINS** (IPTV-EPG BR): Agora **É de Casa** - Confiança **60%**
+- **GLOBO TV GAZETA VITORIA ES** (Globo Oficial API): Agora **É de Casa** - Confiança **46%**
+- **GLOBO TV MIRANTE** (Globo Oficial API): Agora **É de Casa** - Confiança **55%**
+- **GLOBO TV OESTE BAHIA** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **58%**
+- **GLOBO TV VANG TAUBATE** (Globo Oficial API): Agora **É de Casa** - Confiança **54%**
+- **GLOBO VITÓRIA** (Globo Oficial API): Agora **É de Casa** - Confiança **46%**
+- **MAX 1** (MiTV): Agora **King Richard - Criando Campeãs** - Confiança **48%**
+- **NBR** (MiTV): Agora **PodInmetro** - Confiança **55%**
+- **NICK** (Dearbulut BR): Agora **Sem programação** - Confiança **15%**
+- **RBS CAXIAS** (Dearbulut BR): Agora **Sem programação** - Confiança **15%**
+- **RBS PASSO FUNDO GLOBO** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **46%**
+- **RECEITAS FAST** (Globo): Agora **Que Marravilha! - Aula De Cozinha** - Confiança **54%**
+- **RECORD LITORAL VALE DO PARNAIBA** (IPTV-EPG BR): Agora **Fala Brasil - Edição de Sábado** - Confiança **79%**
+- **RECORD SERGIPE** (IPTV-EPG BR): Agora **Fala Brasil - Edição de Sábado** - Confiança **77%**
+- **RECORD SIC TV RONDONIA** (IPTV-EPG BR): Agora **Fala Brasil - Edição de Sábado** - Confiança **77%**
+- **RECORD SJR PRETO** (IPTV-EPG BR): Agora **Fala Brasil - Edição de Sábado** - Confiança **79%**
+- **RECORDTV ATALAIA** (IPTV-EPG BR): Agora **Fala Brasil - Edição de Sábado** - Confiança **77%**
+- **RECORDTV BAURU** (IPTV-EPG BR): Agora **Fala Brasil - Edição de Sábado** - Confiança **79%**
+- **RECORDTV CABRALIA** (Dearbulut BR): Agora **Fala Brasil - Edição de Sábado** - Confiança **66%**
+- **RECORDTV CURITIBA** (MiTV): Agora **Fala Brasil - Edição de Sábado** - Confiança **53%**
+- **RECORDTV FLORIANOPOLIS** (MiTV): Agora **Fala Brasil - Edição de Sábado** - Confiança **53%**
+- **RECORDTV NDTV FLORIANOPOLIS** (MiTV): Agora **Fala Brasil - Edição de Sábado** - Confiança **53%**
+- **RECORDTV RECIFE** (IPTV-EPG BR): Agora **Fala Brasil - Edição de Sábado** - Confiança **77%**
+- **RECORDTV RIC MARINGA** (IPTV-EPG BR): Agora **Fala Brasil - Edição de Sábado** - Confiança **77%**
+- **RECORDTV RN TV TROPICAL** (IPTV-EPG BR): Agora **Fala Brasil - Edição de Sábado** - Confiança **79%**
+- **RECORDTV VITORIA** (IPTV-EPG BR): Agora **Fala Brasil - Edição de Sábado** - Confiança **77%**
+- **REDE 21** (MiTV): Agora **Igreja Universal** - Confiança **54%**
+- **REDE AMAZONICA CACOAL** (Dearbulut BR): Agora **É de Casa** - Confiança **62%**
+- **REDE AMAZONICA CRUZEIRO DO SUL** (Dearbulut BR): Agora **É de Casa** - Confiança **51%**
+- **REDE AMAZONICA MANACAPURU** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **58%**
+- **REDE AMAZONICA RORAINOPOLIS** (Dearbulut BR): Agora **É de Casa** - Confiança **62%**
+- **Rede Brasil** (IPTV-EPG BR): Agora **O Homem Invisível** - Confiança **71%**
+- **REDE CNT** (IPTV-EPG BR): Agora **Vigília pela Sua Alma** - Confiança **66%**
+- **SBT ALAGOAS TV PONTA VERDE** (MiTV): Agora **Sábado Animado** - Confiança **50%**
+- **SBT ALTAMIRA** (IPTV-EPG BR): Agora **Sábado Animado** - Confiança **82%**
+- **SBT CUIABA** (MiTV): Agora **Sábado Animado** - Confiança **53%**
+- **SBT DIFUSORA** (IPTV-EPG BR): Agora **Sábado Animado** - Confiança **82%**
+- **SBT FOZ DO IGUACU** (IPTV-EPG BR): Agora **Sábado Animado** - Confiança **82%**
+- **SBT INTERIOR SP** (Vivo Play API): Agora **Sábado Animado** - Confiança **58%**
+- **SBT JORNAL PE** (MiTV): Agora **Sábado Animado** - Confiança **50%**
+- **SBT MARINGA** (MiTV): Agora **Sábado Animado** - Confiança **43%**
+- **SBT NOVA FRIBURGO** (Vivo Play API): Agora **Sábado Animado** - Confiança **69%**
+- **SBT PONTA GROSSA** (IPTV-EPG BR): Agora **Sábado Animado** - Confiança **82%**
+- **SBTRIO** (MiTV): Agora **Sábado Animado** - Confiança **55%**
+- **SBT SAO LUIZ** (IPTV-EPG BR): Agora **Sábado Animado** - Confiança **82%**
+- **SBT SIM** (IPTV-EPG BR): Agora **Sábado Animado** - Confiança **86%**
+- **SBT TAMBAU PARAIBA** (IPTV-EPG BR): Agora **Sábado Animado** - Confiança **82%**
+- **SBT TH PLUS VALE** (IPTV-EPG BR): Agora **Sábado Animado** - Confiança **64%**
+- **SBT TV ALTEROSA MG** (MiTV): Agora **Sábado Animado** - Confiança **53%**
+- **SBT TV PIAUI** (MiTV): Agora **Piauí que Trabalha** - Confiança **51%**
+- **SBT TV RBS** (Vivo Play API): Agora **Sábado Animado** - Confiança **71%**
+- **SBT TV RN** (IPTV-EPG BR): Agora **Sábado Animado** - Confiança **86%**
+- **SBT VITORIOSA** (IPTV-EPG BR): Agora **Sábado Animado** - Confiança **86%**
+- **TBS** (MiTV): Agora **Os Dez Mandamentos** - Confiança **56%**
+- **TCM** (TV Plus): Agora **Pavor nos Bastidores** - Confiança **71%**
+- **TruTV** (MiTV): Agora **Frieren e a Jornada para o Além** - Confiança **70%**
+- **Tv Cidade Verde Picos** (MiTV): Agora **Piauí que Trabalha** - Confiança **51%**
+- **TVE BAHIA** (MiTV): Agora **TV Brasil Animada** - Confiança **53%**
+- **TV GRANDE RIO PETROLINA** (Globo Oficial API): Agora **É de Casa** - Confiança **46%**
+- **TV LIBERAL ALTAMIRA** (Globo Oficial API): Agora **É de Casa** - Confiança **58%**
+- **TV LIBERAL REDENCAO** (Globo Oficial API): Agora **É de Casa** - Confiança **58%**
+- **TV Santa Cruz Bahia** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **56%**
+- **UNIVERSAL REALITY** (Claro Git): Agora **Below Deck - Vida a Bordo** - Confiança **67%**
+- **AGRO CANAL** (TV Plus): Agora **Grandes Criatórios** - Confiança **31%**
+- **BAND BRASILIA** (MiTV): Agora **Dias de Paz** - Confiança **56%**
+- **Band Curitiba** (MiTV): Agora **Papo de Paddock** - Confiança **58%**
+- **Band Maceio** (MiTV): Agora **Papo de Paddock** - Confiança **52%**
+- **BAND PA** (MiTV): Agora **Carros e Consórcios** - Confiança **52%**
+- **BAND PR** (MiTV): Agora **Papo de Paddock** - Confiança **58%**
+- **BAND TV ARAPUAN PB** (IPTV-EPG BR): Agora **Você Torceu Aqui** - Confiança **77%**
+- **BOX KIDS TV** (Vivo Play API): Agora **Universo Z** - Confiança **60%**
+- **Chef TV** (MiTV): Agora **Dicas Imperdíveis** - Confiança **66%**
+- **DREAMWORKS** (Vivo Play API): Agora **Kung Fu Panda - Punhos do Destino** - Confiança **57%**
+- **GLOBO AMAZONICA ITACOATIARA** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **60%**
+- **GLOBO AMAZÔNICA MACAPÁ** (IPTV-EPG BR): Agora **É de Casa** - Confiança **77%**
+- **GLOBO AMAZONICA PARINTINS** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **60%**
+- **GLOBO ANHANGUERA** (IPTV-EPG BR): Agora **É de Casa** - Confiança **60%**
+- **GLOBO ANHANGUERA ANAPOLIS** (IPTV-EPG BR): Agora **É de Casa** - Confiança **60%**
+- **GLOBO ANHANGUERA ITUMBIARA** (IPTV-EPG BR): Agora **É de Casa** - Confiança **60%**
+- **GLOBO ANHANGUERA JATAI** (IPTV-EPG BR): Agora **É de Casa** - Confiança **60%**
+- **GLOBO ANHANGUERA LUZIANIA** (IPTV-EPG BR): Agora **É de Casa** - Confiança **62%**
+- **GLOBO ANHANGUERA PORANGATU** (IPTV-EPG BR): Agora **É de Casa** - Confiança **62%**
+- **GLOBO ANHANGUERA TOCANTINS** (IPTV-EPG BR): Agora **É de Casa** - Confiança **62%**
+- **GLOBO ASA BRANCA** (Globo Oficial API): Agora **É de Casa** - Confiança **46%**
+- **GLOBO BELÉM LIBERAL** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **76%**
+- **GLOBO BOA VISTA RORAIMA** (IPTV-EPG BR): Agora **É de Casa** - Confiança **77%**
+- **GLOBO CACOAL** (IPTV-EPG BR): Agora **É de Casa** - Confiança **77%**
+- **GLOBO DIÁRIO FORTALEZA** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **60%**
+- **GLOBO DIVINÓPOLIS** (Claro Git): Agora **É de Casa** - Confiança **86%**
+- **Globo EPTV Central** (Globo Oficial API): Agora **É de Casa** - Confiança **47%**
+- **GLOBO GAZETA ES** (Globo Oficial API): Agora **É de Casa** - Confiança **46%**
+- **GLOBO GAZETA SUL ES** (Globo Oficial API): Agora **É de Casa** - Confiança **46%**
+- **Globo Integração Araxa** (Globo Oficial API): Agora **É de Casa** - Confiança **78%**
+- **Globo Integração Uberaba** (IPTV-EPG BR): Agora **É de Casa** - Confiança **77%**
+- **GLOBO INTERTV CEL FABRICIANO** (Globo Oficial API): Agora **É de Casa** - Confiança **54%**
+- **GLOBO INTERTV GOV VALADARES** (Globo Oficial API): Agora **É de Casa** - Confiança **54%**
+- **GLOBO JUAZEIRO DO NORTE** (IPTV-EPG BR): Agora **É de Casa** - Confiança **77%**
+- **GLOBO MIRANTE COCAIS** (Globo Oficial API): Agora **É de Casa** - Confiança **55%**
+- **GLOBO NACIONAL** (Claro Git): Agora **É de Casa** - Confiança **86%**
+- **Globo Novelas** (Claro Git): Agora **Deha - Entre O Bem E O Mal** - Confiança **89%**
+- **GLOBO NOW** (Claro Git): Agora **É de Casa** - Confiança **86%**
+- **GLOBO NSC CENTRO OESTE** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **60%**
+- **GLOBO OESTE BARREIRAS BAHIA** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **58%**
+- **GLOBO PORTO VELHO** (IPTV-EPG BR): Agora **É de Casa** - Confiança **77%**
+- **Globo RBS Centro Oeste** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **57%**
+- **Globo RBS Criciúma** (Globo Oficial API): Agora **É de Casa** - Confiança **53%**
+- **GLOBO RBS SANTA MARIA** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **57%**
+- **GLOBO RBS TV CRUZ ALTA** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **57%**
+- **GLOBO RBS TV ERECHIM** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **57%**
+- **GLOBO RBS TV SANTA ROSA** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **54%**
+- **GLOBO RBS TV URUGUAIANA** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **57%**
+- **Globo Recife PE** (Globo Oficial API): Agora **É de Casa** - Confiança **53%**
+- **GLOBO RIO SUL** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **60%**
+- **GLOBO RJ ALTO LITORAL** (IPTV-EPG BR): Agora **É de Casa** - Confiança **66%**
+- **GLOBO RJ INTERIOR** (IPTV-EPG BR): Agora **É de Casa** - Confiança **66%**
+- **GLOBO RPC GUARAPUAVA** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **55%**
+- **GLOBO TAPAJÓS PA** (Globo Oficial API): Agora **É de Casa** - Confiança **58%**
+- **GLOBO TAPAJÓS SANTARÉM** (IPTV-EPG BR): Agora **É de Casa** - Confiança **77%**
+- **GLOBO TEM ITAPETININGA** (Globo Oficial API): Agora **É de Casa** - Confiança **46%**
+- **Globo TV Asa Branca PE** (Globo Oficial API): Agora **É de Casa** - Confiança **46%**
+- **Globo TV Cabo Branco PB** (IPTV-EPG BR): Agora **É de Casa** - Confiança **62%**
+- **Globo TV Clube PI** (Globo Oficial API): Agora **É de Casa** - Confiança **50%**
+- **Globo TV Grande Rio PE** (Globo Oficial API): Agora **É de Casa** - Confiança **46%**
+- **GLOBO TV GUAJARÁ MIRIM** (Claro Git): Agora **É de Casa** - Confiança **86%**
+- **GLOBO TV ITACOTIARA** (Claro Git): Agora **É de Casa** - Confiança **86%**
+- **GLOBO TV JI PARANA** (Globo Oficial API): Agora **É de Casa** - Confiança **50%**
+- **Globo TV Oeste BA** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **58%**
+- **GLOBO TV PARINTINS** (IPTV-EPG BR): Agora **É de Casa** - Confiança **77%**
+- **GLOBO TV RBS BAGÉ** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **57%**
+- **Globo TV Subaé BA** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **58%**
+- **Globo TV Sudoeste BA** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **58%**
+- **GLOBO TV VANGUARDA TTE** (Globo Oficial API): Agora **É de Casa** - Confiança **54%**
+- **GLOBO TV VILHENA** (IPTV-EPG BR): Agora **É de Casa** - Confiança **77%**
+- **Globo Vanguarda Taubaté** (Globo Oficial API): Agora **É de Casa** - Confiança **54%**
+- **LA Boomerang** (IPTV-EPG BR): Agora **Blippi** - Confiança **70%**
+- **LA Cartoon Network** (Claro Git): Agora **Hora de Aventura: Missões Secundárias** - Confiança **77%**
+- **LA Discovery** (Claro Git): Agora **África** - Confiança **72%**
+- **LA Discovery KIDS** (Claro Git): Agora **Peppa Pig** - Confiança **77%**
+- **LA Discovery Science** (Claro Git): Agora **Mistérios da Humanidade Com Megan Fox** - Confiança **74%**
+- **LA Discovery Turbo** (Claro Git): Agora **Custom Club Argentina** - Confiança **74%**
+- **LA ESPN 2** (IPTV-EPG BR): Agora **Clássicos ESPN** - Confiança **75%**
+- **LA ESPN 3** (IPTV-EPG BR): Agora **ESPN League** - Confiança **73%**
+- **LA HBO Family** (MiTV): Agora **Meu Malvado Favorito 3** - Confiança **79%**
+- **LA HBO PLUS** (TV Plus): Agora **Anjos da Noite: A Rebelião** - Confiança **74%**
+- **LIKE** (Claro TV+ API): Agora **Sem programação** - Confiança **50%**
+- **MEgaTV** (MiTV): Agora **SOS Espiritual** - Confiança **59%**
+- **Paramount Channel** (EPGShare BR2): Agora **Sem programação** - Confiança **15%**
+- **PARAMOUNT PLUS PLTF 1** (Claro Git): Agora **Libertadores e Sulamericana** - Confiança **52%**
+- **PARAMOUNT PLUS PLTF 2** (Claro Git): Agora **Libertadores e Sulamericana** - Confiança **54%**
+- **PARAMOUNT PLUS PLTF 3** (Claro Git): Agora **Libertadores e Sulamericana** - Confiança **54%**
+- **RECORD CORREIO PB** (IPTV-EPG BR): Agora **Fala Brasil - Edição de Sábado** - Confiança **79%**
+- **RECORD ES** (IPTV-EPG BR): Agora **Fala Brasil - Edição de Sábado** - Confiança **79%**
+- **RECORD FLORIANÓPOLIS SC NDTV** (MiTV): Agora **Fala Brasil - Edição de Sábado** - Confiança **53%**
+- **RECORD MT** (MiTV): Agora **Fala Brasil - Edição de Sábado** - Confiança **54%**
+- **RECORD NATAL** (IPTV-EPG BR): Agora **Fala Brasil - Edição de Sábado** - Confiança **77%**
+- **RECORD PA** (MiTV): Agora **Fala Brasil - Edição de Sábado** - Confiança **56%**
+- **RECORD PAJUÇARA AL** (MiTV): Agora **Fala Brasil - Edição de Sábado** - Confiança **46%**
+- **RECORD PIAUÍ TV ANTENA 10** (IPTV-EPG BR): Agora **Fala Brasil - Edição de Sábado** - Confiança **77%**
+- **RECORD PR** (MiTV): Agora **Fala Brasil - Edição de Sábado** - Confiança **53%**
+- **RECORD REMANSO MA** (IPTV-EPG BR): Agora **Fala Brasil - Edição de Sábado** - Confiança **79%**
+- **RECORD RN** (IPTV-EPG BR): Agora **Fala Brasil - Edição de Sábado** - Confiança **79%**
+- **RECORD SC** (MiTV): Agora **Fala Brasil - Edição de Sábado** - Confiança **53%**
+- **RECORD SIC RO** (Dearbulut BR): Agora **Fala Brasil - Edição de Sábado** - Confiança **66%**
+- **RECORD TO** (MiTV): Agora **Fala Brasil - Edição de Sábado** - Confiança **52%**
+- **Record TV Bahia Itabuna** (MiTV): Agora **Fala Brasil - Edição de Sábado** - Confiança **56%**
+- **Record TV Fortaleza** (IPTV-EPG BR): Agora **Fala Brasil - Edição de Sábado** - Confiança **77%**
+- **Record TV Guaíba RS** (MiTV): Agora **Fala Brasil - Edição de Sábado** - Confiança **62%**
+- **Record TV Rio Preto** (Vivo Play API): Agora **Fala Brasil - Edição de Sábado** - Confiança **65%**
+- **Record TV Santos e Vale** (IPTV-EPG BR): Agora **Fala Brasil - Edição de Sábado** - Confiança **79%**
+- **REDE BRASIL TV** (IPTV-EPG BR): Agora **O Homem Invisível** - Confiança **71%**
+- **REDE FAMILIA** (MiTV): Agora **Tá no Ar Campinas** - Confiança **56%**
+- **REDE MINAS** (Dearbulut BR): Agora **Caminho de Mesa** - Confiança **52%**
+- **Sabor & Arte** (EPGShare BR1): Agora **Jantar O Quê?** - Confiança **70%**
+- **SBT Alagoas** (MiTV): Agora **Sábado Animado** - Confiança **50%**
+- **SBT ALLAMANDA RO** (Vivo Play API): Agora **Sábado Animado** - Confiança **71%**
+- **SBT AM** (IPTV-EPG BR): Agora **Sábado Animado** - Confiança **86%**
+- **SBT AMAZONAS** (IPTV-EPG BR): Agora **Sábado Animado** - Confiança **82%**
+- **SBT BA** (MiTV): Agora **Sábado Animado** - Confiança **43%**
+- **SBT CASTANHAL TV PARAENSE** (IPTV-EPG BR): Agora **Sábado Animado** - Confiança **82%**
+- **SBT CENTRAL** (Vivo Play API): Agora **Sábado Animado** - Confiança **68%**
+- **SBT CUIABA MT** (Dearbulut BR): Agora **Sábado Animado** - Confiança **51%**
+- **SBT Difusora Caxias** (IPTV-EPG BR): Agora **Sábado Animado** - Confiança **82%**
+- **SBT GO** (Genius): Agora **Sábado Animado** - Confiança **46%**
+- **SBT MA** (Dearbulut BR): Agora **Ultrafarma** - Confiança **43%**
+- **SBT MG** (MiTV): Agora **Sábado Animado** - Confiança **43%**
+- **SBT MT** (MiTV): Agora **Sábado Animado** - Confiança **53%**
+- **SBT Nacional** (Dearbulut BR): Agora **Sábado Animado** - Confiança **69%**
+- **SBT PA** (MiTV): Agora **Sábado Animado** - Confiança **53%**
+- **SBT PA GUAJARÁ** (MiTV): Agora **Sábado Animado** - Confiança **53%**
+- **SBT PE** (MiTV): Agora **Sábado Animado** - Confiança **43%**
+- **SBT PI** (MiTV): Agora **Piauí que Trabalha** - Confiança **51%**
+- **SBT Rede Massa PR** (MiTV): Agora **Sábado Animado** - Confiança **55%**
+- **SBT RIBEIRÃO PRETO** (IPTV-EPG BR): Agora **Sábado Animado** - Confiança **86%**
+- **SBT SAO LUIZ MA** (Dearbulut BR): Agora **Ultrafarma** - Confiança **43%**
+- **SBT SC** (MiTV): Agora **Sábado Animado** - Confiança **50%**
+- **SBT SCC** (IPTV-EPG BR): Agora **Sábado Animado** - Confiança **86%**
+- **SBT TO** (MiTV): Agora **Sábado Animado** - Confiança **50%**
+- **SBT TRIBUNAES** (IPTV-EPG BR): Agora **Sábado Animado** - Confiança **86%**
+- **SBT TV Tambaú PB** (Open-EPG BR): Agora **Sábado Animado** - Confiança **57%**
+- **TV A CRÍTICA** (IPTV-EPG BR): Agora **Aquecimento** - Confiança **60%**
+- **TV DIARIO FORTALEZA** (MiTV): Agora **Movimento & Mercado** - Confiança **53%**
+- **TV ESCOLA** (MiTV): Agora **Prevest** - Confiança **46%**
+- **TV IMACULADA** (TV Plus): Agora **Programação da Rádio Imaculada 1490 AM - Família Consagrada** - Confiança **30%**
+- **TV MEIO NORTE** (Open-EPG BR): Agora **Teleleco** - Confiança **33%**
+- **TV MUNDO MAIOR** (TV Plus): Agora **Na Tribuna Espírita** - Confiança **30%**
+- **TV PAMPA** (MiTV): Agora **Programa Religioso** - Confiança **58%**
+- **UNIVERSAL** (Claro Git): Agora **Chicago P.D.** - Confiança **87%**
+- **Xsports 2** (TVMap): Agora **Texas x Wake Forest - Quartas de Final do Futebol Americano Universitário - Rose Bowl** - Confiança **54%**
+- **Sportynet PLUS 1** (TV Plus): Agora **Programação Esportiva** - Confiança **44%**
+- **Sportynet PLUS 2** (TV Plus): Agora **Programação Esportiva** - Confiança **44%**
+- **Sabor & Art** (EPGShare BR1): Agora **Jantar O Quê?** - Confiança **70%**
+- **Sportynet PLUS 3** (Claro Git): Agora **Programação Esportiva** - Confiança **38%**
+- **TIMES Exclusivo CNBC** (Vivo Play API): Agora **Radar** - Confiança **55%**
+- **CARTOON NETWOORK** (MiTV): Agora **Hora de Aventura - Missões Secundárias** - Confiança **86%**
+- **CULTURA PA** (Vivo Play API): Agora **Iuri & Udi** - Confiança **68%**
+- **EVANGELIZAR** (Vivo Play API): Agora **Experiência de Deus** - Confiança **58%**
+- **FOOD NETWOORK** (MiTV): Agora **Food Truck - A Grande Corrida** - Confiança **81%**
+- **RECORD NSC SANTA CATARINA** (IPTV-EPG BR): Agora **Fala Brasil - Edição de Sábado** - Confiança **77%**
+- **RECORD TV PARANA** (IPTV-EPG BR): Agora **Fala Brasil - Edição de Sábado** - Confiança **77%**
+- **RECORD SERGIPE ATALAIA** (IPTV-EPG BR): Agora **Fala Brasil - Edição de Sábado** - Confiança **77%**
+- **SBT JANGADEIRO** (MiTV): Agora **Sábado Animado** - Confiança **53%**
+- **SBT PARANA** (MiTV): Agora **Sábado Animado** - Confiança **55%**
+- **TOONSCAST** (MiTV): Agora **Meu Amigo da Escola É um Macaco** - Confiança **66%**
+- **SPORTYNET** (TVMap): Agora **Freiburg x Stuttgart - Campeonato Alemão** - Confiança **50%**
+- **Band FM Bahia** (Dearbulut BR): Agora **+ Info** - Confiança **67%**
+- **Jovem Pan SP** (Claro Git): Agora **Morning Show - Melhores Momentos** - Confiança **75%**
+- **Band News RJ** (MiTV): Agora **Bandnews no Mundo** - Confiança **80%**
+- **GLOBO RJ INTER ALTO LITORAL** (Globo Oficial API): Agora **É de Casa** - Confiança **54%**
+- **GLOBO RJ INTER TV ALTO LITORAL** (Globo Oficial API): Agora **É de Casa** - Confiança **54%**
+- **GLOBO RJ PLANÍCIE** (IPTV-EPG BR): Agora **É de Casa** - Confiança **66%**
+- **GLOBO EPTV CENTRAL SÃO CARLOS SP** (Globo Oficial API): Agora **É de Casa** - Confiança **47%**
+- **GLOBO TV BELÉM** (Globo Oficial API): Agora **É de Casa** - Confiança **54%**
+- **GLOBO TV BRASÍLIA** (IPTV-EPG BR): Agora **É de Casa** - Confiança **66%**
+- **GLOBO TV PORTO VELHO** (IPTV-EPG BR): Agora **É de Casa** - Confiança **77%**
+- **GLOBO AMAZONICA RO** (Globo Oficial API): Agora **É de Casa** - Confiança **50%**
+- **GLOBO AMAZÔNICA CRUZEIRO ACRE** (IPTV-EPG BR): Agora **É de Casa** - Confiança **77%**
+- **GLOBO BAHIA SANTA CRUZ** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **58%**
+- **GLOBO BAHIA VDC** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **58%**
+- **GLOBO INTEGRAÇÃO UBERLÂNDIA** (Globo Oficial API): Agora **É de Casa** - Confiança **78%**
+- **GLOBO INTER CABUGI RN** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **58%**
+- **GLOBO INTER TV CORONEL FABRICIANO** (Globo Oficial API): Agora **É de Casa** - Confiança **54%**
+- **GLOBO INTER TV GOVERNADOR VALADARES** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **58%**
+- **GLOBO NSC TV JOINVILLE** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **60%**
+- **GLOBO RBS SANTA CRUZ** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **56%**
+- **GLOBO SÃO JOSÉ DO RIO PRETO** (Claro Git): Agora **É de Casa** - Confiança **72%**
+- **GLOBO TV ANHANGUERA TOCANTINS** (IPTV-EPG BR): Agora **É de Casa** - Confiança **62%**
+- **GLOBO TV CLUBE PIAUÍ** (Globo Oficial API): Agora **É de Casa** - Confiança **50%**
+- **GLOBO TV FRONTEIRA PAULISTA** (Claro Git): Agora **É de Casa** - Confiança **72%**
+- **GLOBO TV GAZETA ES** (Globo Oficial API): Agora **É de Casa** - Confiança **46%**
+- **GLOBO TV INTEGRAÇÃO ITUITABA** (Claro Git): Agora **É de Casa** - Confiança **86%**
+- **GLOBO TV INTEGRAÇÃO JUIZ DE FORA MG** (Globo Oficial API): Agora **É de Casa** - Confiança **71%**
+- **GLOBO TV LIBERAL PARAUABEBAS** (Globo Oficial API): Agora **É de Casa** - Confiança **58%**
+- **GLOBO TV RECIFE** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **60%**
+- **GLOBO TV TEM TAUBATÉ** (Claro Git): Agora **É de Casa** - Confiança **72%**
+- **GLOBO TV VANGUARDA SJC** (Globo Oficial API): Agora **É de Casa** - Confiança **54%**
+- **GLOBO TV VERDES MARES CE** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **60%**
+- **Globo Vanguarda S. J. dos Campos** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **59%**
+- **Globo Integração Ituiutaba MG** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **71%**
+- **Globo Integracao Juiz de Fora** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **57%**
+- **Globo Inter TV dos Vales MG** (MiTV): Agora **GloboNews Especial** - Confiança **84%**
+- **Globo Inter TV Alto Litoral RJ** (Globo Oficial API): Agora **É de Casa** - Confiança **54%**
+- **Globo Inter TV Planície RJ** (Globo Oficial API): Agora **É de Casa** - Confiança **54%**
+- **Globo Inter TV Serra Mar RJ** (Globo Oficial API): Agora **É de Casa** - Confiança **54%**
+- **Globo NSC TV Centro Oeste Joaçaba** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **60%**
+- **Globo RBS TV dos Vales Santa Cruz do Sul** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **56%**
+- **Globo TV Anhanguera Palmas TO** (IPTV-EPG BR): Agora **É de Casa** - Confiança **60%**
+- **Globo TV Anhanguera Gurupi TO** (IPTV-EPG BR): Agora **É de Casa** - Confiança **60%**
+- **Globo TV Anhanguera Araguaina TO** (IPTV-EPG BR): Agora **É de Casa** - Confiança **60%**
+- **Globo Verdes Mares Fortaleza** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **60%**
+- **Globo Verdes Mares Cariri CE** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **60%**
+- **Globo TV Santa Cruz do Sul Itabuna BA** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **58%**
+- **Globo TV São Francisco BA** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **58%**
+- **Globo Inter TV Cabugi Natal RN** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **58%**
+- **Globo Inter TV Costa Branca RN** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **58%**
+- **Globo TV Liberal Belém PA** (Globo Oficial API): Agora **É de Casa** - Confiança **58%**
+- **Globo TV Liberal Redenção PA** (Globo Oficial API): Agora **É de Casa** - Confiança **58%**
+- **Globo TV Liberal Castanhal PA** (Globo Oficial API): Agora **É de Casa** - Confiança **58%**
+- **Globo TV Liberal Altamira PA** (Globo Oficial API): Agora **É de Casa** - Confiança **58%**
+- **Globo TV Liberal Maraba PA** (Globo Oficial API): Agora **É de Casa** - Confiança **58%**
+- **Globo TV Liberal Paragominas PA** (Globo Oficial API): Agora **É de Casa** - Confiança **58%**
+- **Globo TV Liberal Parauapebas PA** (Globo Oficial API): Agora **É de Casa** - Confiança **58%**
+- **Globo TV Tapajós Santarém PA** (Globo Oficial API): Agora **É de Casa** - Confiança **58%**
+- **Globo TV Mirante São Luís MA** (Globo Oficial API): Agora **É de Casa** - Confiança **55%**
+- **Globo TV Mirante Balsas MA** (Globo Oficial API): Agora **É de Casa** - Confiança **55%**
+- **Globo TV Mirante Imperatriz MA** (Globo Oficial API): Agora **É de Casa** - Confiança **55%**
+- **Globo TV Mirante Cocais MA** (Globo Oficial API): Agora **É de Casa** - Confiança **55%**
+- **Globo TV Alvorada do Sul PI** (Globo Oficial API): Agora **É de Casa** - Confiança **49%**
+- **Globo Rede Amazônica Parintins AM** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **60%**
+- **Globo Rede Amazônica Macapá AP** (Globo Oficial API): Agora **É de Casa** - Confiança **72%**
+- **Globo Rede Amazônica Porto Velho RO** (Globo Oficial API): Agora **É de Casa** - Confiança **68%**
+- **Globo Rede Amazônica Boa Vista RR** (Globo Oficial API): Agora **É de Casa** - Confiança **73%**
+- **Globo Rede Amazônica Rio Branco AC** (MiTV): Agora **É de Casa** - Confiança **53%**
+- **Globo Rede Amazônica Coari AM** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **58%**
+- **Globo Rede Amazônica Humaita AM** (Globo Oficial API): Agora **É de Casa** - Confiança **54%**
+- **Globo Rede Amazônica Itacoatiara AM** (MiTV): Agora **Ao vivo - É de Casa** - Confiança **58%**
+- **Globo Rede Amazônica Manacapuru AM** (Globo Oficial API): Agora **É de Casa** - Confiança **54%**
+- **Globo Rede Amazônica Rorainópolis RR** (Globo Oficial API): Agora **É de Casa** - Confiança **73%**
+- **Globo Rede Amazônica Cruzeiro do Sul AC** (MiTV): Agora **É de Casa** - Confiança **55%**
+- **Globo Rede Amazônica Ariquemedes RO** (Globo Oficial API): Agora **É de Casa** - Confiança **72%**
+- **Globo Rede Amazônica Coacal RO** (Globo Oficial API): Agora **É de Casa** - Confiança **72%**
+- **Globo Rede Amazônica Ji Paraná RO** (Globo Oficial API): Agora **É de Casa** - Confiança **72%**
+- **Globo Rede Amazônica Vilhena RO** (Globo Oficial API): Agora **É de Casa** - Confiança **72%**
+- **Globo Asa Branca Caruaru PE** (Globo Oficial API): Agora **É de Casa** - Confiança **46%**
+- **GLOBO PE** (Globo Oficial API): Agora **É de Casa** - Confiança **46%**
+- **SBT JORNAL** (MiTV): Agora **Sábado Animado** - Confiança **50%**
+- **BAND TV ARAPUAN** (IPTV-EPG BR): Agora **Você Torceu Aqui** - Confiança **77%**
+- **SBT TV Tambaú** (Open-EPG BR): Agora **Sábado Animado** - Confiança **57%**
+- **FUTURAMA** (Claro Git): Agora **Sabores Da Floresta** - Confiança **79%**
+- **FBI Internacional** (Claro Git): Agora **1º Jornal** - Confiança **47%**
+- **XXX Sextreme** (MiTV): Agora **Trans Angels Esportivas** - Confiança **60%**
+- **Pantanal** (Dearbulut BR): Agora **Programação RedeTV!** - Confiança **46%**
+- **Eurochannel** (TV Plus): Agora **O Orfanato** - Confiança **71%**
+- **France 24** (EPGShare BR1): Agora **El Debate** - Confiança **57%**
+- **Sony Movies** (EPGShare BR1): Agora **O Pequeno Stuart Little** - Confiança **68%**
